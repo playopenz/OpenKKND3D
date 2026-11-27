@@ -161,7 +161,7 @@ roads and the same oil.
 
 <table>
   <tr>
-    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S18_survivor_tanks_roll_over_the_bridge.jpg"><img src="media/screenshots/web/openkknd3d_S18_survivor_tanks_roll_over_the_bridge.jpg" alt="Heavy Survivors tanks with their headlights on cross a bridge, a rock arch behind"></a><br><b>A Survivors tank column rolls over the bridge.</b></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S31_beast_pack_against_a_wedge_of_tanks.jpg"><img src="media/screenshots/web/openkknd3d_S31_beast_pack_against_a_wedge_of_tanks.jpg" alt="A beast pack hits a wedge of tanks at the cliff edge"></a><br><b>A beast pack hits a wedge of tanks at the cliff edge.</b></td>
     <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S47_six_blasts_among_the_rock_pillars.jpg"><img src="media/screenshots/web/openkknd3d_S47_six_blasts_among_the_rock_pillars.jpg" alt="Six blasts among the rock pillars"></a><br><b>Six blasts among the rock pillars.</b></td>
   </tr>
   <tr>
@@ -239,7 +239,7 @@ drill, build, research, attack.
 <table>
   <tr>
     <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S35_survivor_tank_park_in_the_home_base.jpg"><img src="media/screenshots/web/openkknd3d_S35_survivor_tank_park_in_the_home_base.jpg" alt="Rows of Survivors tanks parked among the Outpost, the power station and the guard towers"></a><br><p align="center"><b>The Survivors:</b> guns, armour and steel walls.</p></td>
-    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S54_a_war_mastodon_herd_musters_for_battle.jpg"><img src="media/screenshots/web/openkknd3d_S54_a_war_mastodon_herd_musters_for_battle.jpg" alt="A herd of war mastodons gathers beside the Evolved camp"></a><br><p align="center"><b>The Evolved:</b> mutants, war beasts and bone.</p></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S38_the_evolved_horde_closes_on_the_outpost.jpg"><img src="media/screenshots/web/openkknd3d_S38_the_evolved_horde_closes_on_the_outpost.jpg" alt="The Evolved horde closes on the outpost as explosions light the sky red"></a><br><p align="center"><b>The Evolved:</b> mutants, war beasts and bone.</p></td>
   </tr>
 </table>
 
@@ -417,27 +417,19 @@ All screenshots are straight from the game. Click one to open it full size.
 
 <table>
   <tr>
-    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S01_mega_beetle_holds_the_spiked_gate.jpg"><img src="media/screenshots/web/openkknd3d_S01_mega_beetle_holds_the_spiked_gate.jpg" alt="A mega beetle holds the spiked Evolved gate while the battle bursts around it"></a></td>
     <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S55_tank_column_storms_the_evolved_base.jpg"><img src="media/screenshots/web/openkknd3d_S55_tank_column_storms_the_evolved_base.jpg" alt="A tank column storms the Evolved base"></a></td>
-  </tr>
-  <tr>
     <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S02_night_battle_tracers_and_burning_wrecks.jpg"><img src="media/screenshots/web/openkknd3d_S02_night_battle_tracers_and_burning_wrecks.jpg" alt="Night battle: tracers, fire and burning wrecks on the desert floor"></a></td>
+  </tr>
+  <tr>
     <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S50_rain_over_the_evolved_gate_at_night.jpg"><img src="media/screenshots/web/openkknd3d_S50_rain_over_the_evolved_gate_at_night.jpg" alt="Rain over the Evolved gate at night"></a></td>
-  </tr>
-  <tr>
     <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S09_base_under_siege_as_a_tower_blows.jpg"><img src="media/screenshots/web/openkknd3d_S09_base_under_siege_as_a_tower_blows.jpg" alt="A base under siege: a tower blows apart as the Evolved army pours in"></a></td>
+  </tr>
+  <tr>
     <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S40_rocket_barrage_hits_the_war_mastodons.jpg"><img src="media/screenshots/web/openkknd3d_S40_rocket_barrage_hits_the_war_mastodons.jpg" alt="A rocket barrage hits the war mastodons on a desert road by the river"></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S31_beast_pack_against_a_wedge_of_tanks.jpg"><img src="media/screenshots/web/openkknd3d_S31_beast_pack_against_a_wedge_of_tanks.jpg" alt="A beast pack hits a wedge of tanks at the cliff edge"></a></td>
-    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S49_fireball_stops_the_column_at_the_bridge.jpg"><img src="media/screenshots/web/openkknd3d_S49_fireball_stops_the_column_at_the_bridge.jpg" alt="A fireball stops the column at the bridge"></a></td>
-  </tr>
-  <tr>
     <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S14_night_assault_on_the_evolved_base.jpg"><img src="media/screenshots/web/openkknd3d_S14_night_assault_on_the_evolved_base.jpg" alt="Night assault on the Evolved base"></a></td>
-    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S58_tanks_trade_fire_with_war_mastodons.jpg"><img src="media/screenshots/web/openkknd3d_S58_tanks_trade_fire_with_war_mastodons.jpg" alt="Tanks trade fire with war mastodons"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S38_the_evolved_horde_closes_on_the_outpost.jpg"><img src="media/screenshots/web/openkknd3d_S38_the_evolved_horde_closes_on_the_outpost.jpg" alt="The Evolved horde closes on the outpost as explosions light the sky red"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S58_tanks_trade_fire_with_war_mastodons.jpg"><img src="media/screenshots/web/openkknd3d_S58_tanks_trade_fire_with_war_mastodons.jpg" alt="Tanks trade fire with war mastodons"></a></td>
     <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S23_shock_ring_over_the_fallen_clan_hall.jpg"><img src="media/screenshots/web/openkknd3d_S23_shock_ring_over_the_fallen_clan_hall.jpg" alt="A shock ring sweeps over the fallen Clan Hall at night"></a></td>
   </tr>
 </table>
