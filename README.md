@@ -57,7 +57,7 @@ https://github.com/user-attachments/assets/49c7af31-6cee-4645-8ca1-94c2296adcff
   </tr>
   <tr>
     <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/clips/openkknd3d_G02_night_raid_blast.gif"><img src="media/clips/openkknd3d_G02_night_raid_blast.gif" alt="Night raid: a searchlight outpost under fire, a huge blast throws debris at the camera" width="100%"></a></td>
-    <td width="50%"><img src="media/clips/openkknd3d_G20_bridge_fight.gif" alt="An online match: rockets, a green acid pool and blasts at a river bridge" width="100%"><br><b>Online match:</b> rockets, a green acid pool and blasts at a river bridge.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/clips/openkknd3d_G20_bridge_fight.gif"><img src="media/clips/openkknd3d_G20_bridge_fight.gif" alt="An online match: rockets, a green acid pool and blasts at a river bridge" width="100%"></a><br><b>Online match:</b> rockets, a green acid pool and blasts at a river bridge.</td>
   </tr>
 </table>
 
