@@ -41,13 +41,11 @@
 
 ## Trailer
 
-<!-- On upload: drag the mp4 into the GitHub README editor and paste the user-attachments link here to get the inline player, as on the OpenZ page -->
 <!-- TRAILER T3: a second trailer goes here later -->
 
-<p align="center">
-  <a href="media/trailers/openkknd3d_trailer_t1.mp4"><img src="media/trailers/openkknd3d_trailer_t1_poster.jpg" alt="Trailer: THE WAR IS BACK, KKnD rebuilt in 3D. A Missile Crab fires a rocket as a Survivors Juggernaut charges through the burning ruins at night" width="100%"></a><br>
-  <b><a href="media/trailers/openkknd3d_trailer_t1.mp4">Watch the trailer</a></b> (0:39): the bomb, the ruins, both armies and a desert on fire. The war is back.
-</p>
+https://github.com/user-attachments/assets/49c7af31-6cee-4645-8ca1-94c2296adcff
+
+<p align="center"><b>The story trailer</b> (0:39): the bomb, the ruins, both armies and a desert on fire. The war is back.</p>
 
 <table>
   <tr>
