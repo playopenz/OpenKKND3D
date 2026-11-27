@@ -18,7 +18,7 @@ celebrate 30 years of the game (1997 - 2027). Free, never sold, non-commercial.
 - OpenKKND3D uses no material from the original games: no sprites, sounds, music, voice recordings, art or logos were taken
   from them. Every model, texture, animation, sound, voice and music track was made new.
 - Classic KKnD phrases are spoken in new recordings with new voices.
-- The 3D models were modelled, textured and rigged in **Blender**; the game is built in **Unity 6** with the Universal Render
+- The 3D models were finished, textured and rigged in **Blender**; the game is built in **Unity 6** with the Universal Render
   Pipeline.
 - All music is original: 24 new tracks, nothing from the KKnD games or any other soundtrack.
 

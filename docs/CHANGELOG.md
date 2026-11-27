@@ -164,7 +164,7 @@ another version is turned away at the door with DIFFERENT GAME VERSION.
 - Destroyed buildings: their broken pieces are textured and the blast stays in front of them.
 - Wrecks of wheeled vehicles fall onto the ground. Units no longer blink when wounded. No freeze right after loading. No pale
   patches of moonlight on the puddles in the rain.
-- OpenZ vehicles brought into a KKnD match in the Unit editor get health on the KKnD scale.
+- In the Unit editor, OpenZ vehicles placed against KKnD units get health on the KKnD scale.
 
 ## OpenKKND3D 1.0.1 to 1.0.13 (22 to 24 Nov 2026)
 

@@ -291,7 +291,8 @@ OpenKKND3D runs on the engine of **OpenZ**, the 3D fan remake of Z (1996), and i
 They join the side the EVOLVED / SURVIVORS switch shows, and they fight under the KKnD rules, with health on the KKnD scale
 (the label of a picked OpenZ Heavy Tank reads *3500 / 3500 HP*). Press **3** for **neutral**: OpenZ vehicles and guns then
 stand **empty**, and a robot squad sent to one climbs in and takes it for its side, just like the relics on the KKnD maps.
-Press OPENZ again for the KKnD units.
+A picked OpenZ tank or mech also has **EXIT DRIVER**: the driver jumps out and the empty hull waits for the next robot to
+climb in. Press OPENZ again for the KKnD units.
 
 ### The four stat sets
 
@@ -424,8 +425,8 @@ into a Custom box.
 Each one takes a minute to set up. Pause first, place both sides, press PLAY, and set X2 or X4 if it takes too long.
 
 1. **Twenty against the beast.** Survivors, SOLDIERS, **X20 Riflemen**. Then VEHICLES, X1, hold **Alt** and drop **one
-   Mammoth Tank** on the other side, 30 m away. Its card says it is weakest against infantry, but its shells hit soldiers for 470 with a
-   6.25 m blast. Twenty rifles against 5040 HP: who breaks first? Run it again with X20 Flamers.
+   Mammoth Tank** on the other side, 30 m away. Its card says it is weakest against infantry, but its shells hit soldiers
+   for 470 with a 6.25 m blast. Twenty rifles against 5040 HP: who breaks first? Run it again with X20 Flamers.
 2. **The stampede.** Survivors: a gun line of four **Guard Towers**, with two **Juggernauts** (best against infantry)
    behind them. Evolved: **X10 Dire Wolves** and **X5 War Mastodons**, far away. Pick every beast, right-click behind the
    towers, and watch the charge.
@@ -474,7 +475,8 @@ Bonus: put one **SERIES9 BOT** of each army in the middle of the field and let t
   and a saved Mammoth Tank comes back from LOAD as the OpenZ Mammoth. For a Mammoth Tank test, place the tanks fresh.
 - After a battle with Evolved towers, CLEAR FIELD can leave a few of their broken pieces on the floor.
 - A few words still come from OpenZ: the **?** card says "Blue, red, neutral" for the keys 1 2 3 (Survivors, Evolved,
-  neutral), and the save file is called `openz_custom_stats.json`.
+  neutral) and still names a flag, which the KKnD field does not have, and the save file is called
+  `openz_custom_stats.json`.
 
 These are on the list for the next update.
 

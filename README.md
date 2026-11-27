@@ -68,7 +68,7 @@ KKnD threw two armies into a burnt-out desert in 1997 and never let go. Thirty y
 - **[A sandbox for every unit.](#unit-editor)** The Unit editor: set up any battle you can think of, command both sides,
   and settle the old arguments.
 - **[A gift for 30 years of glory.](#kknd-turns-30-this-is-our-gift-to-every-kknd-owner)** Free for every KKnD owner, made
-  in **Unity 6** with models built in **Blender**.
+  in **Unity 6** with models finished in **Blender**.
 
 ---
 
@@ -288,7 +288,7 @@ drill, build, research, attack.
 
 ## Graphics & polish
 
-OpenKKND3D is built in **Unity 6** with the **Universal Render Pipeline**, and its 3D models were modelled, textured and
+OpenKKND3D is built in **Unity 6** with the **Universal Render Pipeline**, and its 3D models were finished, textured and
 rigged in **Blender**. The goal: the KKnD you remember, at the standard of a modern game, at your screen's own resolution.
 
 - **A living wasteland:** a full day and night cycle, rain and storms with lightning, puddles and wet ground, drifting
@@ -329,9 +329,9 @@ is now:
 
 ## Behind the scenes
 
-There is no shortcut behind OpenKKND3D: it is long, careful work, unit by unit. A unit starts as a **concept sketch**,
-goes through design rounds until it looks right next to its 1997 original, and is then **modelled, textured and rigged in
-Blender**: the hull, the turret, the legs, every moving part. Then it goes into **Unity 6**, where it gets its weapons,
+Every unit is long, careful work. A unit starts as a **concept sketch**, goes through design rounds until it looks right
+next to its 1997 original, and is then **finished, textured and rigged in Blender**: the hull, the turret, the legs, every
+moving part. Then it goes into **Unity 6**, where it gets its weapons,
 sounds, voices and numbers, and is tested in real matches until it fights the way KKnD fans expect.
 
 <table>
@@ -345,7 +345,7 @@ sounds, voices and numbers, and is tested in real matches until it fights the wa
   </tr>
 </table>
 
-**Made in Blender.** Every model is finished in Blender: its parts named and set up to move, its textures painted and its
+**Made in Blender.** Every model is finished in Blender: its parts named and set up to move, its textures and
 materials built node by node, before it goes into the game.
 
 <table>
@@ -447,7 +447,7 @@ numbers of a real match.
 
 <table>
   <tr>
-    <td width="50%"><a href="media/unit_editor/ue_06_two_armies_set_up.jpg"><img src="media/unit_editor/web/ue_06_two_armies_set_up.jpg" alt="The Unit editor: Survivors tanks and infantry face Evolved War Mastodons, Mega Beetles and Missile Crabs, with the stats list counting every type on the field"></a><br><b>Set up both armies.</b> Drag units from the dock, X1 to X20 at a time.</td>
+    <td width="50%"><a href="media/unit_editor/ue_06_two_armies_set_up.jpg"><img src="media/unit_editor/web/ue_06_two_armies_set_up.jpg" alt="The Unit editor: Survivors tanks and infantry face Evolved War Mastodons, Mega Beetles and Missile Crabs, with the counts of both sides at the top left"></a><br><b>Set up both armies.</b> Drag units from the dock, X1 to X20 at a time.</td>
     <td width="50%"><a href="media/unit_editor/ue_13_the_clash_panels_hidden.jpg"><img src="media/unit_editor/web/ue_13_the_clash_panels_hidden.jpg" alt="The clash with the panels hidden: Mammoth Tanks and Juggernauts against War Mastodons, Mega Beetles and Missile Crabs, explosions and acid pools"></a><br><b>Press PLAY.</b> Hide the panels and watch the clash up close.</td>
   </tr>
   <tr>
@@ -548,7 +548,7 @@ Full credits: [CREDITS.md](docs/CREDITS.md).
 
 **What is OpenKKND3D?**
 A free fan remake of KKnD (Krush Kill 'n Destroy, 1997) in full 3D, made to celebrate the game's 30th anniversary: both
-armies, the war for oil, the bases, the beasts and the attitude, rebuilt in Unity 6 with models made in Blender.
+armies, the war for oil, the bases, the beasts and the attitude, rebuilt in Unity 6 with models finished in Blender.
 
 **Can I play with friends online?**
 Yes, and it is the best way to play. One friend clicks HOST A GAME and sends the room code, the others click JOIN A GAME
