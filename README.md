@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/playopenz/OpenKKND3D/releases/latest"><img src="https://img.shields.io/github/v/release/playopenz/OpenKKND3D?label=version&color=d9721c&style=for-the-badge&cacheSeconds=1800" alt="Latest version"></a>
-  <a href="https://github.com/playopenz/OpenKKND3D/releases"><img src="https://img.shields.io/github/downloads/playopenz/OpenKKND3D/total?label=downloads&color=6b7a3a&style=for-the-badge&cacheSeconds=3600" alt="Downloads"></a>
+  <a href="https://github.com/playopenz/OpenKKND3D/releases/latest"><img src="https://img.shields.io/github/v/release/playopenz/OpenKKND3D?label=version&color=d9721c&style=for-the-badge&cacheSeconds=900" alt="Latest version"></a>
+  <a href="https://github.com/playopenz/OpenKKND3D/releases"><img src="https://img.shields.io/github/downloads/playopenz/OpenKKND3D/total?label=downloads&color=6b7a3a&style=for-the-badge&cacheSeconds=1200" alt="Downloads"></a>
   <a href="#how-to-install"><img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-2b5797?style=for-the-badge" alt="Windows 10 / 11"></a>
   <a href="#2-vs-2-with-your-friends"><img src="https://img.shields.io/badge/online-2%20vs%202-b8312f?style=for-the-badge" alt="2 vs 2 online"></a>
   <a href="#kknd-turns-30-this-is-our-gift-to-every-kknd-owner"><img src="https://img.shields.io/badge/price-free-d9a441?style=for-the-badge" alt="Free"></a>
