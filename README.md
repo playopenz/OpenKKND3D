@@ -23,8 +23,10 @@
 <h2 align="center">OpenKKND3D 1.0.25 for Windows (free, 30th Anniversary Edition)</h2>
 
 <p align="center">
-  <b><a href="https://github.com/playopenz/OpenKKND3D/releases/tag/v1.0.25">Download OpenKKND3D 1.0.25 for Windows</a></b> (Releases, on the right): the game in 3 parts, about 4.9 GB.<br>
-  <b>Then start in 3 steps:</b> download all 3 parts into one folder, open the <code>.001</code> part with 7-Zip and extract, double-click <code>OpenKKND3D Launcher.exe</code> and press PLAY.<br>
+  <b><a href="https://github.com/playopenz/OpenKKND3D/releases/latest">Download OpenKKND3D 1.0.25 for Windows (3 parts, about 4.9 GB)</a></b><br>
+  <b>Start in 3 steps:</b> 1. Download <code>OpenKKND3D_1.0.25_win64.zip.001</code>, <code>.002</code> and <code>.003</code> into one folder.
+  2. Open the <code>.001</code> part with <a href="https://7-zip.org">7-Zip</a> and extract (no 7-Zip? join the parts with <code>copy /b</code>, see <a href="#how-to-install">How to install</a>).
+  3. Double-click <code>OpenKKND3D Launcher.exe</code> and press PLAY.<br>
   Made for KKnD owners: it needs KKnD Xtreme or KKnD 2: Krossfire (Steam or GOG) installed on the same PC. No account, nothing to buy.<br>
   <a href="#trailer">Trailer</a> |
   <a href="#2-vs-2-with-your-friends">2 vs 2 online</a> |
@@ -464,16 +466,33 @@ experiments to try and tips for balance testing.
 
 ## How to install
 
-1. **Download all 3 parts** of the [1.0.25 release](https://github.com/playopenz/OpenKKND3D/releases/tag/v1.0.25) (about 4.9 GB in all) into one folder:
-   `OpenKKND3D_1.0.25_win64.zip.001`, `.002` and `.003`. The game comes in parts because one game file is too big for a
-   single download.
-2. **Unpack it.** With [7-Zip](https://7-zip.org) (free): open the `.001` part with 7-Zip and extract; 7-Zip joins the
-   parts by itself. Without 7-Zip: open PowerShell in that folder and run
-   `cmd /c copy /b OpenKKND3D_1.0.25_win64.zip.001+OpenKKND3D_1.0.25_win64.zip.002+OpenKKND3D_1.0.25_win64.zip.003 OpenKKND3D_1.0.25_win64.zip`,
-   then right click the zip, *Extract All*. Keep every file together: the game needs `OpenKKND3D_Data` and
+The game comes in **3 parts** because one file is too big for a single download:
+`OpenKKND3D_1.0.25_win64.zip.001`, `OpenKKND3D_1.0.25_win64.zip.002` and `OpenKKND3D_1.0.25_win64.zip.003`
+([latest release](https://github.com/playopenz/OpenKKND3D/releases/latest), about 4.9 GB in all).
+
+1. **Download all 3 parts into one folder.**
+2. **Unpack, one of two ways:**
+   - **With 7-Zip** (free, [7-zip.org](https://7-zip.org)): right-click `OpenKKND3D_1.0.25_win64.zip.001`, open it with
+     7-Zip, then *Extract*. 7-Zip joins the parts by itself.
+   - **Without 7-Zip:** open PowerShell in that folder (Shift + right-click in the folder, *Open PowerShell window here*,
+     or type `powershell` in the folder's address bar) and run this one line:
+
+     ```
+     cmd /c copy /b OpenKKND3D_1.0.25_win64.zip.001+OpenKKND3D_1.0.25_win64.zip.002+OpenKKND3D_1.0.25_win64.zip.003 OpenKKND3D_1.0.25_win64.zip
+     ```
+
+     Then right-click `OpenKKND3D_1.0.25_win64.zip` and choose *Extract All*.
+
+   You get the folder `OpenKKND3D_1.0.25`. Keep every file in it together: the game needs `OpenKKND3D_Data` and
    `UnityPlayer.dll` beside it.
-3. **Double-click `OpenKKND3D Launcher.exe`** in the game folder and press **PLAY** (or start `OpenKKND3D.exe` directly).
-   The launcher can also repair the game files (the three dots at its top right).
+3. **Start the game:** double-click `OpenKKND3D Launcher.exe` in that folder and press **PLAY**, or start
+   `OpenKKND3D.exe` directly. The launcher can also repair the game files (the three dots at its top right).
+
+**Check your download (optional):** `RELEASE_SHA256.txt` on the release lists the SHA-256 of every part and of the joined
+zip. In PowerShell: `Get-FileHash OpenKKND3D_1.0.25_win64.zip.001` (and so on for each file). The release also has
+`HOW_TO_INSTALL.txt` with these steps.
+
+**Online matches:** every player needs 1.0.25. A game of another version cannot join.
 
 **For KKnD owners.** OpenKKND3D is a gift for the owners of KKnD. It looks for **KKnD Xtreme** or **KKnD 2: Krossfire**
 from Ziggurat Interactive (Steam or GOG) **installed on the same PC**: owning it is not enough, it must be installed. The
@@ -487,7 +506,7 @@ check reads only your own PC: no network, no account. Don't have it yet? Find KK
 > in your room. Windows asks once for each new game folder. Players who only join are not asked.
 
 **You need:** Windows 10 or 11 (64-bit), a DirectX 11 or 12 graphics card, about 8 GB of free disk space for the game,
-plus room for the parts and the zip while you unpack, and KKnD Xtreme or KKnD 2: Krossfire installed.
+plus about 10 GB more while you unpack (the parts and the zip), and KKnD Xtreme or KKnD 2: Krossfire installed.
 
 **New to KKnD, or back after 30 years?** Read [how to play and all the controls](docs/CONTROLS.md): your first match step
 by step.
@@ -525,8 +544,8 @@ know!
 
 ## Source code
 
-Coming with the release: the game code (C# and shaders) and the complete Unity 6 project will be published here on this
-page, under the licences below.
+The game code (C# and shaders) and the complete Unity 6 project are not on this page yet. They will be published here,
+under the licences below; this section will link them.
 
 ## License
 
