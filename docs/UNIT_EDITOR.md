@@ -265,7 +265,7 @@ them off?
 - **Every building is a free tile** in the BUILDINGS group of its army. It stands **finished**, at full health, the moment
   you place it, under the game's own building rules: on open ground, not on water, a cliff, units or another building. A
   Drill Rig goes only onto a free oil patch, and snaps onto it.
-- **Walls, fences and gates** are buildings too: wall in your test base and see what gets through.
+- **Walls, fences and gates** are buildings too: wall in a base of your own and see what gets through.
 - **Towers** (Guard Tower, Missile Battery, Machine Gun Nest, Grapeshot Cannon) stand in the BASE group and shoot on their
   own, as in a match.
 - **The mobile bases unfold.** Place a **Mobile Outpost** or a **Mobile Clan Hall**, pick it, and press **D** (or click it

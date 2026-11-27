@@ -323,7 +323,7 @@ rigged in **Blender**. The goal: the KKnD you remember, at the standard of a mod
   </tr>
   <tr>
     <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/clips/openkknd3d_G11_ground_camera_rockets.gif"><img src="media/clips/openkknd3d_G11_ground_camera_rockets.gif" alt="The battle seen from the ground: rockets streak past an Evolved cannon tower" width="100%"></a></td>
-    <td width="50%"><img src="media/clips/openkknd3d_G15_evolved_horde.gif" alt="Command the Evolved horde: war mastodons, scorpions and missile crabs march down a desert road" width="100%"></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/clips/openkknd3d_G15_evolved_horde.gif"><img src="media/clips/openkknd3d_G15_evolved_horde.gif" alt="Command the Evolved horde: war mastodons, scorpions and missile crabs march down a desert road" width="100%"></a></td>
   </tr>
 </table>
 
