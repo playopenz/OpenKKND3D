@@ -11,11 +11,8 @@
 </p>
 
 <p align="center">
-  <!-- After the first release, put these two dynamic badges back in place of the static version badge:
   <a href="https://github.com/playopenz/OpenKKND3D/releases/latest"><img src="https://img.shields.io/github/v/release/playopenz/OpenKKND3D?label=version&color=d9721c&style=for-the-badge&cacheSeconds=1800" alt="Latest version"></a>
   <a href="https://github.com/playopenz/OpenKKND3D/releases"><img src="https://img.shields.io/github/downloads/playopenz/OpenKKND3D/total?label=downloads&color=6b7a3a&style=for-the-badge&cacheSeconds=3600" alt="Downloads"></a>
-  -->
-  <a href="docs/CHANGELOG.md"><img src="https://img.shields.io/badge/version-1.0.25-d9721c?style=for-the-badge" alt="Version 1.0.25"></a>
   <a href="#how-to-install"><img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-2b5797?style=for-the-badge" alt="Windows 10 / 11"></a>
   <a href="#2-vs-2-with-your-friends"><img src="https://img.shields.io/badge/online-2%20vs%202-b8312f?style=for-the-badge" alt="2 vs 2 online"></a>
   <a href="#kknd-turns-30-this-is-our-gift-to-every-kknd-owner"><img src="https://img.shields.io/badge/price-free-d9a441?style=for-the-badge" alt="Free"></a>
@@ -26,9 +23,8 @@
 <h2 align="center">OpenKKND3D 1.0.25 for Windows (free, 30th Anniversary Edition)</h2>
 
 <p align="center">
-  <b>The game download comes with the first release on this page</b> (Releases, on the right): it is not up yet.<br>
-  To hear the moment it is, click <b>Watch</b> at the top of this page, then <b>Custom</b> and <b>Releases</b>.<br>
-  <b>Then start in 3 steps:</b> download the Windows zip, unzip it, double-click <code>OpenKKND3D Launcher.exe</code> and press PLAY.<br>
+  <b><a href="https://github.com/playopenz/OpenKKND3D/releases/tag/v1.0.25">Download OpenKKND3D 1.0.25 for Windows</a></b> (Releases, on the right): the game in 3 parts, about 4.9 GB.<br>
+  <b>Then start in 3 steps:</b> download all 3 parts into one folder, open the <code>.001</code> part with 7-Zip and extract, double-click <code>OpenKKND3D Launcher.exe</code> and press PLAY.<br>
   Made for KKnD owners: it needs KKnD Xtreme or KKnD 2: Krossfire (Steam or GOG) installed on the same PC. No account, nothing to buy.<br>
   <a href="#trailer">Trailer</a> |
   <a href="#2-vs-2-with-your-friends">2 vs 2 online</a> |
@@ -468,11 +464,14 @@ experiments to try and tips for balance testing.
 
 ## How to install
 
-1. **Download the Windows zip** (about 4.9 GB) from the first release on this page (Releases, on the right). It is not
-   up yet: click **Watch**, then **Custom** and **Releases**, and GitHub tells you when it is. If the release offers the
-   game in several parts, download every part.
-2. **Unzip it** (right click, *Extract All*). With several parts, unzip them all into the same folder. Keep every file
-   together: the game needs `OpenKKND3D_Data` and `UnityPlayer.dll` beside it.
+1. **Download all 3 parts** of the [1.0.25 release](https://github.com/playopenz/OpenKKND3D/releases/tag/v1.0.25) (about 4.9 GB in all) into one folder:
+   `OpenKKND3D_1.0.25_win64.zip.001`, `.002` and `.003`. The game comes in parts because one game file is too big for a
+   single download.
+2. **Unpack it.** With [7-Zip](https://7-zip.org) (free): open the `.001` part with 7-Zip and extract; 7-Zip joins the
+   parts by itself. Without 7-Zip: open PowerShell in that folder and run
+   `cmd /c copy /b OpenKKND3D_1.0.25_win64.zip.001+OpenKKND3D_1.0.25_win64.zip.002+OpenKKND3D_1.0.25_win64.zip.003 OpenKKND3D_1.0.25_win64.zip`,
+   then right click the zip, *Extract All*. Keep every file together: the game needs `OpenKKND3D_Data` and
+   `UnityPlayer.dll` beside it.
 3. **Double-click `OpenKKND3D Launcher.exe`** in the game folder and press **PLAY** (or start `OpenKKND3D.exe` directly).
    The launcher can also repair the game files (the three dots at its top right).
 
@@ -488,7 +487,7 @@ check reads only your own PC: no network, no account. Don't have it yet? Find KK
 > in your room. Windows asks once for each new game folder. Players who only join are not asked.
 
 **You need:** Windows 10 or 11 (64-bit), a DirectX 11 or 12 graphics card, about 8 GB of free disk space for the game,
-plus room for the zip while you unpack, and KKnD Xtreme or KKnD 2: Krossfire installed.
+plus room for the parts and the zip while you unpack, and KKnD Xtreme or KKnD 2: Krossfire installed.
 
 **New to KKnD, or back after 30 years?** Read [how to play and all the controls](docs/CONTROLS.md): your first match step
 by step.
