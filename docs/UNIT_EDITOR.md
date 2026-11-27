@@ -468,18 +468,6 @@ Bonus: put one **SERIES9 BOT** of each army in the middle of the field and let t
 - **Speed and silence.** X4 gets through long fights fast; SOUND OFF keeps a big test quiet.
 - **Name labels** under the gear (SHOW) make a crowded fight readable.
 
-## Good to know (version 1.0.25)
-
-- A picked **Mammoth Tank** opens the page of OpenZ's Mammoth in the stats box, and its label says OPENZ; its **hover
-  card** shows the tank's true numbers (5040 HP, 760 damage, 18.875 m). The STATS list does not count Mammoth Tanks yet,
-  and a saved Mammoth Tank comes back from LOAD as the OpenZ Mammoth. For a Mammoth Tank test, place the tanks fresh.
-- After a battle with Evolved towers, CLEAR FIELD can leave a few of their broken pieces on the floor.
-- A few words still come from OpenZ: the **?** card says "Blue, red, neutral" for the keys 1 2 3 (Survivors, Evolved,
-  neutral) and still names a flag, which the KKnD field does not have, and the save file is called
-  `openz_custom_stats.json`.
-
-These are on the list for the next update.
-
 ## FAQ
 
 **Does the Unit editor change my matches?**

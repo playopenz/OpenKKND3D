@@ -17,6 +17,7 @@
   <img src="https://img.shields.io/badge/online-2%20vs%202-b8312f?style=for-the-badge" alt="2 vs 2 online">
   <img src="https://img.shields.io/badge/price-free-d9a441?style=for-the-badge" alt="Free">
   <a href="LICENSE"><img src="https://img.shields.io/badge/code-GPL--3.0-444444?style=for-the-badge" alt="GPL-3.0"></a>
+  <a href="https://www.youtube.com/@OpenKKND3d"><img src="https://img.shields.io/badge/YouTube-Open%20KKND%203D-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
 <h2 align="center">
@@ -34,7 +35,8 @@
   <a href="docs/UNIT_EDITOR.md">Unit editor</a> |
   <a href="docs/SCREENSHOTS.md">Screenshots</a> |
   <a href="docs/CHANGELOG.md">What's new</a> |
-  <a href="https://github.com/openkknd3d/OpenKKND3D/issues">Bug list (GitHub Issues)</a>
+  <a href="https://github.com/openkknd3d/OpenKKND3D/issues">Bug list (GitHub Issues)</a> |
+  <a href="https://www.youtube.com/@OpenKKND3d">YouTube</a>
 </p>
 
 ## Trailer
@@ -609,3 +611,5 @@ characters belong to their respective owners. OpenKKND3D was made with admiratio
 **All game assets are original.** No copyrighted material from the original games is used in OpenKKND3D: no original
 sprites, sounds, music, voice recordings, art or logos. Every model, texture, sound, voice, music track and interface
 element was newly made for OpenKKND3D.
+
+[OpenKKND3D on YouTube](https://www.youtube.com/@OpenKKND3d) | [Bug reports and ideas: GitHub Issues](https://github.com/openkknd3d/OpenKKND3D/issues)
