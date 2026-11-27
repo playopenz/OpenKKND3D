@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="media/banner.jpg" alt="OpenKKND3D: Survivors vs Evolved - the 3D fan remake of KKnD for its 30th anniversary" width="100%">
+  <a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/banner.jpg"><img src="media/banner.jpg" alt="OpenKKND3D: Survivors vs Evolved - the 3D fan remake of KKnD for its 30th anniversary" width="100%"></a>
 </p>
 
 <h1 align="center">OpenKKND3D</h1>
@@ -11,21 +11,24 @@
 </p>
 
 <p align="center">
+  <!-- After the first release, put these two dynamic badges back in place of the static version badge:
   <a href="https://github.com/playopenz/OpenKKND3D/releases/latest"><img src="https://img.shields.io/github/v/release/playopenz/OpenKKND3D?label=version&color=d9721c&style=for-the-badge&cacheSeconds=1800" alt="Latest version"></a>
   <a href="https://github.com/playopenz/OpenKKND3D/releases"><img src="https://img.shields.io/github/downloads/playopenz/OpenKKND3D/total?label=downloads&color=6b7a3a&style=for-the-badge&cacheSeconds=3600" alt="Downloads"></a>
-  <img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-2b5797?style=for-the-badge" alt="Windows 10 / 11">
-  <img src="https://img.shields.io/badge/online-2%20vs%202-b8312f?style=for-the-badge" alt="2 vs 2 online">
-  <img src="https://img.shields.io/badge/price-free-d9a441?style=for-the-badge" alt="Free">
+  -->
+  <a href="docs/CHANGELOG.md"><img src="https://img.shields.io/badge/version-1.0.25-d9721c?style=for-the-badge" alt="Version 1.0.25"></a>
+  <a href="#how-to-install"><img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-2b5797?style=for-the-badge" alt="Windows 10 / 11"></a>
+  <a href="#2-vs-2-with-your-friends"><img src="https://img.shields.io/badge/online-2%20vs%202-b8312f?style=for-the-badge" alt="2 vs 2 online"></a>
+  <a href="#kknd-turns-30-this-is-our-gift-to-every-kknd-owner"><img src="https://img.shields.io/badge/price-free-d9a441?style=for-the-badge" alt="Free"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/code-GPL--3.0-444444?style=for-the-badge" alt="GPL-3.0"></a>
   <a href="https://www.youtube.com/@OpenKKND3d"><img src="https://img.shields.io/badge/YouTube-Open%20KKND%203D-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
-<h2 align="center">
-  <a href="https://github.com/playopenz/OpenKKND3D/releases/latest">Download OpenKKND3D 1.0.25 for Windows (free, 30th Anniversary Edition)</a>
-</h2>
+<h2 align="center">OpenKKND3D 1.0.25 for Windows (free, 30th Anniversary Edition)</h2>
 
 <p align="center">
-  <b>Start in 3 steps:</b> download the Windows zip, unzip it, double-click <code>OpenKKND3D Launcher.exe</code> and press PLAY.<br>
+  <b>The game download comes with the first release on this page</b> (Releases, on the right): it is not up yet.<br>
+  To hear the moment it is, click <b>Watch</b> at the top of this page, then <b>Custom</b> and <b>Releases</b>.<br>
+  <b>Then start in 3 steps:</b> download the Windows zip, unzip it, double-click <code>OpenKKND3D Launcher.exe</code> and press PLAY.<br>
   Made for KKnD owners: it needs KKnD Xtreme or KKnD 2: Krossfire (Steam or GOG) installed on the same PC. No account, nothing to buy.<br>
   <a href="#trailer">Trailer</a> |
   <a href="#2-vs-2-with-your-friends">2 vs 2 online</a> |
@@ -109,12 +112,12 @@ teams race for it.
 
 <table>
   <tr>
-    <td width="50%"><a href="media/features/full/openkknd3d_F08_a_real_online_room.jpg"><img src="media/features/web/openkknd3d_F08_a_real_online_room.jpg" alt="The multiplayer room: players pick sides, teams and colours"></a><br><b>A real online room.</b> The host and friends pick sides, teams and colours.</td>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S37_rocket_salvo_over_the_dune.jpg"><img src="media/screenshots/web/openkknd3d_S37_rocket_salvo_over_the_dune.jpg" alt="A real match: a rocket salvo arcs over the dune into the enemy line" width="100%"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/features/full/openkknd3d_F08_a_real_online_room.jpg"><img src="media/features/web/openkknd3d_F08_a_real_online_room.jpg" alt="The multiplayer room: players pick sides, teams and colours"></a><br><b>A real online room.</b> The host and friends pick sides, teams and colours.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S37_rocket_salvo_over_the_dune.jpg"><img src="media/screenshots/web/openkknd3d_S37_rocket_salvo_over_the_dune.jpg" alt="A real match: a rocket salvo arcs over the dune into the enemy line" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="media/making/openkknd3d_W19_real_match_screen_today.jpg"><img src="media/making/openkknd3d_W19_real_match_screen_today.jpg" alt="A real match screen: a Survivors base and tank army with the whole interface in a 2 against 2 match"></a><br><b>A real 2 against 2 match:</b> a Survivors base and tank army, the whole interface.</td>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S17_evolved_column_storms_the_allied_base.jpg"><img src="media/screenshots/web/openkknd3d_S17_evolved_column_storms_the_allied_base.jpg" alt="War mastodons, scorpions and missile crabs charge into a base as a building explodes"></a><br><b>The Evolved column storms an allied base.</b></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/making/openkknd3d_W19_real_match_screen_today.jpg"><img src="media/making/openkknd3d_W19_real_match_screen_today.jpg" alt="A real match screen: a Survivors base and tank army with the whole interface in a 2 against 2 match"></a><br><b>A real 2 against 2 match:</b> a Survivors base and tank army, the whole interface.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S17_evolved_column_storms_the_allied_base.jpg"><img src="media/screenshots/web/openkknd3d_S17_evolved_column_storms_the_allied_base.jpg" alt="War mastodons, scorpions and missile crabs charge into a base as a building explodes"></a><br><b>The Evolved column storms an allied base.</b></td>
   </tr>
 </table>
 
@@ -158,12 +161,12 @@ roads and the same oil.
 
 <table>
   <tr>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S18_survivor_tanks_roll_over_the_bridge.jpg"><img src="media/screenshots/web/openkknd3d_S18_survivor_tanks_roll_over_the_bridge.jpg" alt="Heavy Survivors tanks with their headlights on cross a bridge, a rock arch behind"></a><br><b>A Survivors tank column rolls over the bridge.</b></td>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S47_six_blasts_among_the_rock_pillars.jpg"><img src="media/screenshots/web/openkknd3d_S47_six_blasts_among_the_rock_pillars.jpg" alt="Six blasts among the rock pillars"></a><br><b>Six blasts among the rock pillars.</b></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S18_survivor_tanks_roll_over_the_bridge.jpg"><img src="media/screenshots/web/openkknd3d_S18_survivor_tanks_roll_over_the_bridge.jpg" alt="Heavy Survivors tanks with their headlights on cross a bridge, a rock arch behind"></a><br><b>A Survivors tank column rolls over the bridge.</b></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S47_six_blasts_among_the_rock_pillars.jpg"><img src="media/screenshots/web/openkknd3d_S47_six_blasts_among_the_rock_pillars.jpg" alt="Six blasts among the rock pillars"></a><br><b>Six blasts among the rock pillars.</b></td>
   </tr>
   <tr>
-    <td width="50%"><img src="media/clips/openkknd3d_G12_fire_across_the_bridge.gif" alt="Tanks fire across a river bridge and a rocket answers with a long smoke trail" width="100%"><br><b>Fire across the bridge:</b> a tank fires, a rocket answers with a long smoke trail.</td>
-    <td width="50%"><a href="media/features/full/openkknd3d_F05_bridge_battles.jpg"><img src="media/features/web/openkknd3d_F05_bridge_battles.jpg" alt="Bridge battles: a fireball at a river bridge as two armies clash"></a><br><b>Bridge battles.</b> A fireball at the river as two armies clash.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/clips/openkknd3d_G12_fire_across_the_bridge.gif"><img src="media/clips/openkknd3d_G12_fire_across_the_bridge.gif" alt="Tanks fire across a river bridge and a rocket answers with a long smoke trail" width="100%"></a><br><b>Fire across the bridge:</b> a tank fires, a rocket answers with a long smoke trail.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/features/full/openkknd3d_F05_bridge_battles.jpg"><img src="media/features/web/openkknd3d_F05_bridge_battles.jpg" alt="Bridge battles: a fireball at a river bridge as two armies clash"></a><br><b>Bridge battles.</b> A fireball at the river as two armies clash.</td>
   </tr>
 </table>
 
@@ -211,20 +214,20 @@ It is a **gift for every KKnD owner**. If you have **KKnD Xtreme** or **KKnD 2: 
 installed on your PC (Steam or GOG), OpenKKND3D is yours, free. It will never be sold.
 
 <p align="center">
-  <img src="media/making/openkknd3d_W29_a_gift_for_every_kknd_owner.jpg" alt="A gift for every KKnD owner: the KKnD 1997 battle screen beside the OpenKKND3D battle screen" width="100%">
+  <a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/making/openkknd3d_W29_a_gift_for_every_kknd_owner.jpg"><img src="media/making/openkknd3d_W29_a_gift_for_every_kknd_owner.jpg" alt="A gift for every KKnD owner: the KKnD 1997 battle screen beside the OpenKKND3D battle screen" width="100%"></a>
 </p>
 
 **Then and now.** The original set the standard, and every picture below is a tribute to it: the 1997 classic on the
 left, a matching scene in OpenKKND3D on the right.
 
 <p align="center">
-  <img src="media/making/openkknd3d_W26_then_and_now_30_years_of_glory.jpg" alt="Then and now, 30 years of glory: a tank battle of KKnD 1997 beside a tank battle of OpenKKND3D" width="100%">
+  <a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/making/openkknd3d_W26_then_and_now_30_years_of_glory.jpg"><img src="media/making/openkknd3d_W26_then_and_now_30_years_of_glory.jpg" alt="Then and now, 30 years of glory: a tank battle of KKnD 1997 beside a tank battle of OpenKKND3D" width="100%"></a>
 </p>
 
 <table>
   <tr>
-    <td width="50%"><a href="media/making/openkknd3d_W27_then_and_now_the_survivor_base.jpg"><img src="media/making/openkknd3d_W27_then_and_now_the_survivor_base.jpg" alt="1997 and today: a Survivors base in KKnD 1997 beside a Survivors base with its tank park in OpenKKND3D"></a><br><p align="center"><b>The Survivors base, 1997 and today</b></p></td>
-    <td width="50%"><a href="media/making/openkknd3d_W28_then_and_now_tanks_storm_the_evolved.jpg"><img src="media/making/openkknd3d_W28_then_and_now_tanks_storm_the_evolved.jpg" alt="1997 and today: Survivors tanks storm an Evolved camp in KKnD 1997 and in OpenKKND3D"></a><br><p align="center"><b>Survivors tanks storm the Evolved, 1997 and today</b></p></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/making/openkknd3d_W27_then_and_now_the_survivor_base.jpg"><img src="media/making/openkknd3d_W27_then_and_now_the_survivor_base.jpg" alt="1997 and today: a Survivors base in KKnD 1997 beside a Survivors base with its tank park in OpenKKND3D"></a><br><p align="center"><b>The Survivors base, 1997 and today</b></p></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/making/openkknd3d_W28_then_and_now_tanks_storm_the_evolved.jpg"><img src="media/making/openkknd3d_W28_then_and_now_tanks_storm_the_evolved.jpg" alt="1997 and today: Survivors tanks storm an Evolved camp in KKnD 1997 and in OpenKKND3D"></a><br><p align="center"><b>Survivors tanks storm the Evolved, 1997 and today</b></p></td>
   </tr>
 </table>
 
@@ -235,8 +238,8 @@ drill, build, research, attack.
 
 <table>
   <tr>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S35_survivor_tank_park_in_the_home_base.jpg"><img src="media/screenshots/web/openkknd3d_S35_survivor_tank_park_in_the_home_base.jpg" alt="Rows of Survivors tanks parked among the Outpost, the power station and the guard towers"></a><br><p align="center"><b>The Survivors:</b> guns, armour and steel walls.</p></td>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S54_a_war_mastodon_herd_musters_for_battle.jpg"><img src="media/screenshots/web/openkknd3d_S54_a_war_mastodon_herd_musters_for_battle.jpg" alt="A herd of war mastodons gathers beside the Evolved camp"></a><br><p align="center"><b>The Evolved:</b> mutants, war beasts and bone.</p></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S35_survivor_tank_park_in_the_home_base.jpg"><img src="media/screenshots/web/openkknd3d_S35_survivor_tank_park_in_the_home_base.jpg" alt="Rows of Survivors tanks parked among the Outpost, the power station and the guard towers"></a><br><p align="center"><b>The Survivors:</b> guns, armour and steel walls.</p></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S54_a_war_mastodon_herd_musters_for_battle.jpg"><img src="media/screenshots/web/openkknd3d_S54_a_war_mastodon_herd_musters_for_battle.jpg" alt="A herd of war mastodons gathers beside the Evolved camp"></a><br><p align="center"><b>The Evolved:</b> mutants, war beasts and bone.</p></td>
   </tr>
 </table>
 
@@ -263,30 +266,30 @@ drill, build, research, attack.
 
 <table>
   <tr>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S32_fire_and_tracers_inside_the_evolved_base.jpg"><img src="media/screenshots/web/openkknd3d_S32_fire_and_tracers_inside_the_evolved_base.jpg" alt="A real match: fire and tracers inside the Evolved base" width="100%"></a></td>
-    <td width="50%"><img src="media/clips/openkknd3d_G19_juggernaut.gif" alt="The Survivors Juggernaut opens up with its gatling at night and a truck explodes" width="100%"></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S32_fire_and_tracers_inside_the_evolved_base.jpg"><img src="media/screenshots/web/openkknd3d_S32_fire_and_tracers_inside_the_evolved_base.jpg" alt="A real match: fire and tracers inside the Evolved base" width="100%"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/clips/openkknd3d_G19_juggernaut.gif"><img src="media/clips/openkknd3d_G19_juggernaut.gif" alt="The Survivors Juggernaut opens up with its gatling at night and a truck explodes" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%"><img src="media/clips/openkknd3d_G01_mastodons_at_sunrise.gif" alt="A war mastodon with its gun howdah walks past the rising sun" width="100%"></td>
-    <td width="50%"><img src="media/clips/openkknd3d_G09_missile_crab_launch.gif" alt="Lightning over the Missile Crab as it launches a salvo at a tank" width="100%"></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/clips/openkknd3d_G01_mastodons_at_sunrise.gif"><img src="media/clips/openkknd3d_G01_mastodons_at_sunrise.gif" alt="A war mastodon with its gun howdah walks past the rising sun" width="100%"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/clips/openkknd3d_G09_missile_crab_launch.gif"><img src="media/clips/openkknd3d_G09_missile_crab_launch.gif" alt="Lightning over the Missile Crab as it launches a salvo at a tank" width="100%"></a></td>
   </tr>
 </table>
 
 ## Features
 
 <p align="center">
-  <a href="media/features/full/openkknd3d_F20_build_your_base.jpg"><img src="media/features/web/openkknd3d_F20_build_your_base.jpg" alt="Build your base: a full Evolved base, a building being placed in the build zone and its tooltip with the price" width="100%"></a><br>
+  <a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/features/full/openkknd3d_F20_build_your_base.jpg"><img src="media/features/web/openkknd3d_F20_build_your_base.jpg" alt="Build your base: a full Evolved base, a building being placed in the build zone and its tooltip with the price" width="100%"></a><br>
   <b>Build your base.</b> Place buildings in your build zone and pay with oil.
 </p>
 
 <table>
   <tr>
-    <td width="50%"><a href="media/features/full/openkknd3d_F03_war_beasts.jpg"><img src="media/features/web/openkknd3d_F03_war_beasts.jpg" alt="War beasts: war mastodons, missile crabs, scorpions and the mega beetle"></a><br><b>War beasts.</b> The Evolved ride giant animals into battle: mastodons, missile crabs, scorpions and the mega beetle.</td>
-    <td width="50%"><a href="media/features/full/openkknd3d_F11_walls_gates_and_gun_towers.jpg"><img src="media/features/web/openkknd3d_F11_walls_gates_and_gun_towers.jpg" alt="Walls, gates and gun towers on both sides, by day and at night"></a><br><b>Walls, gates and gun towers.</b> Fortify the base and hold the line.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/features/full/openkknd3d_F03_war_beasts.jpg"><img src="media/features/web/openkknd3d_F03_war_beasts.jpg" alt="War beasts: war mastodons, missile crabs, scorpions and the mega beetle"></a><br><b>War beasts.</b> The Evolved ride giant animals into battle: mastodons, missile crabs, scorpions and the mega beetle.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/features/full/openkknd3d_F11_walls_gates_and_gun_towers.jpg"><img src="media/features/web/openkknd3d_F11_walls_gates_and_gun_towers.jpg" alt="Walls, gates and gun towers on both sides, by day and at night"></a><br><b>Walls, gates and gun towers.</b> Fortify the base and hold the line.</td>
   </tr>
   <tr>
-    <td width="50%"><a href="media/features/full/openkknd3d_F13_storms_rain_and_lightning.jpg"><img src="media/features/web/openkknd3d_F13_storms_rain_and_lightning.jpg" alt="An Evolved base at night in the rain, then lit by a lightning flash"></a><br><b>Storms.</b> Rain falls and a lightning flash lights up the whole night base.</td>
-    <td width="50%"><a href="media/features/full/openkknd3d_F06_match_report_with_charts.jpg"><img src="media/features/web/openkknd3d_F06_match_report_with_charts.jpg" alt="The match report: player rows, the army chart, the unit table and a battle map"></a><br><b>Match report with charts.</b> Score, rank, an army graph and a map of where the fighting was.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/features/full/openkknd3d_F13_storms_rain_and_lightning.jpg"><img src="media/features/web/openkknd3d_F13_storms_rain_and_lightning.jpg" alt="An Evolved base at night in the rain, then lit by a lightning flash"></a><br><b>Storms.</b> Rain falls and a lightning flash lights up the whole night base.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/features/full/openkknd3d_F06_match_report_with_charts.jpg"><img src="media/features/web/openkknd3d_F06_match_report_with_charts.jpg" alt="The match report: player rows, the army chart, the unit table and a battle map"></a><br><b>Match report with charts.</b> Score, rank, an army graph and a map of where the fighting was.</td>
   </tr>
 </table>
 
@@ -311,16 +314,16 @@ rigged in **Blender**. The goal: the KKnD you remember, at the standard of a mod
 
 <table>
   <tr>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S03_war_mastodon_against_the_rising_sun.jpg"><img src="media/screenshots/web/openkknd3d_S03_war_mastodon_against_the_rising_sun.jpg" alt="Low view of a war mastodon with a twin gun turret on its back, the sun rising behind it"></a></td>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S25_close_blast_among_beast_riders.jpg"><img src="media/screenshots/web/openkknd3d_S25_close_blast_among_beast_riders.jpg" alt="Ground view of Evolved riders on war beasts charging past a tank as a shell bursts"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S03_war_mastodon_against_the_rising_sun.jpg"><img src="media/screenshots/web/openkknd3d_S03_war_mastodon_against_the_rising_sun.jpg" alt="Low view of a war mastodon with a twin gun turret on its back, the sun rising behind it"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S25_close_blast_among_beast_riders.jpg"><img src="media/screenshots/web/openkknd3d_S25_close_blast_among_beast_riders.jpg" alt="Ground view of Evolved riders on war beasts charging past a tank as a shell bursts"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S15_tank_column_rolls_into_the_fight.jpg"><img src="media/screenshots/web/openkknd3d_S15_tank_column_rolls_into_the_fight.jpg" alt="Ground-level view of Survivors tanks rolling across the desert toward a burning battle line"></a></td>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S29_fire_pillar_among_the_advancing_tanks.jpg"><img src="media/screenshots/web/openkknd3d_S29_fire_pillar_among_the_advancing_tanks.jpg" alt="A tall column of fire and black smoke rises among the advancing tanks"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S15_tank_column_rolls_into_the_fight.jpg"><img src="media/screenshots/web/openkknd3d_S15_tank_column_rolls_into_the_fight.jpg" alt="Ground-level view of Survivors tanks rolling across the desert toward a burning battle line"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S29_fire_pillar_among_the_advancing_tanks.jpg"><img src="media/screenshots/web/openkknd3d_S29_fire_pillar_among_the_advancing_tanks.jpg" alt="A tall column of fire and black smoke rises among the advancing tanks"></a></td>
   </tr>
   <tr>
-    <td width="50%"><img src="media/clips/openkknd3d_G11_ground_camera_rockets.gif" alt="The battle seen from the ground: rockets streak past an Evolved cannon tower" width="100%"></td>
-    <td width="50%"><img src="media/clips/openkknd3d_G02_night_raid_blast.gif" alt="Night raid: a searchlight outpost under fire, a huge blast throws debris at the camera" width="100%"></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/clips/openkknd3d_G11_ground_camera_rockets.gif"><img src="media/clips/openkknd3d_G11_ground_camera_rockets.gif" alt="The battle seen from the ground: rockets streak past an Evolved cannon tower" width="100%"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/clips/openkknd3d_G02_night_raid_blast.gif"><img src="media/clips/openkknd3d_G02_night_raid_blast.gif" alt="Night raid: a searchlight outpost under fire, a huge blast throws debris at the camera" width="100%"></a></td>
   </tr>
 </table>
 
@@ -328,7 +331,7 @@ Every detail was rebuilt and polished pass after pass, until it felt like KKnD. 
 is now:
 
 <p align="center">
-  <img src="media/making/openkknd3d_W09_desert_blocks_to_dunes.jpg" alt="The desert, from blocks to dunes: blocky cliffs and an early bridge, a mid build, and a real match today" width="100%">
+  <a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/making/openkknd3d_W09_desert_blocks_to_dunes.jpg"><img src="media/making/openkknd3d_W09_desert_blocks_to_dunes.jpg" alt="The desert, from blocks to dunes: blocky cliffs and an early bridge, a mid build, and a real match today" width="100%"></a>
 </p>
 
 ## Behind the scenes
@@ -340,12 +343,12 @@ sounds, voices and numbers, and is tested in real matches until it fights the wa
 
 <table>
   <tr>
-    <td width="50%"><a href="media/making/openkknd3d_W01_missile_crab_sketch_to_game.jpg"><img src="media/making/openkknd3d_W01_missile_crab_sketch_to_game.jpg" alt="Missile Crab from sketch to game: first sketch, concept, 3D model, moving parts in colour, the unit in battle"></a><br><b>Missile Crab, from sketch to game.</b> First sketch, concept, 3D model, its moving parts, and the unit in battle.</td>
-    <td width="50%"><a href="media/making/openkknd3d_W03_war_mastodon_sketch_to_battlefield.jpg"><img src="media/making/openkknd3d_W03_war_mastodon_sketch_to_battlefield.jpg" alt="War Mastodon from sketch to battlefield: sketch, concept, 3D model, moving parts, in game and in a menu film"></a><br><b>War Mastodon, sketch to battlefield.</b> From the first lines to the game and a menu film.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/making/openkknd3d_W01_missile_crab_sketch_to_game.jpg"><img src="media/making/openkknd3d_W01_missile_crab_sketch_to_game.jpg" alt="Missile Crab from sketch to game: first sketch, concept, 3D model, moving parts in colour, the unit in battle"></a><br><b>Missile Crab, from sketch to game.</b> First sketch, concept, 3D model, its moving parts, and the unit in battle.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/making/openkknd3d_W03_war_mastodon_sketch_to_battlefield.jpg"><img src="media/making/openkknd3d_W03_war_mastodon_sketch_to_battlefield.jpg" alt="War Mastodon from sketch to battlefield: sketch, concept, 3D model, moving parts, in game and in a menu film"></a><br><b>War Mastodon, sketch to battlefield.</b> From the first lines to the game and a menu film.</td>
   </tr>
   <tr>
-    <td width="50%"><a href="media/making/openkknd3d_W02_barrage_craft_18_tries.jpg"><img src="media/making/openkknd3d_W02_barrage_craft_18_tries.jpg" alt="Eighteen design rounds of the Barrage Craft above the final 3D model, a mid build and the unit in the game"></a><br><b>18 tries for one Barrage Craft.</b> Every design round, then the model, a mid build and the unit in the game.</td>
-    <td width="50%"><a href="media/making/openkknd3d_W17_juggernaut_drawing_to_steel.jpg"><img src="media/making/openkknd3d_W17_juggernaut_drawing_to_steel.jpg" alt="The Juggernaut from concept to 3D model, moving parts, in game and in two versions of the intro"></a><br><b>Juggernaut, from drawing to steel.</b> Concept, model, moving parts, the game and the intro.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/making/openkknd3d_W02_barrage_craft_18_tries.jpg"><img src="media/making/openkknd3d_W02_barrage_craft_18_tries.jpg" alt="Eighteen design rounds of the Barrage Craft above the final 3D model, a mid build and the unit in the game"></a><br><b>18 tries for one Barrage Craft.</b> Every design round, then the model, a mid build and the unit in the game.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/making/openkknd3d_W17_juggernaut_drawing_to_steel.jpg"><img src="media/making/openkknd3d_W17_juggernaut_drawing_to_steel.jpg" alt="The Juggernaut from concept to 3D model, moving parts, in game and in two versions of the intro"></a><br><b>Juggernaut, from drawing to steel.</b> Concept, model, moving parts, the game and the intro.</td>
   </tr>
 </table>
 
@@ -354,13 +357,13 @@ materials built node by node, before it goes into the game.
 
 <table>
   <tr>
-    <td width="50%"><a href="media/making/openkknd3d_W23_models_finished_in_blender.jpg"><img src="media/making/openkknd3d_W23_models_finished_in_blender.jpg" alt="The Missile Crab open in Blender, its launcher selected, the parts listed on the right"></a><br><b>The Missile Crab in Blender,</b> its launcher selected.</td>
-    <td width="50%"><a href="media/making/openkknd3d_W24_war_mastodon_textures_and_nodes.jpg"><img src="media/making/openkknd3d_W24_war_mastodon_textures_and_nodes.jpg" alt="The War Mastodon in the Blender Shading workspace with its texture maps and material nodes"></a><br><b>Textures and nodes:</b> the War Mastodon in the Shading workspace.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/making/openkknd3d_W23_models_finished_in_blender.jpg"><img src="media/making/openkknd3d_W23_models_finished_in_blender.jpg" alt="The Missile Crab open in Blender, its launcher selected, the parts listed on the right"></a><br><b>The Missile Crab in Blender,</b> its launcher selected.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/making/openkknd3d_W24_war_mastodon_textures_and_nodes.jpg"><img src="media/making/openkknd3d_W24_war_mastodon_textures_and_nodes.jpg" alt="The War Mastodon in the Blender Shading workspace with its texture maps and material nodes"></a><br><b>Textures and nodes:</b> the War Mastodon in the Shading workspace.</td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="media/making/openkknd3d_W25_juggernaut_from_blender_into_the_game.jpg"><img src="media/making/openkknd3d_W25_juggernaut_from_blender_into_the_game.jpg" alt="The Juggernaut in Blender with its turret selected, beside the same tank in battle" width="100%"></a><br>
+  <a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/making/openkknd3d_W25_juggernaut_from_blender_into_the_game.jpg"><img src="media/making/openkknd3d_W25_juggernaut_from_blender_into_the_game.jpg" alt="The Juggernaut in Blender with its turret selected, beside the same tank in battle" width="100%"></a><br>
   <b>From Blender into the game:</b> the Juggernaut with its turret selected, and the same tank in battle.
 </p>
 
@@ -368,7 +371,7 @@ materials built node by node, before it goes into the game.
 editor, with the same units, lights and weather you fight with.
 
 <p align="center">
-  <a href="media/making/openkknd3d_W22_menu_films_shot_in_unity_6.jpg"><img src="media/making/openkknd3d_W22_menu_films_shot_in_unity_6.jpg" alt="A menu film scene open in the Unity 6 editor beside two frames of the finished film" width="100%"></a><br>
+  <a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/making/openkknd3d_W22_menu_films_shot_in_unity_6.jpg"><img src="media/making/openkknd3d_W22_menu_films_shot_in_unity_6.jpg" alt="A menu film scene open in the Unity 6 editor beside two frames of the finished film" width="100%"></a><br>
   <b>Menu films, shot in Unity 6:</b> the film scene in the editor beside two frames of the finished film.
 </p>
 
@@ -378,13 +381,13 @@ own: the rebels, the tank, the bomb of 2079 and the crash zoom out to the crab a
 
 <table>
   <tr>
-    <td width="50%"><a href="media/making/openkknd3d_W14_intro_first_cut_and_final.jpg"><img src="media/making/openkknd3d_W14_intro_first_cut_and_final.jpg" alt="The intro's opening shot in versions 1, 6 and 14, and the finished film with the mushroom cloud"></a><br><b>The intro, first cut and final.</b></td>
-    <td width="50%"><a href="media/making/openkknd3d_W20_juggernaut_in_the_remade_intro.jpg"><img src="media/making/openkknd3d_W20_juggernaut_in_the_remade_intro.jpg" alt="The Juggernaut drives through dark ruins with its headlights on in the remade intro"></a><br><b>The Juggernaut in the remade intro.</b></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/making/openkknd3d_W14_intro_first_cut_and_final.jpg"><img src="media/making/openkknd3d_W14_intro_first_cut_and_final.jpg" alt="The intro's opening shot in versions 1, 6 and 14, and the finished film with the mushroom cloud"></a><br><b>The intro, first cut and final.</b></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/making/openkknd3d_W20_juggernaut_in_the_remade_intro.jpg"><img src="media/making/openkknd3d_W20_juggernaut_in_the_remade_intro.jpg" alt="The Juggernaut drives through dark ruins with its headlights on in the remade intro"></a><br><b>The Juggernaut in the remade intro.</b></td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="media/clips/openkknd3d_G10_the_bomb.gif" alt="2079, the bomb: the remade intro's mushroom cloud over a ruined city and the wall of dust" width="70%"><br>
+  <a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/clips/openkknd3d_G10_the_bomb.gif"><img src="media/clips/openkknd3d_G10_the_bomb.gif" alt="2079, the bomb: the remade intro's mushroom cloud over a ruined city and the wall of dust" width="70%"></a><br>
   <b>2079, the bomb.</b> The mushroom cloud and the wall of dust from the remade intro.
 </p>
 
@@ -395,16 +398,16 @@ storm rolls in, fight on through the rain.
 
 <table>
   <tr>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S13_armoured_column_past_the_rock_spire.jpg"><img src="media/screenshots/web/openkknd3d_S13_armoured_column_past_the_rock_spire.jpg" alt="By day: an armoured column rolls past the rock spire by the river"></a><br><p align="center"><b>Day</b></p></td>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S36_survivor_base_lights_up_at_dusk.jpg"><img src="media/screenshots/web/openkknd3d_S36_survivor_base_lights_up_at_dusk.jpg" alt="At dusk: a Survivors base lights up"></a><br><p align="center"><b>Dusk</b></p></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S13_armoured_column_past_the_rock_spire.jpg"><img src="media/screenshots/web/openkknd3d_S13_armoured_column_past_the_rock_spire.jpg" alt="By day: an armoured column rolls past the rock spire by the river"></a><br><p align="center"><b>Day</b></p></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S36_survivor_base_lights_up_at_dusk.jpg"><img src="media/screenshots/web/openkknd3d_S36_survivor_base_lights_up_at_dusk.jpg" alt="At dusk: a Survivors base lights up"></a><br><p align="center"><b>Dusk</b></p></td>
   </tr>
   <tr>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S34_searchlight_tower_over_the_night_raid.jpg"><img src="media/screenshots/web/openkknd3d_S34_searchlight_tower_over_the_night_raid.jpg" alt="At night: a guard tower throws a searchlight beam across the battlefield while a truck burns"></a><br><p align="center"><b>Night</b></p></td>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S11_survivor_base_at_night_in_the_rain.jpg"><img src="media/screenshots/web/openkknd3d_S11_survivor_base_at_night_in_the_rain.jpg" alt="Rain at night: a walled Survivors base with its lamps and searchlights burning"></a><br><p align="center"><b>Rain</b></p></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S34_searchlight_tower_over_the_night_raid.jpg"><img src="media/screenshots/web/openkknd3d_S34_searchlight_tower_over_the_night_raid.jpg" alt="At night: a guard tower throws a searchlight beam across the battlefield while a truck burns"></a><br><p align="center"><b>Night</b></p></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S11_survivor_base_at_night_in_the_rain.jpg"><img src="media/screenshots/web/openkknd3d_S11_survivor_base_at_night_in_the_rain.jpg" alt="Rain at night: a walled Survivors base with its lamps and searchlights burning"></a><br><p align="center"><b>Rain</b></p></td>
   </tr>
   <tr>
-    <td width="50%"><img src="media/clips/openkknd3d_G05_searchlight_tower.gif" alt="The camera circles a guard tower at night as searchlights sweep and tracers fly" width="100%"></td>
-    <td width="50%"><img src="media/clips/openkknd3d_G18_base_at_night.gif" alt="A slow drift over a large Survivors base at night with lamps and searchlight beams" width="100%"></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/clips/openkknd3d_G05_searchlight_tower.gif"><img src="media/clips/openkknd3d_G05_searchlight_tower.gif" alt="The camera circles a guard tower at night as searchlights sweep and tracers fly" width="100%"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/clips/openkknd3d_G18_base_at_night.gif"><img src="media/clips/openkknd3d_G18_base_at_night.gif" alt="A slow drift over a large Survivors base at night with lamps and searchlight beams" width="100%"></a></td>
   </tr>
 </table>
 
@@ -414,28 +417,28 @@ All screenshots are straight from the game. Click one to open it full size.
 
 <table>
   <tr>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S01_mega_beetle_holds_the_spiked_gate.jpg"><img src="media/screenshots/web/openkknd3d_S01_mega_beetle_holds_the_spiked_gate.jpg" alt="A mega beetle holds the spiked Evolved gate while the battle bursts around it"></a></td>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S55_tank_column_storms_the_evolved_base.jpg"><img src="media/screenshots/web/openkknd3d_S55_tank_column_storms_the_evolved_base.jpg" alt="A tank column storms the Evolved base"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S01_mega_beetle_holds_the_spiked_gate.jpg"><img src="media/screenshots/web/openkknd3d_S01_mega_beetle_holds_the_spiked_gate.jpg" alt="A mega beetle holds the spiked Evolved gate while the battle bursts around it"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S55_tank_column_storms_the_evolved_base.jpg"><img src="media/screenshots/web/openkknd3d_S55_tank_column_storms_the_evolved_base.jpg" alt="A tank column storms the Evolved base"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S02_night_battle_tracers_and_burning_wrecks.jpg"><img src="media/screenshots/web/openkknd3d_S02_night_battle_tracers_and_burning_wrecks.jpg" alt="Night battle: tracers, fire and burning wrecks on the desert floor"></a></td>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S50_rain_over_the_evolved_gate_at_night.jpg"><img src="media/screenshots/web/openkknd3d_S50_rain_over_the_evolved_gate_at_night.jpg" alt="Rain over the Evolved gate at night"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S02_night_battle_tracers_and_burning_wrecks.jpg"><img src="media/screenshots/web/openkknd3d_S02_night_battle_tracers_and_burning_wrecks.jpg" alt="Night battle: tracers, fire and burning wrecks on the desert floor"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S50_rain_over_the_evolved_gate_at_night.jpg"><img src="media/screenshots/web/openkknd3d_S50_rain_over_the_evolved_gate_at_night.jpg" alt="Rain over the Evolved gate at night"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S09_base_under_siege_as_a_tower_blows.jpg"><img src="media/screenshots/web/openkknd3d_S09_base_under_siege_as_a_tower_blows.jpg" alt="A base under siege: a tower blows apart as the Evolved army pours in"></a></td>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S40_rocket_barrage_hits_the_war_mastodons.jpg"><img src="media/screenshots/web/openkknd3d_S40_rocket_barrage_hits_the_war_mastodons.jpg" alt="A rocket barrage hits the war mastodons on a desert road by the river"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S09_base_under_siege_as_a_tower_blows.jpg"><img src="media/screenshots/web/openkknd3d_S09_base_under_siege_as_a_tower_blows.jpg" alt="A base under siege: a tower blows apart as the Evolved army pours in"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S40_rocket_barrage_hits_the_war_mastodons.jpg"><img src="media/screenshots/web/openkknd3d_S40_rocket_barrage_hits_the_war_mastodons.jpg" alt="A rocket barrage hits the war mastodons on a desert road by the river"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S31_beast_pack_against_a_wedge_of_tanks.jpg"><img src="media/screenshots/web/openkknd3d_S31_beast_pack_against_a_wedge_of_tanks.jpg" alt="A beast pack hits a wedge of tanks at the cliff edge"></a></td>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S49_fireball_stops_the_column_at_the_bridge.jpg"><img src="media/screenshots/web/openkknd3d_S49_fireball_stops_the_column_at_the_bridge.jpg" alt="A fireball stops the column at the bridge"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S31_beast_pack_against_a_wedge_of_tanks.jpg"><img src="media/screenshots/web/openkknd3d_S31_beast_pack_against_a_wedge_of_tanks.jpg" alt="A beast pack hits a wedge of tanks at the cliff edge"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S49_fireball_stops_the_column_at_the_bridge.jpg"><img src="media/screenshots/web/openkknd3d_S49_fireball_stops_the_column_at_the_bridge.jpg" alt="A fireball stops the column at the bridge"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S14_night_assault_on_the_evolved_base.jpg"><img src="media/screenshots/web/openkknd3d_S14_night_assault_on_the_evolved_base.jpg" alt="Night assault on the Evolved base"></a></td>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S58_tanks_trade_fire_with_war_mastodons.jpg"><img src="media/screenshots/web/openkknd3d_S58_tanks_trade_fire_with_war_mastodons.jpg" alt="Tanks trade fire with war mastodons"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S14_night_assault_on_the_evolved_base.jpg"><img src="media/screenshots/web/openkknd3d_S14_night_assault_on_the_evolved_base.jpg" alt="Night assault on the Evolved base"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S58_tanks_trade_fire_with_war_mastodons.jpg"><img src="media/screenshots/web/openkknd3d_S58_tanks_trade_fire_with_war_mastodons.jpg" alt="Tanks trade fire with war mastodons"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S38_the_evolved_horde_closes_on_the_outpost.jpg"><img src="media/screenshots/web/openkknd3d_S38_the_evolved_horde_closes_on_the_outpost.jpg" alt="The Evolved horde closes on the outpost as explosions light the sky red"></a></td>
-    <td width="50%"><a href="media/screenshots/full/openkknd3d_S23_shock_ring_over_the_fallen_clan_hall.jpg"><img src="media/screenshots/web/openkknd3d_S23_shock_ring_over_the_fallen_clan_hall.jpg" alt="A shock ring sweeps over the fallen Clan Hall at night"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S38_the_evolved_horde_closes_on_the_outpost.jpg"><img src="media/screenshots/web/openkknd3d_S38_the_evolved_horde_closes_on_the_outpost.jpg" alt="The Evolved horde closes on the outpost as explosions light the sky red"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S23_shock_ring_over_the_fallen_clan_hall.jpg"><img src="media/screenshots/web/openkknd3d_S23_shock_ring_over_the_fallen_clan_hall.jpg" alt="A shock ring sweeps over the fallen Clan Hall at night"></a></td>
   </tr>
 </table>
 
@@ -451,12 +454,12 @@ numbers of a real match.
 
 <table>
   <tr>
-    <td width="50%"><a href="media/unit_editor/ue_06_two_armies_set_up.jpg"><img src="media/unit_editor/web/ue_06_two_armies_set_up.jpg" alt="The Unit editor: Survivors tanks and infantry face Evolved War Mastodons, Mega Beetles and Missile Crabs, with the counts of both sides at the top left"></a><br><b>Set up both armies.</b> Drag units from the dock, X1 to X20 at a time.</td>
-    <td width="50%"><a href="media/unit_editor/ue_13_the_clash_panels_hidden.jpg"><img src="media/unit_editor/web/ue_13_the_clash_panels_hidden.jpg" alt="The clash with the panels hidden: Mammoth Tanks and Juggernauts against War Mastodons, Mega Beetles and Missile Crabs, explosions and acid pools"></a><br><b>Press PLAY.</b> Hide the panels and watch the clash up close.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_06_two_armies_set_up.jpg"><img src="media/unit_editor/web/ue_06_two_armies_set_up.jpg" alt="The Unit editor: Survivors tanks and infantry face Evolved War Mastodons, Mega Beetles and Missile Crabs, with the counts of both sides at the top left"></a><br><b>Set up both armies.</b> Drag units from the dock, X1 to X20 at a time.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_13_the_clash_panels_hidden.jpg"><img src="media/unit_editor/web/ue_13_the_clash_panels_hidden.jpg" alt="The clash with the panels hidden: Mammoth Tanks and Juggernauts against War Mastodons, Mega Beetles and Missile Crabs, explosions and acid pools"></a><br><b>Press PLAY.</b> Hide the panels and watch the clash up close.</td>
   </tr>
   <tr>
-    <td width="50%"><a href="media/unit_editor/ue_18_kknd_against_openz_stat_sets.jpg"><img src="media/unit_editor/web/ue_18_kknd_against_openz_stat_sets.jpg" alt="KKnD against OpenZ: OpenZ robot squads and Heavy Tanks on the Survivors side against Evolved beasts, a picked Heavy Tank with its stat sets"></a><br><b>KKnD against OpenZ.</b> One button brings in the OpenZ robots and tanks.</td>
-    <td width="50%"><a href="media/unit_editor/ue_20_nuke.jpg"><img src="media/unit_editor/web/ue_20_nuke.jpg" alt="At night a nuke lands in an Evolved charge in front of a lit Survivors base: a huge fireball and burning tanks"></a><br><b>Day, night, and a nuke.</b> It hits both sides alike.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_18_kknd_against_openz_stat_sets.jpg"><img src="media/unit_editor/web/ue_18_kknd_against_openz_stat_sets.jpg" alt="KKnD against OpenZ: OpenZ robot squads and Heavy Tanks on the Survivors side against Evolved beasts, a picked Heavy Tank with its stat sets"></a><br><b>KKnD against OpenZ.</b> One button brings in the OpenZ robots and tanks.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_20_nuke.jpg"><img src="media/unit_editor/web/ue_20_nuke.jpg" alt="At night a nuke lands in an Evolved charge in front of a lit Survivors base: a huge fireball and burning tanks"></a><br><b>Day, night, and a nuke.</b> It hits both sides alike.</td>
   </tr>
 </table>
 
@@ -473,8 +476,9 @@ experiments to try and tips for balance testing.
 
 ## How to install
 
-1. **Download the Windows zip** from the [release page](https://github.com/playopenz/OpenKKND3D/releases/latest) (about
-   4.9 GB). If the release page offers the game in several parts, download every part.
+1. **Download the Windows zip** (about 4.9 GB) from the first release on this page (Releases, on the right). It is not
+   up yet: click **Watch**, then **Custom** and **Releases**, and GitHub tells you when it is. If the release offers the
+   game in several parts, download every part.
 2. **Unzip it** (right click, *Extract All*). With several parts, unzip them all into the same folder. Keep every file
    together: the game needs `OpenKKND3D_Data` and `UnityPlayer.dll` beside it.
 3. **Double-click `OpenKKND3D Launcher.exe`** in the game folder and press **PLAY** (or start `OpenKKND3D.exe` directly).

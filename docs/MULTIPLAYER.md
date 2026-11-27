@@ -7,7 +7,7 @@
 **1 vs 1**, **2-1-1** or a **free-for-all**, and fill any empty seat with a bot.
 
 <p align="center">
-  <a href="../media/features/full/openkknd3d_F08_a_real_online_room.jpg"><img src="../media/features/web/openkknd3d_F08_a_real_online_room.jpg" alt="The multiplayer room: players pick sides, teams and colours" width="100%"></a><br>
+  <a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/features/full/openkknd3d_F08_a_real_online_room.jpg"><img src="../media/features/web/openkknd3d_F08_a_real_online_room.jpg" alt="The multiplayer room: players pick sides, teams and colours" width="100%"></a><br>
   <b>A real online room.</b> The host and friends pick sides, teams and colours.
 </p>
 

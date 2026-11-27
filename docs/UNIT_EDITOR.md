@@ -6,7 +6,7 @@
 > limits, on one open field. You set up the war, you give the orders, you watch what happens.
 
 <p align="center">
-  <a href="../media/unit_editor/ue_13_the_clash_panels_hidden.jpg"><img src="../media/unit_editor/web/ue_13_the_clash_panels_hidden.jpg" alt="The clash up close with every panel hidden: Mammoth Tanks and Juggernauts against War Mastodons, Mega Beetles and Missile Crabs, explosions, acid pools and flying debris" width="100%"></a>
+  <a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_13_the_clash_panels_hidden.jpg"><img src="../media/unit_editor/web/ue_13_the_clash_panels_hidden.jpg" alt="The clash up close with every panel hidden: Mammoth Tanks and Juggernauts against War Mastodons, Mega Beetles and Missile Crabs, explosions, acid pools and flying debris" width="100%"></a>
 </p>
 <p align="center"><i>Two armies, one open field, no rules but the game's own. This is what the Unit editor is for.</i></p>
 
@@ -37,7 +37,7 @@ against OpenZ**, the crossover nobody asked for and everybody wants to see. Then
 
 ## Opening it
 
-<p align="center"><a href="../media/unit_editor/ue_01_main_menu_unit_editor.jpg"><img src="../media/unit_editor/web/ue_01_main_menu_unit_editor.jpg" alt="The start screen of OpenKKND3D with UNIT EDITOR lit in the menu on the left, under QUICK GAME, SKIRMISH and MULTIPLAYER" width="100%"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_01_main_menu_unit_editor.jpg"><img src="../media/unit_editor/web/ue_01_main_menu_unit_editor.jpg" alt="The start screen of OpenKKND3D with UNIT EDITOR lit in the menu on the left, under QUICK GAME, SKIRMISH and MULTIPLAYER" width="100%"></a></p>
 <p align="center"><i>UNIT EDITOR sits on the start screen, right under the three ways to play.</i></p>
 
 On the start screen, click **UNIT EDITOR**. A loading picture shows, then the field opens, empty, with the hint
@@ -50,7 +50,7 @@ While the question shows, the field stands still; STAY lets it run on exactly as
 
 ## The screen at a glance
 
-<p align="center"><a href="../media/unit_editor/ue_02_editor_opens_empty_field.jpg"><img src="../media/unit_editor/web/ue_02_editor_opens_empty_field.jpg" alt="The Unit editor as it opens: an empty grid floor with the hint DRAG UNITS UP FROM THE DOCK, the stats box on the right listing the Survivors units, the play bar and the dock at the bottom" width="100%"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_02_editor_opens_empty_field.jpg"><img src="../media/unit_editor/web/ue_02_editor_opens_empty_field.jpg" alt="The Unit editor as it opens: an empty grid floor with the hint DRAG UNITS UP FROM THE DOCK, the stats box on the right listing the Survivors units, the play bar and the dock at the bottom" width="100%"></a></p>
 <p align="center"><i>The editor as it opens: the empty field, the stats box on the right, the play bar and the dock at the bottom.</i></p>
 
 | Part | Where | What it holds |
@@ -66,7 +66,7 @@ Every button has a tooltip: point at it and it tells you what it does and its ke
 
 ## The dock: pick a side, a group, a unit
 
-<p align="center"><a href="../media/unit_editor/ue_04_dock_survivors_vehicles.jpg"><img src="../media/unit_editor/web/ue_04_dock_survivors_vehicles.jpg" alt="The dock on SURVIVORS, group VEHICLES, from Dirt Bike to Series9; the pointer on the MAMMOTH tile shows its tip, and the EXTRAS stand on the right" width="100%"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_04_dock_survivors_vehicles.jpg"><img src="../media/unit_editor/web/ue_04_dock_survivors_vehicles.jpg" alt="The dock on SURVIVORS, group VEHICLES, from Dirt Bike to Series9; the pointer on the MAMMOTH tile shows its tip, and the EXTRAS stand on the right" width="100%"></a></p>
 <p align="center"><i>The dock on SURVIVORS, group VEHICLES. Point at a tile for its tip: here the Mammoth Tank.</i></p>
 
 The dock is the row at the bottom of the screen. From left to right:
@@ -99,7 +99,7 @@ to keep huge fights smooth: **200 units a side and 400 in all** (every soldier c
 
 ## Placing units
 
-<p align="center"><a href="../media/unit_editor/ue_05_placing_three_mammoth_tanks.jpg"><img src="../media/unit_editor/web/ue_05_placing_three_mammoth_tanks.jpg" alt="Placing three Mammoth Tanks with X3: the bar at the top says click the field to place, the range ring of 18.9 m and three footprints lie under the pointer, and the stats box shows the Mammoth Tank's page" width="100%"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_05_placing_three_mammoth_tanks.jpg"><img src="../media/unit_editor/web/ue_05_placing_three_mammoth_tanks.jpg" alt="Placing three Mammoth Tanks with X3: the bar at the top says click the field to place, the range ring of 18.9 m and three footprints lie under the pointer, and the stats box shows the Mammoth Tank's page" width="100%"></a></p>
 <p align="center"><i>Placing with X3: the three footprints, the weapon's range ring (18.9 m for the Mammoth Tank) and the bar at the top.</i></p>
 
 There are two ways to put units down:
@@ -124,7 +124,7 @@ so both armies start at the same moment.
 
 ## Setting up both armies
 
-<p align="center"><a href="../media/unit_editor/ue_06_two_armies_set_up.jpg"><img src="../media/unit_editor/web/ue_06_two_armies_set_up.jpg" alt="Both armies set up and paused: Survivors tanks, rocket craft and infantry on the left facing Evolved infantry, War Mastodons, Mega Beetles, Missile Crabs, Monster Trucks, Dire Wolves and Scorpions on the right; the counts read SURVIVORS 29, EVOLVED 33" width="100%"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_06_two_armies_set_up.jpg"><img src="../media/unit_editor/web/ue_06_two_armies_set_up.jpg" alt="Both armies set up and paused: Survivors tanks, rocket craft and infantry on the left facing Evolved infantry, War Mastodons, Mega Beetles, Missile Crabs, Monster Trucks, Dire Wolves and Scorpions on the right; the counts read SURVIVORS 29, EVOLVED 33" width="100%"></a></p>
 <p align="center"><i>Paused and ready: 29 Survivors against 33 Evolved. The stats list counts each type on the field.</i></p>
 
 A full set-up takes a minute:
@@ -140,7 +140,7 @@ A full set-up takes a minute:
 
 ### The hover card
 
-<p align="center"><a href="../media/unit_editor/ue_07_mammoth_tank_hover_card.jpg"><img src="../media/unit_editor/web/ue_07_mammoth_tank_hover_card.jpg" alt="Close view of the Survivors tank park; the pointer on a Mammoth Tank shows its hover card: 5040 / 5040 HP, BUILD 20 s, HP 5040, DMG 760, RANGE 18.875, DPS 149" width="100%"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_07_mammoth_tank_hover_card.jpg"><img src="../media/unit_editor/web/ue_07_mammoth_tank_hover_card.jpg" alt="Close view of the Survivors tank park; the pointer on a Mammoth Tank shows its hover card: 5040 / 5040 HP, BUILD 20 s, HP 5040, DMG 760, RANGE 18.875, DPS 149" width="100%"></a></p>
 <p align="center"><i>Point at any unit: its card shows its health and five headline numbers.</i></p>
 
 Point at any unit on the field and a small card appears: its picture, name, side and class, its **health right now**, and
@@ -149,7 +149,7 @@ Here the Mammoth Tank: 5040 HP, 760 damage a shot, 18.875 m of reach, 149 damage
 
 ### The stats page of a picked unit
 
-<p align="center"><a href="../media/unit_editor/ue_08_picked_unit_stats_panel.jpg"><img src="../media/unit_editor/web/ue_08_picked_unit_stats_panel.jpg" alt="A picked Juggernaut with its 24 m range ring and its label JUGGERNAUT 3600 / 3600 HP; the stats box shows what it is, its strengths and weaknesses and all 14 stats" width="100%"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_08_picked_unit_stats_panel.jpg"><img src="../media/unit_editor/web/ue_08_picked_unit_stats_panel.jpg" alt="A picked Juggernaut with its 24 m range ring and its label JUGGERNAUT 3600 / 3600 HP; the stats box shows what it is, its strengths and weaknesses and all 14 stats" width="100%"></a></p>
 <p align="center"><i>Click a unit: its range ring on the ground, its label, and its full page in the stats box.</i></p>
 
 **Click** a unit to pick it. Its **range ring** lies on the ground, its name label shows its health, and the stats box
@@ -184,7 +184,7 @@ opens its page:
 
 ### The unit card
 
-<p align="center"><a href="../media/unit_editor/ue_09_unit_card_mega_beetle.jpg"><img src="../media/unit_editor/web/ue_09_unit_card_mega_beetle.jpg" alt="The UNIT CARD of the Mega Beetle, 16 of 18: its picture, Evolved beast, 1500 oil, arcing shells, its strengths and weakness and the 14 stats" width="100%"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_09_unit_card_mega_beetle.jpg"><img src="../media/unit_editor/web/ue_09_unit_card_mega_beetle.jpg" alt="The UNIT CARD of the Mega Beetle, 16 of 18: its picture, Evolved beast, 1500 oil, arcing shells, its strengths and weakness and the 14 stats" width="100%"></a></p>
 <p align="center"><i>The i corner of a tile opens the unit card. Here the Mega Beetle: 4400 HP, acid shells with a 7 m blast.</i></p>
 
 The **i** in a tile's corner (or in a row of the stats list) opens the **UNIT CARD**: a big card with the unit's picture,
@@ -193,7 +193,7 @@ the quickest way to read up on a unit before you place it.
 
 ## Orders for both sides
 
-<p align="center"><a href="../media/unit_editor/ue_10_orders_for_both_sides.jpg"><img src="../media/unit_editor/web/ue_10_orders_for_both_sides.jpg" alt="Units of both sides picked at once: four Survivors tanks and three Evolved War Mastodons with their labels; the stats box reads 4 SURVIVORS 3 EVOLVED picked, Right-click: orders" width="100%"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_10_orders_for_both_sides.jpg"><img src="../media/unit_editor/web/ue_10_orders_for_both_sides.jpg" alt="Units of both sides picked at once: four Survivors tanks and three Evolved War Mastodons with their labels; the stats box reads 4 SURVIVORS 3 EVOLVED picked, Right-click: orders" width="100%"></a></p>
 <p align="center"><i>4 Survivors and 3 Evolved picked at once. In the editor you command both armies.</i></p>
 
 Unlike a match, here **you command both armies**.
@@ -211,7 +211,7 @@ to it. Units also fight on their own, exactly as in a match: whatever comes into
 
 ## The fight: play, pause and speed
 
-<p align="center"><a href="../media/unit_editor/ue_12_play_the_fight_starts.jpg"><img src="../media/unit_editor/web/ue_12_play_the_fight_starts.jpg" alt="Seconds after PLAY at X2: the first tracers and rockets cross the gap between the two infantry lines; the play bar shows PAUSE and X2 lit" width="100%"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_12_play_the_fight_starts.jpg"><img src="../media/unit_editor/web/ue_12_play_the_fight_starts.jpg" alt="Seconds after PLAY at X2: the first tracers and rockets cross the gap between the two infantry lines; the play bar shows PAUSE and X2 lit" width="100%"></a></p>
 <p align="center"><i>Seconds after PLAY at X2: the infantry lines open fire.</i></p>
 
 The play bar sits just above the dock:
@@ -224,13 +224,13 @@ The play bar sits just above the dock:
 - **SOUND ON / OFF**: mutes the battle (weapons, blasts, engines, voices) without touching your volume options. Music and
   interface sounds stay.
 
-<p align="center"><a href="../media/unit_editor/ue_13_the_clash_panels_hidden.jpg"><img src="../media/unit_editor/web/ue_13_the_clash_panels_hidden.jpg" alt="The clash with every panel hidden: Mammoth Tanks and Juggernauts against War Mastodons, Mega Beetles and Missile Crabs, explosions, green acid pools, smoke and debris" width="100%"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_13_the_clash_panels_hidden.jpg"><img src="../media/unit_editor/web/ue_13_the_clash_panels_hidden.jpg" alt="The clash with every panel hidden: Mammoth Tanks and Juggernauts against War Mastodons, Mega Beetles and Missile Crabs, explosions, green acid pools, smoke and debris" width="100%"></a></p>
 <p align="center"><i>Press H (or the eye at the top right) and every panel slides away. Only the war is left.</i></p>
 
 **H**, or the **eye** at the top right, hides every panel (the top bar stays) for a clean view of the fight. Press it again
 to bring them back. Tilt the camera down with the middle mouse button and the editor becomes a battle film.
 
-<p align="center"><a href="../media/unit_editor/ue_14_after_the_fight.jpg"><img src="../media/unit_editor/web/ue_14_after_the_fight.jpg" alt="After the fight: the counts read SURVIVORS 7, EVOLVED 0; the surviving tanks stand among beast corpses, acid pools and burnt ground" width="100%"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_14_after_the_fight.jpg"><img src="../media/unit_editor/web/ue_14_after_the_fight.jpg" alt="After the fight: the counts read SURVIVORS 7, EVOLVED 0; the surviving tanks stand among beast corpses, acid pools and burnt ground" width="100%"></a></p>
 <p align="center"><i>The result: SURVIVORS 7, EVOLVED 0. The counts at the top left tell you who won.</i></p>
 
 **Who won?** The editor has no winner screen: the fight simply runs until one side is gone, or until you stop it. The
@@ -239,7 +239,7 @@ corpses, acid pools and burnt ground stay where the battle was, until you press 
 
 ## Oil, derricks and tankers
 
-<p align="center"><a href="../media/unit_editor/ue_15_oil_patch_and_mobile_derrick.jpg"><img src="../media/unit_editor/web/ue_15_oil_patch_and_mobile_derrick.jpg" alt="An oil patch placed from the EXTRAS with its label OIL FIELD 75,000, and a picked Mobile Derrick with the hint CLICK THE OIL OR PRESS D: DEPLOY; its stats page says it sets up an oil derrick on a free oil patch" width="100%"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_15_oil_patch_and_mobile_derrick.jpg"><img src="../media/unit_editor/web/ue_15_oil_patch_and_mobile_derrick.jpg" alt="An oil patch placed from the EXTRAS with its label OIL FIELD 75,000, and a picked Mobile Derrick with the hint CLICK THE OIL OR PRESS D: DEPLOY; its stats page says it sets up an oil derrick on a free oil patch" width="100%"></a></p>
 <p align="center"><i>An oil patch (75,000 oil) and a picked Mobile Derrick: CLICK THE OIL OR PRESS D: DEPLOY.</i></p>
 
 KKnD is a war for oil, and the editor has the real thing:
@@ -250,7 +250,7 @@ KKnD is a war for oil, and the editor has the real thing:
 3. **Click the oil patch**: the derrick drives there and unfolds into a **Drill Rig**, with the match's own animation and
    sound. On or beside a patch, **D** does the same.
 
-<p align="center"><a href="../media/unit_editor/ue_16_drill_rig_tanker_power_station.jpg"><img src="../media/unit_editor/web/ue_16_drill_rig_tanker_power_station.jpg" alt="The derrick has unfolded into a Drill Rig on the patch; a Tanker loads at it, and a Power Station placed from the BUILDINGS group stands beside it with its own tanker" width="100%"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_16_drill_rig_tanker_power_station.jpg"><img src="../media/unit_editor/web/ue_16_drill_rig_tanker_power_station.jpg" alt="The derrick has unfolded into a Drill Rig on the patch; a Tanker loads at it, and a Power Station placed from the BUILDINGS group stands beside it with its own tanker" width="100%"></a></p>
 <p align="center"><i>The rig pumps, a Tanker loads, a Power Station waits for the oil.</i></p>
 
 Add a **Power Station** from the BUILDINGS group and the oil run begins: **Tankers** drive from the rig to the station and
@@ -259,7 +259,7 @@ them off?
 
 ## Bases and buildings
 
-<p align="center"><a href="../media/unit_editor/ue_17_evolved_base_under_attack.jpg"><img src="../media/unit_editor/web/ue_17_evolved_base_under_attack.jpg" alt="An Evolved base built from free building tiles, the Alchemy Hall, the Beast Enclosure, the Blacksmith, a Power Station and a Clan Hall, stormed by a Survivors column of tanks and infantry" width="100%"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_17_evolved_base_under_attack.jpg"><img src="../media/unit_editor/web/ue_17_evolved_base_under_attack.jpg" alt="An Evolved base built from free building tiles, the Alchemy Hall, the Beast Enclosure, the Blacksmith, a Power Station and a Clan Hall, stormed by a Survivors column of tanks and infantry" width="100%"></a></p>
 <p align="center"><i>An Evolved base built from free tiles in seconds, and a Survivors column already storming it.</i></p>
 
 - **Every building is a free tile** in the BUILDINGS group of its army. It stands **finished**, at full health, the moment
@@ -276,7 +276,7 @@ of the best shows the editor has.
 
 ## KKnD against OpenZ
 
-<p align="center"><a href="../media/unit_editor/ue_18_kknd_against_openz_stat_sets.jpg"><img src="../media/unit_editor/web/ue_18_kknd_against_openz_stat_sets.jpg" alt="The OPENZ button is on: the dock shows OpenZ's ROBOTS, VEHICLES, GUNS and SPECIAL; OpenZ robot squads and tanks stand on the Survivors side against Evolved beasts; a picked OpenZ Heavy Tank shows its four stat sets OpenZ, ZodEngine, Z-Wiki and Custom" width="100%"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_18_kknd_against_openz_stat_sets.jpg"><img src="../media/unit_editor/web/ue_18_kknd_against_openz_stat_sets.jpg" alt="The OPENZ button is on: the dock shows OpenZ's ROBOTS, VEHICLES, GUNS and SPECIAL; OpenZ robot squads and tanks stand on the Survivors side against Evolved beasts; a picked OpenZ Heavy Tank shows its four stat sets OpenZ, ZodEngine, Z-Wiki and Custom" width="100%"></a></p>
 <p align="center"><i>OpenZ's robots and Heavy Tanks fight for the Survivors against War Mastodons and Missile Crabs.</i></p>
 
 OpenKKND3D runs on the engine of **OpenZ**, the 3D fan remake of Z (1996), and its units live inside the game. The
@@ -286,7 +286,7 @@ OpenKKND3D runs on the engine of **OpenZ**, the 3D fan remake of Z (1996), and i
 - **VEHICLES**: jeeps, light, medium and heavy tanks, the Mammoth and the Bison, the APC, the missile launcher and the
   crane, each with its driver.
 - **GUNS**: gatling, gun, howitzer and missile cannon.
-- **SPECIAL**: OpenZ's heroes, the shuttle, and six test explosions to drag onto the field.
+- **SPECIAL**: OpenZ's heroes, the shuttle, and six kinds of explosion to drag onto the field.
 
 They join the side the EVOLVED / SURVIVORS switch shows, and they fight under the KKnD rules, with health on the KKnD scale
 (the label of a picked OpenZ Heavy Tank reads *3500 / 3500 HP*). Press **3** for **neutral**: OpenZ vehicles and guns then
@@ -311,7 +311,7 @@ in the editor only: **KKnD matches always play the game's own rules.**
 
 ## The extras: oil, boxes, platforms and the nuke
 
-<p align="center"><a href="../media/unit_editor/ue_20_nuke.jpg"><img src="../media/unit_editor/web/ue_20_nuke.jpg" alt="At night the NUKE lands in an Evolved charge in front of a Survivors base: a huge fireball, burning tanks and flying debris" width="100%"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_20_nuke.jpg"><img src="../media/unit_editor/web/ue_20_nuke.jpg" alt="At night the NUKE lands in an Evolved charge in front of a Survivors base: a huge fireball, burning tanks and flying debris" width="100%"></a></p>
 <p align="center"><i>The NUKE lands in the Evolved charge. It does not care whose side you are on.</i></p>
 
 The EXTRAS at the right of the dock belong to nobody:
@@ -328,7 +328,7 @@ The EXTRAS at the right of the dock belong to nobody:
 
 ## Backgrounds, day and night
 
-<p align="center"><a href="../media/unit_editor/ue_03_background_menu_desert_floor.jpg"><img src="../media/unit_editor/web/ue_03_background_menu_desert_floor.jpg" alt="The gear's menu open: VIEW with the zoom, BACKGROUND with twelve floor styles from Survey grid to Desert dunes, the DAY / NIGHT switch, and the SHOW options; the field wears the Desert dunes floor" width="100%"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_03_background_menu_desert_floor.jpg"><img src="../media/unit_editor/web/ue_03_background_menu_desert_floor.jpg" alt="The gear's menu open: VIEW with the zoom, BACKGROUND with twelve floor styles from Survey grid to Desert dunes, the DAY / NIGHT switch, and the SHOW options; the field wears the Desert dunes floor" width="100%"></a></p>
 <p align="center"><i>The gear: twelve floors, DAY / NIGHT, and what to show. Desert dunes (12) feels most like KKnD.</i></p>
 
 The **gear** at the top left, beside the counts, opens two things:
@@ -340,7 +340,7 @@ The **gear** at the top left, beside the counts, opens two things:
   Beside it, **DAY / NIGHT**. Under **SHOW**: floor lines, a **name label on every unit** (great in big fights), and the
   floor's light motion.
 
-<p align="center"><a href="../media/unit_editor/ue_19_night_battle.jpg"><img src="../media/unit_editor/web/ue_19_night_battle.jpg" alt="NIGHT in the Unit editor: a Survivors base with lit windows, Guard Tower searchlights and tank headlights, tracers flying into an Evolved charge of War Mastodons and Monster Trucks" width="100%"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_19_night_battle.jpg"><img src="../media/unit_editor/web/ue_19_night_battle.jpg" alt="NIGHT in the Unit editor: a Survivors base with lit windows, Guard Tower searchlights and tank headlights, tracers flying into an Evolved charge of War Mastodons and Monster Trucks" width="100%"></a></p>
 <p align="center"><i>NIGHT: searchlights, headlights, lit windows and tracers in the dark.</i></p>
 
 **NIGHT** fades the field into a moonlit night in a second, even while paused: lamps, windows, headlights and the Guard
@@ -363,7 +363,7 @@ To compare KKnD units, use the STATS list and the unit cards: every KKnD number 
 
 ## SAVE, LOAD, SHARE and RESET STATS
 
-<p align="center"><a href="../media/unit_editor/ue_11_load_a_saved_setup.jpg"><img src="../media/unit_editor/web/ue_11_load_a_saved_setup.jpg" alt="The LOAD A FILE window over the field: the saved file openz_custom_stats.json with its date, the box Also load its units ticked, OPEN FOLDER and LOAD" width="100%"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_11_load_a_saved_setup.jpg"><img src="../media/unit_editor/web/ue_11_load_a_saved_setup.jpg" alt="The LOAD A FILE window over the field: the saved file openz_custom_stats.json with its date, the box Also load its units ticked, OPEN FOLDER and LOAD" width="100%"></a></p>
 <p align="center"><i>LOAD: your saved files, newest first, with "Also load its units" for the whole field.</i></p>
 
 All four are in the top bar.
