@@ -53,6 +53,7 @@ In the seat tables (SKIRMISH and the online room) a click on a cell steps it for
 |---|---|
 | W A S D, arrow keys | Scroll the map |
 | Mouse at the screen edge | Edge scroll (EDGE SCROLL and SCROLL SPEED in OPTIONS > GAME) |
+| Hold **Shift** while scrolling | Scroll twice as fast; keep a scroll key held and it speeds up further (SCROLL SPEED up to 300 % in OPTIONS > GAME) |
 | Mouse wheel | Zoom in and out |
 | Right drag | Drag the view |
 | Middle mouse drag | Turn and tilt the view: watch the battle in full 3D from any angle |
