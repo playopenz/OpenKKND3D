@@ -11,7 +11,7 @@ https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 In short, you may share and adapt these assets as long as you:
 
-- **give credit** to OpenKKND3D (https://github.com/openkknd3d/OpenKKND3D), and to OpenZ for the parts that come from the
+- **give credit** to OpenKKND3D (https://github.com/playopenz/OpenKKND3D), and to OpenZ for the parts that come from the
   OpenZ engine,
 - **do not use them commercially** in any way, and
 - **share your adaptations under the same licence**.

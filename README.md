@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/openkknd3d/OpenKKND3D/releases/latest"><img src="https://img.shields.io/github/v/release/openkknd3d/OpenKKND3D?label=version&color=d9721c&style=for-the-badge&cacheSeconds=1800" alt="Latest version"></a>
-  <a href="https://github.com/openkknd3d/OpenKKND3D/releases"><img src="https://img.shields.io/github/downloads/openkknd3d/OpenKKND3D/total?label=downloads&color=6b7a3a&style=for-the-badge&cacheSeconds=3600" alt="Downloads"></a>
+  <a href="https://github.com/playopenz/OpenKKND3D/releases/latest"><img src="https://img.shields.io/github/v/release/playopenz/OpenKKND3D?label=version&color=d9721c&style=for-the-badge&cacheSeconds=1800" alt="Latest version"></a>
+  <a href="https://github.com/playopenz/OpenKKND3D/releases"><img src="https://img.shields.io/github/downloads/playopenz/OpenKKND3D/total?label=downloads&color=6b7a3a&style=for-the-badge&cacheSeconds=3600" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-2b5797?style=for-the-badge" alt="Windows 10 / 11">
   <img src="https://img.shields.io/badge/online-2%20vs%202-b8312f?style=for-the-badge" alt="2 vs 2 online">
   <img src="https://img.shields.io/badge/price-free-d9a441?style=for-the-badge" alt="Free">
@@ -21,7 +21,7 @@
 </p>
 
 <h2 align="center">
-  <a href="https://github.com/openkknd3d/OpenKKND3D/releases/latest">Download OpenKKND3D 1.0.25 for Windows (free, 30th Anniversary Edition)</a>
+  <a href="https://github.com/playopenz/OpenKKND3D/releases/latest">Download OpenKKND3D 1.0.25 for Windows (free, 30th Anniversary Edition)</a>
 </h2>
 
 <p align="center">
@@ -35,7 +35,7 @@
   <a href="docs/UNIT_EDITOR.md">Unit editor</a> |
   <a href="docs/SCREENSHOTS.md">Screenshots</a> |
   <a href="docs/CHANGELOG.md">What's new</a> |
-  <a href="https://github.com/openkknd3d/OpenKKND3D/issues">Bug list (GitHub Issues)</a> |
+  <a href="https://github.com/playopenz/OpenKKND3D/issues">Bug list (GitHub Issues)</a> |
   <a href="https://www.youtube.com/@OpenKKND3d">YouTube</a>
 </p>
 
@@ -471,7 +471,7 @@ experiments to try and tips for balance testing.
 
 ## How to install
 
-1. **Download the Windows zip** from the [release page](https://github.com/openkknd3d/OpenKKND3D/releases/latest) (about
+1. **Download the Windows zip** from the [release page](https://github.com/playopenz/OpenKKND3D/releases/latest) (about
    4.9 GB). If the release page offers the game in several parts, download every part.
 2. **Unzip it** (right click, *Extract All*). With several parts, unzip them all into the same folder. Keep every file
    together: the game needs `OpenKKND3D_Data` and `UnityPlayer.dll` beside it.
@@ -517,10 +517,10 @@ This is a celebration, and every KKnD fan is part of it. Play it, report every b
 see next. Every single report gets read.
 
 <h3 align="center">
-  <a href="https://github.com/openkknd3d/OpenKKND3D/issues">Bug reports, ideas and wishes: GitHub Issues</a>
+  <a href="https://github.com/playopenz/OpenKKND3D/issues">Bug reports, ideas and wishes: GitHub Issues</a>
 </h3>
 
-On [**GitHub Issues**](https://github.com/openkknd3d/OpenKKND3D/issues) you can see every bug that is already reported,
+On [**GitHub Issues**](https://github.com/playopenz/OpenKKND3D/issues) you can see every bug that is already reported,
 add a thumbs up or a comment, and follow the fix. Screenshots and short clips help squash bugs much faster.
 
 **Enjoying it?** Drop a star on this page, grab three friends for a 2 vs 2, and share OpenKKND3D with every KKnD fan you
@@ -612,4 +612,4 @@ characters belong to their respective owners. OpenKKND3D was made with admiratio
 sprites, sounds, music, voice recordings, art or logos. Every model, texture, sound, voice, music track and interface
 element was newly made for OpenKKND3D.
 
-[OpenKKND3D on YouTube](https://www.youtube.com/@OpenKKND3d) | [Bug reports and ideas: GitHub Issues](https://github.com/openkknd3d/OpenKKND3D/issues)
+[OpenKKND3D on YouTube](https://www.youtube.com/@OpenKKND3d) | [Bug reports and ideas: GitHub Issues](https://github.com/playopenz/OpenKKND3D/issues)
