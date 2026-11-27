@@ -52,6 +52,10 @@ https://github.com/user-attachments/assets/49c7af31-6cee-4645-8ca1-94c2296adcff
     <td width="50%"><img src="media/clips/openkknd3d_G03_through_the_gunline.gif" alt="The camera dives from the sky into a wedge of Survivors tanks as they open fire" width="100%"></td>
     <td width="50%"><img src="media/clips/openkknd3d_G04_iron_column.gif" alt="A Survivors tank column rolls over a bridge at dusk, headlights on" width="100%"></td>
   </tr>
+  <tr>
+    <td width="50%"><img src="media/clips/openkknd3d_G15_evolved_horde.gif" alt="Command the Evolved horde: war mastodons, scorpions and missile crabs march down a desert road" width="100%"></td>
+    <td width="50%"><img src="media/clips/openkknd3d_G20_bridge_fight.gif" alt="An online match: rockets, a green acid pool and blasts at a river bridge" width="100%"><br><b>Online match:</b> rockets, a green acid pool and blasts at a river bridge.</td>
+  </tr>
 </table>
 
 ## Welcome back to the wasteland
@@ -106,7 +110,7 @@ teams race for it.
 <table>
   <tr>
     <td width="50%"><a href="media/features/full/openkknd3d_F08_a_real_online_room.jpg"><img src="media/features/web/openkknd3d_F08_a_real_online_room.jpg" alt="The multiplayer room: players pick sides, teams and colours"></a><br><b>A real online room.</b> The host and friends pick sides, teams and colours.</td>
-    <td width="50%"><img src="media/clips/openkknd3d_G20_bridge_fight.gif" alt="An online match: rockets, a green acid pool and blasts at a river bridge" width="100%"><br><b>Online match:</b> rockets, a green acid pool and blasts at a river bridge.</td>
+    <td width="50%"><a href="media/screenshots/full/openkknd3d_S37_rocket_salvo_over_the_dune.jpg"><img src="media/screenshots/web/openkknd3d_S37_rocket_salvo_over_the_dune.jpg" alt="A real match: a rocket salvo arcs over the dune into the enemy line" width="100%"></a></td>
   </tr>
   <tr>
     <td width="50%"><a href="media/making/openkknd3d_W19_real_match_screen_today.jpg"><img src="media/making/openkknd3d_W19_real_match_screen_today.jpg" alt="A real match screen: a Survivors base and tank army with the whole interface in a 2 against 2 match"></a><br><b>A real 2 against 2 match:</b> a Survivors base and tank army, the whole interface.</td>
@@ -259,7 +263,7 @@ drill, build, research, attack.
 
 <table>
   <tr>
-    <td width="50%"><img src="media/clips/openkknd3d_G15_evolved_horde.gif" alt="Command the Evolved horde: war mastodons, scorpions and missile crabs march down a desert road" width="100%"></td>
+    <td width="50%"><a href="media/screenshots/full/openkknd3d_S32_fire_and_tracers_inside_the_evolved_base.jpg"><img src="media/screenshots/web/openkknd3d_S32_fire_and_tracers_inside_the_evolved_base.jpg" alt="A real match: fire and tracers inside the Evolved base" width="100%"></a></td>
     <td width="50%"><img src="media/clips/openkknd3d_G19_juggernaut.gif" alt="The Survivors Juggernaut opens up with its gatling at night and a truck explodes" width="100%"></td>
   </tr>
   <tr>
