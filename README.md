@@ -113,7 +113,7 @@ teams race for it.
 <table>
   <tr>
     <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/features/full/openkknd3d_F08_a_real_online_room.jpg"><img src="media/features/web/openkknd3d_F08_a_real_online_room.jpg" alt="The multiplayer room: players pick sides, teams and colours"></a><br><b>A real online room.</b> The host and friends pick sides, teams and colours.</td>
-    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S37_rocket_salvo_over_the_dune.jpg"><img src="media/screenshots/web/openkknd3d_S37_rocket_salvo_over_the_dune.jpg" alt="A real match: a rocket salvo arcs over the dune into the enemy line" width="100%"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S37_rocket_salvo_over_the_dune.jpg"><img src="media/screenshots/web/openkknd3d_S37_rocket_salvo_over_the_dune.jpg" alt="A real match: a rocket salvo arcs over the dune into the enemy line" width="100%"></a><br><b>A real match:</b> a Survivors tank army fires a rocket salvo over the dune.</td>
   </tr>
   <tr>
     <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/making/openkknd3d_W19_real_match_screen_today.jpg"><img src="media/making/openkknd3d_W19_real_match_screen_today.jpg" alt="A real match screen: a Survivors base and tank army with the whole interface in a 2 against 2 match"></a><br><b>A real 2 against 2 match:</b> a Survivors base and tank army, the whole interface.</td>
@@ -314,11 +314,11 @@ rigged in **Blender**. The goal: the KKnD you remember, at the standard of a mod
 
 <table>
   <tr>
-    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S03_war_mastodon_against_the_rising_sun.jpg"><img src="media/screenshots/web/openkknd3d_S03_war_mastodon_against_the_rising_sun.jpg" alt="Low view of a war mastodon with a twin gun turret on its back, the sun rising behind it"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S41_rocket_arcs_rain_on_the_bone_fence.jpg"><img src="media/screenshots/web/openkknd3d_S41_rocket_arcs_rain_on_the_bone_fence.jpg" alt="Rocket arcs with long smoke trails rain down on an Evolved bone fence and its gate"></a></td>
     <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S25_close_blast_among_beast_riders.jpg"><img src="media/screenshots/web/openkknd3d_S25_close_blast_among_beast_riders.jpg" alt="Ground view of Evolved riders on war beasts charging past a tank as a shell bursts"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S15_tank_column_rolls_into_the_fight.jpg"><img src="media/screenshots/web/openkknd3d_S15_tank_column_rolls_into_the_fight.jpg" alt="Ground-level view of Survivors tanks rolling across the desert toward a burning battle line"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S39_rocket_volley_into_the_bone_hall.jpg"><img src="media/screenshots/web/openkknd3d_S39_rocket_volley_into_the_bone_hall.jpg" alt="A rocket volley streaks into an Evolved bone hall as Survivors tanks push in"></a></td>
     <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S29_fire_pillar_among_the_advancing_tanks.jpg"><img src="media/screenshots/web/openkknd3d_S29_fire_pillar_among_the_advancing_tanks.jpg" alt="A tall column of fire and black smoke rises among the advancing tanks"></a></td>
   </tr>
   <tr>
@@ -398,7 +398,7 @@ storm rolls in, fight on through the rain.
 
 <table>
   <tr>
-    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S13_armoured_column_past_the_rock_spire.jpg"><img src="media/screenshots/web/openkknd3d_S13_armoured_column_past_the_rock_spire.jpg" alt="By day: an armoured column rolls past the rock spire by the river"></a><br><p align="center"><b>Day</b></p></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S15_tank_column_rolls_into_the_fight.jpg"><img src="media/screenshots/web/openkknd3d_S15_tank_column_rolls_into_the_fight.jpg" alt="By day: Survivors tanks roll across the desert under a clear sky toward the battle line"></a><br><p align="center"><b>Day</b></p></td>
     <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_S36_survivor_base_lights_up_at_dusk.jpg"><img src="media/screenshots/web/openkknd3d_S36_survivor_base_lights_up_at_dusk.jpg" alt="At dusk: a Survivors base lights up"></a><br><p align="center"><b>Dusk</b></p></td>
   </tr>
   <tr>
