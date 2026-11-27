@@ -48,12 +48,12 @@
 
 https://github.com/user-attachments/assets/49c7af31-6cee-4645-8ca1-94c2296adcff
 
-<p align="center"><b>The story trailer</b> (0:39): the bomb, the ruins, both armies and a desert on fire. The war is back.</p>
+<p align="center"><b>The story trailer</b> (0:38): the bomb, the ruins, both armies and a desert on fire. The war is back.</p>
 
 <table>
   <tr>
-    <td width="50%"><img src="media/clips/openkknd3d_G03_through_the_gunline.gif" alt="The camera dives from the sky into a wedge of Survivors tanks as they open fire" width="100%"></td>
-    <td width="50%"><img src="media/clips/openkknd3d_G04_iron_column.gif" alt="A Survivors tank column rolls over a bridge at dusk, headlights on" width="100%"></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/clips/openkknd3d_G03_through_the_gunline.gif"><img src="media/clips/openkknd3d_G03_through_the_gunline.gif" alt="The camera dives from the sky into a wedge of Survivors tanks as they open fire" width="100%"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/clips/openkknd3d_G04_iron_column.gif"><img src="media/clips/openkknd3d_G04_iron_column.gif" alt="A Survivors tank column rolls over a bridge at dusk, headlights on" width="100%"></a></td>
   </tr>
   <tr>
     <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/clips/openkknd3d_G02_night_raid_blast.gif"><img src="media/clips/openkknd3d_G02_night_raid_blast.gif" alt="Night raid: a searchlight outpost under fire, a huge blast throws debris at the camera" width="100%"></a></td>
