@@ -31,6 +31,7 @@
   <a href="#how-to-install">How to install</a> |
   <a href="docs/CONTROLS.md">How to play</a> |
   <a href="docs/MULTIPLAYER.md">Multiplayer guide</a> |
+  <a href="docs/UNIT_EDITOR.md">Unit editor</a> |
   <a href="docs/SCREENSHOTS.md">Screenshots</a> |
   <a href="docs/CHANGELOG.md">What's new</a> |
   <a href="https://github.com/openkknd3d/OpenKKND3D/issues">Bug list (GitHub Issues)</a>
@@ -64,6 +65,8 @@ KKnD threw two armies into a burnt-out desert in 1997 and never let go. Thirty y
 - **[Secrets of the wasteland.](#secrets-of-the-wasteland)** A locked tech bunker with a bonus robot inside, and relics of
   the past waiting for a driver.
 - **[Both armies, rebuilt.](#whats-inside)** Survivors and Evolved: every soldier, vehicle, war beast, tower and building.
+- **[A sandbox for every unit.](#unit-editor)** The Unit editor: set up any battle you can think of, command both sides,
+  and settle the old arguments.
 - **[A gift for 30 years of glory.](#kknd-turns-30-this-is-our-gift-to-every-kknd-owner)** Free for every KKnD owner, made
   in **Unity 6** with models built in **Blender**.
 
@@ -249,7 +252,7 @@ drill, build, research, attack.
 - **A CPU that fights back** on EASY, MEDIUM, HARD and **MAYHEM**. It builds an army, attacks in growing waves, falls back
   when beaten and comes again.
 - **Every way to play:** QUICK GAME against the CPU, SKIRMISH with four seats, teams and bots, **online multiplayer** for up
-  to four, and the **Unit editor**.
+  to four, and the **[Unit editor](#unit-editor)** sandbox.
 - **Match report and high scores:** army charts, a map of where the fighting was, a score and a rank from SCRAP COLLECTOR to
   **WASTELAND KING**.
 - **Comfort for today:** tactical pause, control groups, MODERN or CLASSIC mouse controls, and the intro film remade.
@@ -436,16 +439,33 @@ All screenshots are straight from the game. Click one to open it full size.
 
 ## Unit editor
 
-A playground for every unit in the game, opened right from the start screen with **UNIT EDITOR**. No bases, no CPU, no
-winner: drop the infantry, vehicles, war beasts, towers and buildings of **both** sides onto an open field, give orders to
-either army and press **FIGHT** to watch them clash with the game's real numbers. How many Riflemen does it take to stop an
-Anaconda Tank? What do three Missile Crabs do to a line of Guard Towers? Put them down and find out.
+**Your own wasteland sandbox.** Click **UNIT EDITOR** on the start screen and you get an open battlefield with every
+soldier, vehicle, war beast, tower and building of **both armies**: free, no build times, no CPU, no rules but the game's
+own. Drop twenty Riflemen in front of a Mammoth Tank, a herd of War Mastodons into a line of Guard Towers, or a whole Evolved
+base for a Survivors column to storm. You command **both sides**, press **PLAY**, and watch them fight with exactly the
+numbers of a real match.
 
-Place whole groups at once, mirror one army onto the other side, watch a derrick unfold into a drill rig, then pause, step
-or speed up the battle. A switch brings in the OpenZ robots and vehicles too: **KKnD against OpenZ**, just for fun. Save
-your set-up by name and load it again later.
+<table>
+  <tr>
+    <td width="50%"><a href="media/unit_editor/ue_06_two_armies_set_up.jpg"><img src="media/unit_editor/web/ue_06_two_armies_set_up.jpg" alt="The Unit editor: Survivors tanks and infantry face Evolved War Mastodons, Mega Beetles and Missile Crabs, with the stats list counting every type on the field"></a><br><b>Set up both armies.</b> Drag units from the dock, X1 to X20 at a time.</td>
+    <td width="50%"><a href="media/unit_editor/ue_13_the_clash_panels_hidden.jpg"><img src="media/unit_editor/web/ue_13_the_clash_panels_hidden.jpg" alt="The clash with the panels hidden: Mammoth Tanks and Juggernauts against War Mastodons, Mega Beetles and Missile Crabs, explosions and acid pools"></a><br><b>Press PLAY.</b> Hide the panels and watch the clash up close.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="media/unit_editor/ue_18_kknd_against_openz_stat_sets.jpg"><img src="media/unit_editor/web/ue_18_kknd_against_openz_stat_sets.jpg" alt="KKnD against OpenZ: OpenZ robot squads and Heavy Tanks on the Survivors side against Evolved beasts, a picked Heavy Tank with its stat sets"></a><br><b>KKnD against OpenZ.</b> One button brings in the OpenZ robots and tanks.</td>
+    <td width="50%"><a href="media/unit_editor/ue_20_nuke.jpg"><img src="media/unit_editor/web/ue_20_nuke.jpg" alt="At night a nuke lands in an Evolved charge in front of a lit Survivors base: a huge fireball and burning tanks"></a><br><b>Day, night, and a nuke.</b> It hits both sides alike.</td>
+  </tr>
+</table>
 
-**[Read the full guide to the Unit editor](docs/UNIT_EDITOR.md)**: every button, placing, orders, the fight and the keys.
+- **Every number on show:** point at a unit for its health, damage, range and DPS; click it for all 14 stats, what it is
+  best and weakest against, and its range ring on the ground.
+- **The economy and the bases too:** place oil patches, send a Mobile Derrick to unfold into a drill rig, watch the tankers
+  run, unfold a Mobile Outpost or Clan Hall, and put down every building of both sides, finished and free.
+- **Extras for mad science:** holographic obstacles and boxes, ramp platforms, twelve floors, a DAY / NIGHT switch, speed
+  X1 to X4, and the **NUKE**.
+- **Save your set-up** and load it again, or send the file to a friend.
+
+**[Read the full Unit editor guide](docs/UNIT_EDITOR.md)**: every button step by step with pictures, all the keys, ten fun
+experiments to try and tips for balance testing.
 
 ## How to install
 
@@ -481,7 +501,8 @@ by step.
   side that took it.
 - **Longer reach for flame and rocket infantry:** the Flamer, the Pyromaniac, the RPG Launcher and the Bazooka reach 20 %
   further.
-- The end screen and the Unit editor show the Mammoth Tank with its own name, picture and numbers.
+- The end screen shows the Mammoth Tank with its own name and picture, and the Unit editor's hover card shows its own
+  numbers.
 
 **Earlier in the 1.0 series:** soldiers who run to help their mates and result screens for 3 and 4 player matches
 (1.0.24), beaten players who watch the online match to the end, CLASSIC mouse controls and stronger walls and towers
@@ -549,6 +570,11 @@ unit to reach it opens it and wins the robot for its side. Once per match.
 **Can I capture the relics?**
 Yes. On MEDIUM and LARGE maps, send any soldier into the empty MECH, HEAVY TANK, MAMMOTH or BISON beside a ruin: it fights
 for you from then on, repainted in your army's colours. Be quick, the CPU goes for them too.
+
+**What is the Unit editor?**
+A sandbox on the start screen: every unit, beast, tower and building of both armies, free, on an open field. You command
+both sides and watch them fight with the game's real numbers. It never changes your matches. See the
+[Unit editor guide](docs/UNIT_EDITOR.md).
 
 **Do I need the original game?**
 Yes, and that is the point: OpenKKND3D is a gift for KKnD owners. It needs **KKnD Xtreme** or **KKnD 2: Krossfire** from

@@ -127,4 +127,9 @@ OPTIONS opens from the start screen and the pause menu, on four tabs:
 On a slower PC, try RENDER SCALE 85 % or 70 % first (the interface stays sharp), then MIST DETAIL LIGHT, WATER MIRROR SIMPLE
 and WEATHER LOW.
 
+## The Unit editor
+
+The Unit editor (UNIT EDITOR on the start screen) has keys of its own: you command both armies there, place units from a
+dock and play, pause or speed up the field. See the [Unit editor guide](UNIT_EDITOR.md).
+
 [Back to the main page](../README.md)
