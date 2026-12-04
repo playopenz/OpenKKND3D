@@ -513,15 +513,57 @@ by step.
 
 ## What's new in 1.0.36
 
-- **The CPU attacks in real waves:** after every wave it waits (EASY 5:00, MEDIUM 4:00, HARD 3:15, XTREME 3:00), gathers a bigger army and comes back with it. No more endless attacks of one or two units.
-- **Raids that fight back:** the CPU's raid groups fight on their whole way, grow as the match goes on and keep their own clock beside the attack waves.
-- **Towers where the enemy comes from:** the CPU builds its towers on the sides of its base an enemy can really reach, not on a side that faces the edge of the map.
-- **The CPU defends its main building:** when its Outpost or Clan Hall is attacked, the armed units near the base come to help.
-- **Start hour:** a match starts at sunset, at sunrise or at midnight. The hour comes from the map seed, so it is the same for every player of an online match.
-- **Game speed keys:** + and - change the speed of the running match one step at a time; the speed a match starts with is set in OPTIONS and shown at the start.
-- **SCREEN SYNC** (OPTIONS, GRAPHICS tab, off by default): switch it on if the picture tears or jitters while you scroll the map. Every frame then waits for your monitor.
+Everything that came since 1.0.25, the last version released here. Every line of every version is in the [change log](docs/CHANGELOG.md).
 
-Versions 1.0.26 to 1.0.35 brought more than 140 further changes since the last release here (1.0.25).
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/whatsnew/openkknd3d_1036_night_base_attack.jpg"><img src="media/whatsnew/openkknd3d_1036_night_base_attack.jpg" alt="A night attack on an Evolved base: tower fire, tracer rounds and a huge blast" width="100%"></a><br><b>Night attack on an Evolved base: the new towers open fire.</b></p>
+
+### New units, towers and buildings
+
+- **WIDOWMAKER** (Evolved, Beast Enclosure level 4): a huge black widow with a net launcher. Her net holds one tank, or up to four soldiers, in place and takes a quarter of a caught vehicle's health. Spiderlings crawl out from under her and hunt soldiers and bike riders. At most 4 per player.
+- **LASER SOLDIER** (Survivors, Outpost level 4): black armour and a long laser rifle with green bolts. He fires from further away than a rocket soldier.
+- **PLASMA CANNON** (Survivors tower, Outpost level 4): two barrels that fire plasma balls one after the other.
+- **WORM CANNON** (Evolved tower, Clan Hall level 4): a fat worm in a ring of bones that spits a glob of acid, further than the Grapeshot Cannon.
+- **ROTARY CANNON** (Evolved tower, Clan Hall level 5): a heavy rotary machine gun on an armoured base. Its barrels spin up, it fires for 6 seconds and then rests for 4. At most 2 per player.
+- **TRIPOD**: a tech bunker now gives either the Series9 Bot or the Tripod. It walks on three legs, burns one target with a heat beam that grows stronger the longer it stays on it, and carries a shield that breaks under heavy fire and comes back.
+- **REPAIR BAY** for both sides (HQ level 2, repairs cost nothing): select damaged vehicles or beasts and press R. They drive up the ramp onto the deck, are repaired and drive on.
+
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/whatsnew/openkknd3d_1036_widowmaker_tripod.jpg"><img src="media/whatsnew/openkknd3d_1036_widowmaker_tripod.jpg" alt="A Tripod burns a Widowmaker with its heat beam at night, a unit is caught in her net" width="100%"></a><br><b>New in the war: a TRIPOD burns a WIDOWMAKER with its heat beam, and her net has caught a unit.</b></p>
+
+### Bases, walls and the economy
+
+- **Walls that break, and double walls:** walls, fences and gates break into flying pieces instead of vanishing. Two wall lines side by side are drawn taller and every piece has half again as much health. Up to 120 wall pieces per player, at most two rows thick.
+- **Sell towers, sell in bulk:** RECYCLE takes towers too, and a dragged box sells many buildings or walls at once.
+- **More upgrades:** Power Stations, Drill Rigs, Pig Farms and Solar Collectors can be upgraded in the Research Lab / Alchemy Hall. Research in progress can be cancelled.
+- **Queues and unit limits:** queue as many units as you like. A player may have up to 100 units in a two player match (66 with three players, 50 with four), shown as UNITS under the oil counter.
+- **Everything can be destroyed:** every decoration can be destroyed, also rock heaps, junk and the wrecks in the river. Rockets and shells that cross a mesa, a house or a container hit it instead of flying through.
+- **Veterans** shoot 10 % further and slowly heal themselves. Tanks and beasts on a MOVE order drive through and fire on the move.
+
+### The computer opponent
+
+- **Real attack waves:** after every wave it waits (EASY 5:00, MEDIUM 4:00, HARD 3:15, XTREME 3:00), gathers a bigger army and comes back with it. No more endless attacks of one or two units.
+- **Raids that fight back:** its raid groups fight on their whole way, grow as the match goes on and keep their own clock beside the attack waves.
+- **Towers where the enemy comes from:** it builds its towers and walls on the sides of its base an enemy can really reach, not on a side that faces the edge of the map.
+- **It defends its main building:** when its Outpost or Clan Hall is attacked, the armed units near the base come to help. It keeps building units while its base is under attack.
+- **Mixed armies:** it sends infantry and vehicles together, builds the new units and towers, and sends some attackers at the towers behind a wall.
+- **XTREME** is the new name of the top level (it was MAYHEM): it gets oil 15 % faster and attacks from the flank more often.
+
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/whatsnew/openkknd3d_1036_mass_battle.jpg"><img src="media/whatsnew/openkknd3d_1036_mass_battle.jpg" alt="A mass battle at a broken bridge: Survivors tanks against Evolved beasts" width="100%"></a><br><b>A mass battle at a broken bridge: up to 100 units for each player.</b></p>
+
+### Online matches
+
+- The game now computes every match the same way on every computer, so a match between different computers stays in step. The room checks this before a match starts.
+- When a player's game stands still or the connection stops, the others wait up to 60 seconds with a countdown. A player whose side was given to a computer player keeps watching the rest of the match.
+- **Every player needs 1.0.36.** A game of another version cannot join.
+
+### Options, speed and comfort
+
+- **GAME SPEED** in seven steps, from SLOW X0.75 to X2. The + and - keys change it one step at a time in a match against the computer.
+- **Start hour:** a match starts at sunset, at sunrise or at midnight. The hour comes from the map seed, so it is the same for every player of an online match.
+- **SCREEN SYNC** (OPTIONS, GRAPHICS tab, off by default): switch it on if the picture tears or jitters while you scroll the map. Every frame then waits for your monitor.
+- **New OPTIONS rows:** a CONTROLS page, RIGHT-DRAG SCROLL, MINIMAP FROM START, SHOW FPS AND PING, STRONG TEAM COLOURS, a bigger UI SIZE, and RENDER SCALE with a 50 % step and AUTO.
+- **Fog of war:** lights, rockets and muzzle flashes of enemy units no longer show through the fog. A faint dotted line marks the edge of the map.
+- **Smoother:** no more stutter when a bridge is destroyed, when a building is placed on hilly ground or when the first new tower is built. When the graphics card runs very hot, the game lowers its frame rate in steps and goes back up when it has cooled down.
+- More voice lines for units and the announcer, and new loading screen tips.
 
 **Earlier in the 1.0 series:** the Mammoth Tank in Survivors colours and captured relics that wear your colours (1.0.25), soldiers who run to help their mates and result screens for 3 and 4 player matches
 (1.0.24), beaten players who watch the online match to the end, CLASSIC mouse controls and stronger walls and towers
