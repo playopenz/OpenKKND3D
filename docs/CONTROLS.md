@@ -27,8 +27,8 @@ Guard yours.
 5. **Grow.** The Research Lab (Survivors) or the Alchemy Hall (Evolved) raises your buildings one level at a time, up to level
    5, and every level opens bigger units, towers and walls.
 6. **Fight.** The CPU builds an army and attacks your base in growing groups. It falls back when it is beaten, and it comes
-   again. **EASY** attacks first after about 6 minutes, **MEDIUM** after 4, **HARD** after 3, and **MAYHEM** after 2.5, with
-   factories that build faster.
+   again. **EASY** attacks first after about 8 minutes, **MEDIUM**, **HARD** and **XTREME** after 4 to 5, and
+   **XTREME** has factories that build faster.
 
 **Look out for:** the secret **tech bunker** that opens after 10 minutes (the first unit to reach it wins a SERIES9 BOT), and
 on MEDIUM and LARGE maps an empty **relic** from another war hidden beside a ruin: send any infantry unit in to capture it.

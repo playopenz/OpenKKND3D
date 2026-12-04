@@ -30,7 +30,7 @@
     - **PLAYER:** OPEN (waits for a friend), BOT or CLOSED.
     - **FACTION:** SURVIVORS or EVOLVED.
     - **TEAM:** 1 to 4. One team fights together.
-    - **BOT:** EASY, MEDIUM, HARD or MAYHEM (a MAYHEM bot builds faster; its allies do not).
+    - **BOT:** EASY, MEDIUM, HARD or XTREME (a XTREME bot builds faster; its allies do not).
     - **COLOUR:** one of eight. A colour that is taken swaps with its row.
 
     A click on a cell steps it forward, a right click steps it back, Tab moves to the next cell and Space changes it.
@@ -62,7 +62,7 @@ A room lives for 2 hours. If a code no longer works, ask your friend to host aga
 | **1 vs 1** | Two seats, the others CLOSED | One on one. Settle it. |
 | **2-1-1** | Teams 1 1 2 3 | A team of two against two lone wolves. Watch your back. |
 | **Free-for-all** | Teams 1 2 3 4 | Everyone for himself (1-1-1-1). Trust nobody. |
-| **Friends against bots** | Your friends on team 1, bots on team 2 | You and a friend against two MAYHEM bots: the ultimate co-op test. |
+| **Friends against bots** | Your friends on team 1, bots on team 2 | You and a friend against two XTREME bots: the ultimate co-op test. |
 
 Teams do not need to share a side: a Survivors player and an Evolved player can fight on the same team, steel and beasts
 together.

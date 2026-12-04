@@ -20,11 +20,11 @@
   <a href="https://www.youtube.com/@OpenKKND3d"><img src="https://img.shields.io/badge/YouTube-Open%20KKND%203D-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
-<h2 align="center">OpenKKND3D 1.0.25 for Windows (free, 30th Anniversary Edition)</h2>
+<h2 align="center">OpenKKND3D 1.0.36 for Windows (free, 30th Anniversary Edition)</h2>
 
 <p align="center">
-  <b><a href="https://github.com/playopenz/OpenKKND3D/releases/latest">Download OpenKKND3D 1.0.25 for Windows (3 parts, about 4.9 GB)</a></b><br>
-  <b>Start in 3 steps:</b> 1. Download <code>OpenKKND3D_1.0.25_win64.zip.001</code>, <code>.002</code> and <code>.003</code> into one folder.
+  <b><a href="https://github.com/playopenz/OpenKKND3D/releases/latest">Download OpenKKND3D 1.0.36 for Windows (3 parts, about 5.2 GB)</a></b><br>
+  <b>Start in 3 steps:</b> 1. Download <code>OpenKKND3D_1.0.36_win64.zip.001</code>, <code>.002</code> and <code>.003</code> into one folder.
   2. Open the <code>.001</code> part with <a href="https://7-zip.org">7-Zip</a> and extract (no 7-Zip? join the parts with <code>copy /b</code>, see <a href="#how-to-install">How to install</a>).
   3. Double-click <code>OpenKKND3D Launcher.exe</code> and press PLAY.<br>
   Made for KKnD owners: it needs KKnD Xtreme or KKnD 2: Krossfire (Steam or GOG) installed on the same PC. No account, nothing to buy.<br>
@@ -97,7 +97,7 @@ No account, no server list, no port forwarding: one friend hosts, the others typ
 | **1 vs 1** | One on one. Settle it. |
 | **2-1-1** | A team of two against two lone wolves. |
 | **Free-for-all** | Up to four players, everyone for himself (1-1-1-1). |
-| **You and a friend against the bots** | Fill the other seats with bots: EASY, MEDIUM, HARD or **MAYHEM**. |
+| **You and a friend against the bots** | Fill the other seats with bots: EASY, MEDIUM, HARD or **XTREME**. |
 
 Every player picks a **side** (Survivors or Evolved), a **team** and one of **eight colours**. Mixed teams are welcome:
 steel and beasts fighting side by side. **ADD BOTS** fills every empty seat, **FAIR TEAMS** splits the room into two teams of
@@ -191,7 +191,7 @@ Every map hides more than oil. Scout it, and it pays.
   </tr>
 </table>
 
-**The CPU wants them too.** When its units spot a relic it sends infantry to grab it, and on HARD and MAYHEM it scouts the
+**The CPU wants them too.** When its units spot a relic it sends infantry to grab it, and on HARD and XTREME it scouts the
 ruins early on. Get there first.
 
 **Know where the oil is.** Select a Mobile Derrick and every free oil patch you have seen lights up with an amber ring.
@@ -254,7 +254,7 @@ drill, build, research, attack.
   power station and the money counts up, until the patch runs dry.
 - **Build and research.** Five tech levels, raised one at a time in the Research Lab or the Alchemy Hall. Turn buildings so
   their doors face the right way, wall them in, sell them back with RECYCLE.
-- **A CPU that fights back** on EASY, MEDIUM, HARD and **MAYHEM**. It builds an army, attacks in growing waves, falls back
+- **A CPU that fights back** on EASY, MEDIUM, HARD and **XTREME**. It builds an army, attacks in growing waves, falls back
   when beaten and comes again.
 - **Every way to play:** QUICK GAME against the CPU, SKIRMISH with four seats, teams and bots, **online multiplayer** for up
   to four, and the **[Unit editor](#unit-editor)** sandbox.
@@ -467,32 +467,32 @@ experiments to try and tips for balance testing.
 ## How to install
 
 The game comes in **3 parts** because one file is too big for a single download:
-`OpenKKND3D_1.0.25_win64.zip.001`, `OpenKKND3D_1.0.25_win64.zip.002` and `OpenKKND3D_1.0.25_win64.zip.003`
-([latest release](https://github.com/playopenz/OpenKKND3D/releases/latest), about 4.9 GB in all).
+`OpenKKND3D_1.0.36_win64.zip.001`, `OpenKKND3D_1.0.36_win64.zip.002` and `OpenKKND3D_1.0.36_win64.zip.003`
+([latest release](https://github.com/playopenz/OpenKKND3D/releases/latest), about 5.2 GB in all).
 
 1. **Download all 3 parts into one folder.**
 2. **Unpack, one of two ways:**
-   - **With 7-Zip** (free, [7-zip.org](https://7-zip.org)): right-click `OpenKKND3D_1.0.25_win64.zip.001`, open it with
+   - **With 7-Zip** (free, [7-zip.org](https://7-zip.org)): right-click `OpenKKND3D_1.0.36_win64.zip.001`, open it with
      7-Zip, then *Extract*. 7-Zip joins the parts by itself.
    - **Without 7-Zip:** open PowerShell in that folder (Shift + right-click in the folder, *Open PowerShell window here*,
      or type `powershell` in the folder's address bar) and run this one line:
 
      ```
-     cmd /c copy /b OpenKKND3D_1.0.25_win64.zip.001+OpenKKND3D_1.0.25_win64.zip.002+OpenKKND3D_1.0.25_win64.zip.003 OpenKKND3D_1.0.25_win64.zip
+     cmd /c copy /b OpenKKND3D_1.0.36_win64.zip.001+OpenKKND3D_1.0.36_win64.zip.002+OpenKKND3D_1.0.36_win64.zip.003 OpenKKND3D_1.0.36_win64.zip
      ```
 
-     Then right-click `OpenKKND3D_1.0.25_win64.zip` and choose *Extract All*.
+     Then right-click `OpenKKND3D_1.0.36_win64.zip` and choose *Extract All*.
 
-   You get the folder `OpenKKND3D_1.0.25`. Keep every file in it together: the game needs `OpenKKND3D_Data` and
+   You get the folder `OpenKKND3D_1.0.36`. Keep every file in it together: the game needs `OpenKKND3D_Data` and
    `UnityPlayer.dll` beside it.
 3. **Start the game:** double-click `OpenKKND3D Launcher.exe` in that folder and press **PLAY**, or start
    `OpenKKND3D.exe` directly. The launcher can also repair the game files (the three dots at its top right).
 
 **Check your download (optional):** `RELEASE_SHA256.txt` on the release lists the SHA-256 of every part and of the joined
-zip. In PowerShell: `Get-FileHash OpenKKND3D_1.0.25_win64.zip.001` (and so on for each file). The release also has
+zip. In PowerShell: `Get-FileHash OpenKKND3D_1.0.36_win64.zip.001` (and so on for each file). The release also has
 `HOW_TO_INSTALL.txt` with these steps.
 
-**Online matches:** every player needs 1.0.25. A game of another version cannot join.
+**Online matches:** every player needs 1.0.36. A game of another version cannot join.
 
 **For KKnD owners.** OpenKKND3D is a gift for the owners of KKnD. It looks for **KKnD Xtreme** or **KKnD 2: Krossfire**
 from Ziggurat Interactive (Steam or GOG) **installed on the same PC**: owning it is not enough, it must be installed. The
@@ -505,24 +505,25 @@ check reads only your own PC: no network, no account. Don't have it yet? Find KK
 > **Windows Firewall asks the first time you HOST an online game?** Allow it: the game uses the network for the players
 > in your room. Windows asks once for each new game folder. Players who only join are not asked.
 
-**You need:** Windows 10 or 11 (64-bit), a DirectX 11 or 12 graphics card, about 8 GB of free disk space for the game,
-plus about 10 GB more while you unpack (the parts and the zip), and KKnD Xtreme or KKnD 2: Krossfire installed.
+**You need:** Windows 10 or 11 (64-bit), a DirectX 11 or 12 graphics card, about 9 GB of free disk space for the game,
+plus about 11 GB more while you unpack (the parts and the zip), and KKnD Xtreme or KKnD 2: Krossfire installed.
 
 **New to KKnD, or back after 30 years?** Read [how to play and all the controls](docs/CONTROLS.md): your first match step
 by step.
 
-## What's new in 1.0.25
+## What's new in 1.0.36
 
-- **The MAMMOTH TANK in proper Survivors colours:** the Juggernaut's navy paint with gold trim and steel edges, a little
-  bigger again.
-- **Captured relics wear your colours:** a captured MECH, HEAVY TANK, BISON or MAMMOTH is repainted in the style of the
-  side that took it.
-- **Longer reach for flame and rocket infantry:** the Flamer, the Pyromaniac, the RPG Launcher and the Bazooka reach 20 %
-  further.
-- The end screen shows the Mammoth Tank with its own name and picture, and the Unit editor's hover card shows its own
-  numbers.
+- **The CPU attacks in real waves:** after every wave it waits (EASY 5:00, MEDIUM 4:00, HARD 3:15, XTREME 3:00), gathers a bigger army and comes back with it. No more endless attacks of one or two units.
+- **Raids that fight back:** the CPU's raid groups fight on their whole way, grow as the match goes on and keep their own clock beside the attack waves.
+- **Towers where the enemy comes from:** the CPU builds its towers on the sides of its base an enemy can really reach, not on a side that faces the edge of the map.
+- **The CPU defends its main building:** when its Outpost or Clan Hall is attacked, the armed units near the base come to help.
+- **Start hour:** a match starts at sunset, at sunrise or at midnight. The hour comes from the map seed, so it is the same for every player of an online match.
+- **Game speed keys:** + and - change the speed of the running match one step at a time; the speed a match starts with is set in OPTIONS and shown at the start.
+- **SCREEN SYNC** (OPTIONS, GRAPHICS tab, off by default): switch it on if the picture tears or jitters while you scroll the map. Every frame then waits for your monitor.
 
-**Earlier in the 1.0 series:** soldiers who run to help their mates and result screens for 3 and 4 player matches
+Versions 1.0.26 to 1.0.35 brought more than 140 further changes since the last release here (1.0.25).
+
+**Earlier in the 1.0 series:** the Mammoth Tank in Survivors colours and captured relics that wear your colours (1.0.25), soldiers who run to help their mates and result screens for 3 and 4 player matches
 (1.0.24), beaten players who watch the online match to the end, CLASSIC mouse controls and stronger walls and towers
 (1.0.23), the Mammoth Tank joins the Survivors (1.0.22), buildings you can turn while you place them (1.0.21), bridges that
 can be blown down and unit limits as in KKnD (1.0.14), and much more. Full list: [change log](docs/CHANGELOG.md).
@@ -574,7 +575,7 @@ and type it. No account, no server list, no port forwarding. Every player needs 
 KKnD installed. See [2 vs 2 with your friends](#2-vs-2-with-your-friends) and the [multiplayer guide](docs/MULTIPLAYER.md).
 
 **How many players?**
-Up to four in one room: 1 vs 1, 2 vs 2, 2-1-1 or a free-for-all. Any empty seat can take a bot (EASY to MAYHEM), so two
+Up to four in one room: 1 vs 1, 2 vs 2, 2-1-1 or a free-for-all. Any empty seat can take a bot (EASY to XTREME), so two
 friends can team up against two bots.
 
 **Do the maps repeat?**

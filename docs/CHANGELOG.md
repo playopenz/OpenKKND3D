@@ -6,6 +6,188 @@ OpenKKND3D is a free fan remake of KKnD (Krush Kill 'n Destroy, 1997) in full 3D
 game's 30th anniversary. Newest version first. In an online match **every player needs the same version**: a game of
 another version is turned away at the door with DIFFERENT GAME VERSION.
 
+## OpenKKND3D 1.0.36 (4 Dec 2026)
+
+- **The CPU attacks in real waves:** after every wave it waits (EASY 5:00, MEDIUM 4:00, HARD 3:15, XTREME 3:00), gathers a bigger army and comes back with it. No more endless attacks of one or two units.
+- **Raids that fight back:** the CPU's raid groups fight on their whole way, grow as the match goes on and keep their own clock beside the attack waves.
+- **Towers where the enemy comes from:** the CPU builds its towers on the sides of its base an enemy can really reach, not on a side that faces the edge of the map.
+- **The CPU defends its main building:** when its Outpost or Clan Hall is attacked, the armed units near the base come to help.
+- **Start hour:** a match starts at sunset, at sunrise or at midnight. The hour comes from the map seed, so it is the same for every player of an online match.
+- **Game speed keys:** + and - change the speed of the running match one step at a time; the speed a match starts with is set in OPTIONS and shown at the start.
+- **SCREEN SYNC** (OPTIONS, GRAPHICS tab, off by default): switch it on if the picture tears or jitters while you scroll the map. Every frame then waits for your monitor.
+
+## OpenKKND3D 1.0.35 (4 Dec 2026)
+
+- FOG OF WAR: the rocket rack and the rockets of an enemy Barrage Craft, the lights and the beam glow of an enemy Tripod and the edge glow of enemy tanks (for example the Mammoth Tank) no longer show through the fog.
+- ROTARY CANNON: reaches 15 % less far, does a quarter less damage, has 15 % less health, and at most 2 per player (LIMIT 2 ROTARY CANNON).
+- TRIPOD: its beam reaches 30 % further and it has 30 % more health; the beam now ends on the body of a big target (for example the War Mastodon) instead of in the air beside it.
+- LASER SOLDIER: 15 % more damage.
+- TECH BUNKER: the unit from the bunker goes to the player whose unit opened it, also in a team match with computer players. Computer players now use the bunker units and the relic units they get.
+- WIDOWMAKER: her children walk round rocks, wrecks and other decorations instead of getting stuck in them; the drawn net goes away at the moment the caught unit is free again.
+- the computer sends infantry and vehicles together in its attack waves all match long (the vehicles wait for the infantry before the last push), its infantry raids come round the side of a base, and in a team match it attacks both enemy players in turn.
+- the computer (MEDIUM and up) builds its towers and walls on the edge of its base, facing the ways the enemy comes, instead of in the middle; when its base has grown, it sells badly placed towers and walls and builds better placed ones.
+- SPEED: no more short stutter when a building is placed on hilly ground, and part of the work the game does every frame on a big map is cheaper; the picture is the same.
+- fixed a freeze or crash that could happen at night when a unit or building with night colours was destroyed.
+- every player in a network match needs this version.
+
+## OpenKKND3D 1.0.34 (3 Dec 2026)
+
+- no technical heat messages over the match any more: the heat guard still protects the graphics card exactly as before, and with OPTIONS, GAME: SHOW FPS AND PING on, the small corner line shows it while it holds (for example 30 FPS  HEAT GUARD 72 C).
+- GATES: nothing may be built anywhere in front of or behind the whole door of a gate, between its two towers (KEEP THE GATE CLEAR); walls that join the towers in line are still allowed.
+- WALLS: up to 120 wall pieces per player (MAX 120, WALLS n/120).
+- every Evolved building has a faint worn patch right in front of its own door from the first minute, also when it is turned, and the passage of every gate of both sides is worn, by day and at night.
+- the dotted line at the edge of the map is a little easier to see over black, unexplored ground; over open ground and grey fog it is unchanged.
+- the worn ground of a base no longer blinks for a moment after a new Evolved building is finished.
+- REPAIR BAY: a repaired vehicle or beast drives on forward over the far end of the deck and then home, instead of turning round on the deck; the Survivors bay has a ramp at its back end for this. The Missile Crab still leaves the Evolved bay the old way.
+- ROCKETS: rockets and shells that cross a mesa, a house, a container, pipes or another decoration hit it instead of flying through, damage it and in the end destroy it; this now also holds for the Mammoth Tank's second barrel and the Barrage Craft's arcing rockets, and a unit with no clear shot drives round to find one.
+- voice lines vary more: the same sentence is not repeated within five minutes.
+- XTREME difficulty: the computer gets oil 15 % faster and attacks from the flank more often (about every second attack wave comes round a side of your base, and its infantry raids come twice as often).
+- the computer keeps building units while its base is under attack, also when it is losing (MEDIUM, HARD and XTREME; EASY as before).
+- no more stutter when a bridge is destroyed.
+- GATES: a wall beside a Survivors gate runs right into the gate's tower, with no gap; a click on the open ground beside a tower builds the wall piece that joins it.
+- the flames on a burning vehicle or beast sit on its body instead of floating above it.
+- every player in a network match needs this version.
+
+## OpenKKND3D 1.0.33 (2 Dec 2026)
+
+- the dotted line that marks the edge of the map is now really drawn, faint, also under the fog of war and over unexplored ground.
+- ROTARY CANNON: its head turns the short way to a target and stays where it points after a kill; after 6 seconds of firing it stops for a 4 second reload (a small reload ring like the Flame ATV's, a reload sound, the barrels run down) before it fires again; the rounds leave the four barrel mouths in turn as the barrels spin.
+- REPAIR BAY: every vehicle and beast that fits drives up onto the deck (also the Missile Crab and the Mobile Clan Hall on the Evolved pad, the Mega Beetle on the Survivors pad); bigger ones (Widowmaker, mobile bases) are repaired standing in front of it; every unit goes back to its place and its old facing. A bay walled in all round says REPAIR BAY OUT OF REACH.
+- the ground under Evolved buildings gets an irregular, worn outline and a used door apron; the worn paths have soft edges and ends; the passage of every gate is a little worn. All very faint.
+- the build button of the Clan Hall / Outpost says BUILT when you have it (it said MAX 1).
+- WALLS: at most 2 wall rows side by side (MAX 2 WALL ROWS); nothing may be built on a gate or in its way (KEEP THE GATE CLEAR); 100 wall pieces and 4 gates per player.
+- 4X4 PICKUP: the gun and its gunner turn on the post (14 degrees left, 12 right) and fire only when the gun points at the target; the truck turns for targets further round; the rounds leave the barrel tip.
+- REPAIR BAY: units on the deck fire at enemies in reach; a new order on the ramp or deck is obeyed at once; R with only infantry selected says REPAIR BAY: VEHICLES AND BEASTS ONLY; repair holograms and sounds on the bay.
+- OPTIONS: GAME SPEED has seven steps (SLOW X0.75, NORMAL, X1.15, X1.3, X1.5, X1.75, X2); EFFECTS starts at 70 % on a new install.
+- the Evolved door aprons start at the door itself; the Survivors Repair Bay no longer glows at night.
+- every player in a network match needs this version.
+
+## OpenKKND3D 1.0.32 (1 Dec 2026)
+
+- NETWORK MATCHES: the game now computes every match the same way on every computer (also for the coming Linux and Mac versions), so a match between different computers stays in step. Before a match the room checks this; two computers that would not stay in step cannot start a match together, and the room says THESE TWO COMPUTERS COMPUTE THE GAME DIFFERENTLY.
+- REPAIR BAY for both sides (800, HQ level 2; repairs cost nothing): select damaged vehicles or beasts and press R, or right click the bay: they drive up the ramp onto the deck one at a time, are repaired, and drive back to where they stood. Units too big for the deck are repaired in front of the ramp.
+- a very faint dotted line on the ground marks the edge of the map, also under the fog of war.
+- the top computer level is now called XTREME (it was MAYHEM; it plays the same).
+- OPTIONS, GAME: MINIMAP FROM START (off by default): the minimap is there from the start of a match, without a Radar.
+- four new loading screen tips about moving and attacking (attack move, plain move, force fire, way points).
+- every player in a network match needs this version.
+
+## OpenKKND3D 1.0.31 (1 Dec 2026)
+
+- the worn paths between the buildings of a base are easier to see (a little darker and wider), still soft.
+- the Rotary Cannon is now really drawn 15 % bigger, and the Worm Cannon too.
+- a destroyed metal decoration (pipe bridges, pipe stacks, wrecks) no longer leaves a lower copy of itself standing; its pieces keep the model's own colours.
+- the computer opponent now sends some of its attackers at the towers behind a wall, long-range units first.
+- NETWORK MATCHES: a computer player that takes over a side gathers the army first and then attacks.
+- when the graphics card runs very hot, the game lowers its frame rate in steps and says so, and goes back up when it has cooled down.
+- NETWORK MATCHES: the "you watch the match" line and the reconnect message are placed and broken into lines more clearly.
+- every player in a network match needs this version (new rules).
+
+## OpenKKND3D 1.0.30 (30 Nov 2026)
+
+- NETWORK MATCHES: when a player's game stands still or his connection stops, the others now wait up to 60 seconds with a countdown (it was 5 seconds), and the match goes on when his game comes back. From 10 seconds on, a waiting player can give that side to a computer player at once (HAND TO BOT, click twice).
+- NETWORK MATCHES: a player whose side was given to a computer player keeps watching the rest of the match, and every message now says what really happened (no more THE MATCH COULD NOT START in the middle of a match); the messages sit under the oil counter, never over it.
+- NETWORK MATCHES: a computer player that takes over a side plays at HARD level (or MAYHEM if chosen in the room).
+- NETWORK MATCHES: that computer player sends the army it takes over into the attack at once and goes on building and buying units.
+- ROTARY CANNON: fires for 15 seconds, then rests for 5 seconds while a reload ring fills, its barrels slow down and speed up again; its rounds leave the barrel mouths; it is drawn 15 % bigger.
+- lights, rockets, muzzle flashes and other effects of enemy units no longer show through the fog of war (for example the Mammoth Tank's lights at night or Barrage Craft rockets).
+- the Widowmaker's net takes a quarter of a caught vehicle's full health.
+- walls and fences can be at most two pieces thick (WALLS: TWO THICK AT MOST).
+- Flamers and Pyromaniacs reach about a quarter further; Riflemen and Berserkers walk 20 % faster; Bazooka and RPG infantry do 15 % more damage; the Radar sees 15 % further.
+- the Giant Scorpion's goo slows the unit it hits to 60 % speed for 4 seconds; green drops show it.
+- the torches on Evolved fences burn steadily by day instead of blinking.
+- the drawn rounds of gun infantry, shotgunners, bikes, the 4X4 Pickup and the Monster Truck are a little smaller.
+- a bridge's health bar only shows while the pointer is on the bridge.
+- any unit can open a tech bunker, also the Mammoth Tank and captured relics.
+- War Mastodons standing together no longer all fire on the very same moment.
+- UPGRADES: a right click with the lab selected no longer cancels a running upgrade (cancel it in the RESEARCH list); buildings show their level (LV 1/3 ... MAX) and a fully upgraded building says so.
+- PRODUCTION: queue as many units as you like; a player may have up to 100 units in a two player match (66 with three players, 50 with four), shown as UNITS under the oil counter; when a limit stops a purchase, the message names it.
+- up to 6 Technicians or Mekaniks; at most 4 towers of each kind per player.
+- a locked button (for example the Tanker at its limit) says why in its tip; two factories of the same kind always list the same units.
+- tankers drive to the nearest working drill rig and Power Station instead of a far one.
+- every decoration can now be destroyed, also rock heaps, junk and the wrecks in the river; pipe bridges and pipe stacks need half the damage they did.
+- the worn paths between the buildings of a base are drawn again, also in network matches.
+- the computer opponent waits 30 seconds before it buys a new mobile derrick after losing one, now at every difficulty.
+- every player in a network match needs this version (new rules).
+
+## OpenKKND3D 1.0.29 (30 Nov 2026)
+
+- the computer opponent no longer rebuilds a destroyed building on the very same spot for 30 seconds, waits 30 seconds before it buys a new mobile derrick after losing one, and rebuilds its walls and gates at most once every 5 minutes, a few tiles shifted instead of on the same tiles.
+- the bare cliff side that shows between the cliff rocks no longer has bright white stripes: it now looks like stacked rock in the rocks' own colour and is not lighter than the rocks beside it.
+- the unit card no longer shows HIGH GROUND +10 % RANGE (the high ground bonus itself stays).
+- Plasma Cannon: 20 % more damage; the glow of its first charge is a little brighter, and the first charge plays a charging sound (at most once every 3 minutes, and only when the cannon is on your screen).
+- a Power Station can no longer be placed with its tanker dock facing a cliff, rocks, water or an oil patch a few tiles away (KEEP THE TANKER DOCK CLEAR): turn it with R; the computer places its stations so their tankers can reach them.
+- relic tanks now lean with hills and slopes like the other vehicles.
+- the stun lightning of the Tech Robot is fitted to the size of the stunned unit.
+- the Widowmaker now always breaks apart when she dies, also when a Tripod kills her; beasts that fall over lie on the ground instead of resting on their leg tips.
+- SELL mode: resting the cursor on a wall shows a short tip that you can drag a frame to sell many walls at once; the pieces in a dragged frame are marked with dollar signs, and one total is shown instead of one number per piece.
+- soldiers shoot down Widowmaker spiderlings a little more often.
+- new loading screen tips about things worth knowing (upgrades, the night and the Solar Collectors, selling, placing, tankers, secret bunkers and relic vehicles).
+- every player in a network match needs this version (new rules).
+
+## OpenKKND3D 1.0.28 (30 Nov 2026)
+
+- fixed a crash when a Tripod's heat beam target died while hidden (for example in the unit editor, or while looking out of a unit that was being burned).
+- DOUBLE WALLS: two wall lines built right beside each other (a wall two pieces thick) are drawn taller and every piece has half again as much health; when a piece of the pair falls, its partner goes back to a normal wall.
+- walls, fences and gates no longer just vanish when destroyed: they break into pieces that fly, tumble and settle, and a broken stub stays.
+- the first Missile Battery (and other new buildings) no longer makes the game stutter: their models and effects are prepared behind the loading screen; a destroyed Missile Battery costs much less time in its death frame.
+- PIG FARMS and SOLAR COLLECTORS can be upgraded in the Alchemy Hall / Research Lab (two levels, 5 % more each); every economy upgrade now gives only a small gain (drill rig 5 % a level, power station 4 % a level).
+- Technicians and Mekaniks repair 20 % faster; veteran units shoot 10 % further and slowly heal themselves (10 % of their health a minute, not in the 5 seconds after a hit).
+- the Mammoth Tank and the Bison (relics and the trained Mammoth Tank) shoot 15 % further, and they charge a ram from a little further away and speed up during the charge.
+- splash damage from rockets, shells, grenades, explosions, plasma balls and worm goo also hits destructible decorations; when a blocking one breaks, the way through opens.
+- a unit on high ground shows HIGH GROUND +10 % RANGE on its card.
+- no building, tower, wall or gate can be placed on a ramp or across two heights (GROUND NOT FLAT); units keep a little distance from cliff feet and rocks, and a gap between a wall end and a tower that a unit visibly fits through is now passable.
+- OPTIONS > GAME > UI SIZE now also makes the command column, its icons, the oil plate, the minimap frame and the building labels bigger; the command buttons move into their own strip beside the column when space runs out.
+- a refused build click always says why (NOT ENOUGH OIL, QUEUE FULL, UNIT LIMIT n / n, the factory level needed) with a short sound; two or three factories of the same kind now list the same full set of units in every column.
+- the "base under attack" announcement plays at most once every 3 minutes.
+- if a match ever starts without your base in view (or under black fog), the camera and the fog are put right at once.
+- the computer opponent: about half of its army is infantry; it attacks in waves, pulls back when an attack fails and gathers a new force before the next one; from minute 10 it sends an infantry raid round your side or back now and then; it opens the tech bunker; it builds its Worm and Rotary Cannons in the mid and late game.
+- the Widowmaker: her nets can no longer be dodged by a standing vehicle; her web wraps tightly round the caught unit or tower (a netted tower shows its web for the whole 4 seconds); her spiderlings come out at her full range and keep coming while she has eggs, a soldier hit by one falls backwards, fewer of them are shot down, and orphans curl up and die; her abdomen breathes, her eight legs walk on their own rig, and when she dies her launcher breaks apart and her gunner falls off.
+- Rotary Cannon: stands on the ground without the sand mound; its head turns onto the target first, then the barrels spin up, then it fires; the rounds leave the barrel mouths and the barrels point at the target.
+- Plasma Cannon: a new icon; its heavy head turns slower and smoother and fires only once it points at the target; its balls fly slower; the charge-up is a clean glow of its studs, arcs and barrels. The Tripod's shield now grows over it smoothly when it is first hit.
+- more voice lines for units and the announcer, and more sound variations; the same line is not repeated twice in a row.
+
+## OpenKKND3D 1.0.27 (29 Nov 2026)
+
+- a new Evolved beast, the WIDOWMAKER (Beast Enclosure level 4, 2500): a huge black widow with a net launcher. Her net holds one tank, or up to four soldiers, in place for 5 seconds; for the first 4 seconds they cannot shoot either. She throws one net every 10 seconds, or 5 seconds after a net that missed. Spiderlings crawl out from under her and kill soldiers and bike riders they reach; soldiers can shoot them, and a spiderling with nothing left to hunt runs back into her. When she dies she breaks apart and four spiderlings burst out. At most 4 per player.
+- a new Survivors soldier, the LASER SOLDIER (Outpost level 4, 175): black armour and a long laser rifle with green bolts; he fires from further away than a rocket soldier.
+- a new Survivors tower, the PLASMA CANNON (Outpost level 4, 2000): two barrels that fire plasma balls one after the other, each barrel with its own recoil; its studs charge up before the first salvo and every hit lights the ground white.
+- a new Evolved tower, the WORM CANNON (Clan Hall level 4, 2000): a fat worm in a ring of bones that turns and bends toward its target and spits a glob of acid like the Mega Beetle's, further than the Grapeshot Cannon.
+- a new Evolved tower, the ROTARY CANNON (Clan Hall level 5, 2000): a heavy rotary machine gun on an armoured base. Its barrel cluster spins up when an enemy comes in reach, then pours out an unbroken stream of rounds from its muzzles (about four machine gun nests' worth) and slowly spins down after the last one; the heavy gun head swings round slowly, easing into and out of each turn. As tough as a Mammoth Tank. At most 4 per player.
+- the TRIPOD: a tech bunker now gives either the Series9 Bot or the Tripod (half the time each). The Tripod walks slowly on three legs, turns to face its target before it fires, burns one target with a heat beam that grows stronger the longer it stays on it (the target glows dark red, then red-orange, then orange-hot), carries a cell shield over its body that breaks under heavy fire and comes back, and breaks apart into its head and legs when it is destroyed. The Mammoth Tank and the Bison cannot ram it over.
+- POWER STATIONS can no longer be placed right beside an oil patch or a drill rig (TOO CLOSE TO THE OIL), and nothing may block a tanker dock (KEEP THE TANKER DOCK CLEAR): tankers no longer get stuck.
+- the MONSTER TRUCK has real axles between its wheels; the FIRE ATV's nozzle and the flame soldiers' weapons glow hot while firing and cool down after.
+- a new MAMMOTH TANK icon with its two big barrels.
+- OPTIONS: GAME SPEED (slow, normal, fast, faster; against the computer only; the + and - keys change it in a match), SHOW FPS AND PING, a CONTROLS page (EDGE SCROLL, SCROLL SPEED, MOUSE CONTROLS, RIGHT-DRAG SCROLL, MIDDLE MOUSE: drag the map, DRAG SPEED), STRONG TEAM COLOURS (off by default).
+- RENDER SCALE for very big screens: the smaller steps are now drawn sharper, with a new 50 % step and AUTO (lowers the scale only while the graphics card cannot keep up); 100 % stays the default and looks as before.
+- unit editor: the SAMPLE FIGHT and CLEAR FIELD texts are corrected, the Series9 Bot is listed once, and CLEAR FIELD also removes goo and scorch marks. On the SELECT GAME FOLDER notice the message line no longer sits under the button.
+- a sold tower now folds down as an orange hologram like a sold building; next to an oil patch the power station refusal says TOO CLOSE TO THE OIL; the build tooltips show the damage of one hit and the range in metres (as the unit editor); a research row says RIGHT CLICK: CANCEL while it researches.
+- the MAMMOTH TANK fires its two barrels one after the other, left then right (each shell half of the volley), as in OpenZ.
+- the WIDOWMAKER throws her net at the biggest enemy in reach first (a tank before a tower, a tower before bikes and soldiers), never misses a standing tower, and a netted tower stops firing for 4 seconds; she still cannot net buildings. A spiderling that catches a soldier rides him down as he falls.
+- shipping containers, cranes, pipes and other big metal wreckage are solid: units drive round them instead of through them.
+- the WORM CANNON's mouth wells up with thick green goo when it spits, which runs over its lips; the PLASMA CANNON's studs light up one after another with arcs of energy climbing into its head before the first salvo; a destroyed TRIPOD's heat beam goes out at once.
+- POWER STATIONS and DRILL RIGS can be upgraded in the Research Lab / Alchemy Hall (to level 3): each level gives a little more (a station about 10 % more credits from every load, a rig about 12 % more oil); the computer opponent upgrades them too.
+- a full TANKER sent to a power station (a click on the station or on the ground in front of it) unloads at that station and keeps using it; a tanker sent to a rig and then to a station keeps looping between those two until you change it.
+- the MOBILE OUTPOST / MOBILE CLANHALL no longer unpacks from the first click at the start of a match: a click selects it, and a click on it after it has been selected for half a second unpacks it (the DEPLOY button and the D key still work at once).
+- the computer opponent builds the new units and towers; every player in a network match needs this version (new rules).
+
+## OpenKKND3D 1.0.26 (28 Nov 2026)
+
+- the MAMMOTH TANK's gunner stands in the open hatch (his legs no longer sink into the turret roof), and the tank's front plate no longer shows a pale sheen beside the Juggernaut.
+- captured RELICS and the MAMMOTH TANK: crisp steel edge lines instead of grey smears, plain dark steel tracks, worn steel on the mechs, a darker and dirtier Evolved red.
+- RESEARCH and building upgrades in progress can be cancelled: right-click the research row (or right-click the building being researched while the research list is open or a lab is selected); the whole price comes back.
+- TOWERS can be sold: RECYCLE now takes your Guard Tower, Missile Battery, Machine Gun Nest and Grapeshot Cannon.
+- RECYCLE: drag a box to sell many of your buildings at once (one message with the total); a click still sells one; your last Outpost or Clan Hall stays.
+- units your factories cannot build yet are no longer missing when you own two or more factories of a kind: they are shown locked in the first column with the level they need (Anaconda Tank, Barrage Craft, Juggernaut, Mammoth Tank, Monster Truck, War Mastodon, Missile Crab, Mega Beetle).
+- tanks and beasts follow a MOVE order: they drive through to the clicked place and fire on the move instead of stopping to fight on the way (Ctrl + order still attacks on the way); ordered Anacondas no longer jink sideways from rockets; the back of a big group moves up into its place instead of stopping short.
+- captured relics and the Mammoth Tank stand and fire at a target instead of rolling back and forth; the mammoth and the bison still ram.
+- online: very large orders to a big army are no longer lost.
+- OPTIONS > GAME: RIGHT-DRAG SCROLL (off by default): hold the right mouse button and drag to move the map; a short right click still gives the order.
+- if the game cannot find your KKnD on this PC, the notice has a SELECT GAME FOLDER button: pick the folder where KKnD Xtreme or KKnD 2 is installed; the game checks that game's files there and remembers the folder. When the game is found, nothing changes.
+- unit editor: a placed Mammoth Tank shows its own stats, is counted, and comes back as a Mammoth Tank after LOAD; CLEAR FIELD also clears broken tower pieces; the help card, TABLE, BALANCE and SAMPLE FIGHT use the KKnD units of both sides; the stat sets are named GAME, ENGINE, WIKI and CUSTOM.
+- the licence texts in the game folder are updated, and LICENSE_EXCEPTION.txt allows the program code to be linked with the Unity engine.
+- every player in a network match needs this version (new rules).
+
 ## OpenKKND3D 1.0.25 (27 Nov 2026)
 
 - **The MAMMOTH TANK in proper Survivors colours:** no longer flat black. It wears the Juggernaut's navy paint with gold
