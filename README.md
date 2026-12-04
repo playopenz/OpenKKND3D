@@ -488,11 +488,28 @@ The game comes in **3 parts** because one file is too big for a single download:
 3. **Start the game:** double-click `OpenKKND3D Launcher.exe` in that folder and press **PLAY**, or start
    `OpenKKND3D.exe` directly. The launcher can also repair the game files (the three dots at its top right).
 
+**Later versions come by themselves:** when a new version is out, the launcher shows it and its **UPDATE** button
+downloads only the files that changed. No more downloading the parts again.
+
+**Have an older download** (1.0.25, or 1.0.36 from before the evening of 4 Dec 2026)? Its launcher cannot find updates. Download `OpenKKND3D_launcher_update_fix.zip` from the release, copy its two files into your game folder (let Windows replace the old ones), start the launcher and press **UPDATE**. You do this once; your saves and settings stay.
+
 **Check your download (optional):** `RELEASE_SHA256.txt` on the release lists the SHA-256 of every part and of the joined
 zip. In PowerShell: `Get-FileHash OpenKKND3D_1.0.36_win64.zip.001` (and so on for each file). The release also has
 `HOW_TO_INSTALL.txt` with these steps.
 
 **Online matches:** every player needs 1.0.36. A game of another version cannot join.
+
+### Linux (experimental, new in 1.0.36)
+
+It is an experiment: it was made on a Windows PC and has not been played on a real Linux machine yet, so it may not start or may not look right. The Windows version is the tested one.
+
+Download `OpenKKND3D_1.0.36_linux_EXPERIMENTAL.tar.xz.001` and `OpenKKND3D_1.0.36_linux_EXPERIMENTAL.tar.xz.002` (about 3.8 GB together) into one folder, open a terminal there and run
+
+```
+cat OpenKKND3D_1.0.36_linux_EXPERIMENTAL.tar.xz.0* | tar -xJf -
+```
+
+then start `OpenKKND3D.x86_64` in the new folder. It needs a 64-bit Linux (x86-64) with a Vulkan graphics driver; no Wine, no Proton. `HOW_TO_START_ON_LINUX.txt` in the folder has every step (Steam Deck too). There is no launcher in the Linux version: a new version is a new download. If you try it, please tell us how it went.
 
 **For KKnD owners.** OpenKKND3D is a gift for the owners of KKnD. It looks for **KKnD Xtreme** or **KKnD 2: Krossfire**
 from Ziggurat Interactive (Steam or GOG) **installed on the same PC**: owning it is not enough, it must be installed. The
@@ -653,7 +670,7 @@ paid extras of any kind.
 No. OpenKKND3D is an unofficial fan tribute. It is not affiliated with or endorsed by Ziggurat Interactive.
 
 **Is there a Mac or Linux version?**
-Not at the moment: OpenKKND3D is for Windows 10 and 11 (64-bit).
+Linux: yes, as an experiment since 1.0.36 (see [Linux](#linux-experimental-new-in-1036) above; it has not been played on a real Linux machine yet). Mac: not yet. The tested version is the one for Windows 10 and 11 (64-bit).
 
 **What is OpenZ?**
 OpenZ is the 3D fan remake of Z (The Bitmap Brothers, 1996). OpenKKND3D is built on its engine: camera, rendering, weather,
