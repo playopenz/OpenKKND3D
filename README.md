@@ -20,11 +20,11 @@
   <a href="https://www.youtube.com/@OpenKKND3d"><img src="https://img.shields.io/badge/YouTube-Open%20KKND%203D-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
-<h2 align="center">OpenKKND3D 1.0.36 for Windows (free, 30th Anniversary Edition)</h2>
+<h2 align="center">OpenKKND3D 1.0.37 for Windows (free, 30th Anniversary Edition)</h2>
 
 <p align="center">
-  <b><a href="https://github.com/playopenz/OpenKKND3D/releases/latest">Download OpenKKND3D 1.0.36 for Windows (3 parts, about 5.2 GB)</a></b><br>
-  <b>Start in 3 steps:</b> 1. Download <code>OpenKKND3D_1.0.36_win64.zip.001</code>, <code>.002</code> and <code>.003</code> into one folder.
+  <b><a href="https://github.com/playopenz/OpenKKND3D/releases/latest">Download OpenKKND3D 1.0.37 for Windows (3 parts, about 5.2 GB)</a></b><br>
+  <b>Start in 3 steps:</b> 1. Download <code>OpenKKND3D_1.0.37_win64.zip.001</code>, <code>.002</code> and <code>.003</code> into one folder.
   2. Open the <code>.001</code> part with <a href="https://7-zip.org">7-Zip</a> and extract (no 7-Zip? join the parts with <code>copy /b</code>, see <a href="#how-to-install">How to install</a>).
   3. Double-click <code>OpenKKND3D Launcher.exe</code> and press PLAY.<br>
   Made for KKnD owners: it needs KKnD Xtreme or KKnD 2: Krossfire (Steam or GOG) installed on the same PC. No account, nothing to buy.<br>
@@ -467,23 +467,23 @@ experiments to try and tips for balance testing.
 ## How to install
 
 The game comes in **3 parts** because one file is too big for a single download:
-`OpenKKND3D_1.0.36_win64.zip.001`, `OpenKKND3D_1.0.36_win64.zip.002` and `OpenKKND3D_1.0.36_win64.zip.003`
+`OpenKKND3D_1.0.37_win64.zip.001`, `OpenKKND3D_1.0.37_win64.zip.002` and `OpenKKND3D_1.0.37_win64.zip.003`
 ([latest release](https://github.com/playopenz/OpenKKND3D/releases/latest), about 5.2 GB in all).
 
 1. **Download all 3 parts into one folder.**
 2. **Unpack, one of two ways:**
-   - **With 7-Zip** (free, [7-zip.org](https://7-zip.org)): right-click `OpenKKND3D_1.0.36_win64.zip.001`, open it with
+   - **With 7-Zip** (free, [7-zip.org](https://7-zip.org)): right-click `OpenKKND3D_1.0.37_win64.zip.001`, open it with
      7-Zip, then *Extract*. 7-Zip joins the parts by itself.
    - **Without 7-Zip:** open PowerShell in that folder (Shift + right-click in the folder, *Open PowerShell window here*,
      or type `powershell` in the folder's address bar) and run this one line:
 
      ```
-     cmd /c copy /b OpenKKND3D_1.0.36_win64.zip.001+OpenKKND3D_1.0.36_win64.zip.002+OpenKKND3D_1.0.36_win64.zip.003 OpenKKND3D_1.0.36_win64.zip
+     cmd /c copy /b OpenKKND3D_1.0.37_win64.zip.001+OpenKKND3D_1.0.37_win64.zip.002+OpenKKND3D_1.0.37_win64.zip.003 OpenKKND3D_1.0.37_win64.zip
      ```
 
-     Then right-click `OpenKKND3D_1.0.36_win64.zip` and choose *Extract All*.
+     Then right-click `OpenKKND3D_1.0.37_win64.zip` and choose *Extract All*.
 
-   You get the folder `OpenKKND3D_1.0.36`. Keep every file in it together: the game needs `OpenKKND3D_Data` and
+   You get the folder `OpenKKND3D_1.0.37`. Keep every file in it together: the game needs `OpenKKND3D_Data` and
    `UnityPlayer.dll` beside it.
 3. **Start the game:** double-click `OpenKKND3D Launcher.exe` in that folder and press **PLAY**, or start
    `OpenKKND3D.exe` directly. The launcher can also repair the game files (the three dots at its top right).
@@ -494,19 +494,21 @@ downloads only the files that changed. No more downloading the parts again.
 **Have an older download** (1.0.25, or 1.0.36 from before the evening of 4 Dec 2026)? Its launcher cannot find updates. Download `OpenKKND3D_launcher_update_fix.zip` from the release, copy its two files into your game folder (let Windows replace the old ones), start the launcher and press **UPDATE**. You do this once; your saves and settings stay.
 
 **Check your download (optional):** `RELEASE_SHA256.txt` on the release lists the SHA-256 of every part and of the joined
-zip. In PowerShell: `Get-FileHash OpenKKND3D_1.0.36_win64.zip.001` (and so on for each file). The release also has
+zip. In PowerShell: `Get-FileHash OpenKKND3D_1.0.37_win64.zip.001` (and so on for each file). The release also has
 `HOW_TO_INSTALL.txt` with these steps.
 
-**Online matches:** every player needs 1.0.36. A game of another version cannot join.
+**Online matches:** every player needs 1.0.37. A game of another version cannot join.
 
 ### Linux (experimental, new in 1.0.36)
 
+**Not there yet:** the Linux files of 1.0.37 are added to this release a few hours after the Windows version. A 1.0.36 game cannot join a 1.0.37 match.
+
 It is an experiment: it was made on a Windows PC and has not been played on a real Linux machine yet, so it may not start or may not look right. The Windows version is the tested one.
 
-Download `OpenKKND3D_1.0.36_linux_EXPERIMENTAL.tar.xz.001` and `OpenKKND3D_1.0.36_linux_EXPERIMENTAL.tar.xz.002` (about 3.8 GB together) into one folder, open a terminal there and run
+Download `OpenKKND3D_1.0.37_linux_EXPERIMENTAL.tar.xz.001` and `OpenKKND3D_1.0.37_linux_EXPERIMENTAL.tar.xz.002` (about 3.8 GB together) into one folder, open a terminal there and run
 
 ```
-cat OpenKKND3D_1.0.36_linux_EXPERIMENTAL.tar.xz.0* | tar -xJf -
+cat OpenKKND3D_1.0.37_linux_EXPERIMENTAL.tar.xz.0* | tar -xJf -
 ```
 
 then start `OpenKKND3D.x86_64` in the new folder. It needs a 64-bit Linux (x86-64) with a Vulkan graphics driver; no Wine, no Proton. `HOW_TO_START_ON_LINUX.txt` in the folder has every step (Steam Deck too). There is no launcher in the Linux version: a new version is a new download. If you try it, please tell us how it went.
@@ -527,6 +529,20 @@ plus about 11 GB more while you unpack (the parts and the zip), and KKnD Xtreme 
 
 **New to KKnD, or back after 30 years?** Read [how to play and all the controls](docs/CONTROLS.md): your first match step
 by step.
+
+## What's new in 1.0.37
+
+- **Endless production in a team with a human team mate:** the endless sign of your team mate's orders no longer shows on your own build buttons and no longer blocks your clicks (the game said ENDLESS ALREADY and built nothing).
+- **An endless order builds with the oil of the player who set it.** In a team it could stand still although that player had oil.
+- **Mobile Derrick:** sent to an oil patch in an online match, it sets itself up when it gets there. No second click.
+- The tip of a build button with the endless sign says how to take the sign off (right click: back to 10).
+- **Tanker:** a Tanker with oil on board that you send to a Power Station drives there at once and unloads what it has (it used to drive to its rig first). An empty Tanker loads at its rig first; the game now says so.
+- **Repair Bay:** a click on a Repair Bay with a group selected sends only the damaged vehicles and beasts. The other units stay where they are.
+- **Unit editor:** a big beast or vehicle (for example the Mega Beetle) placed beside other units stays on its spot inside its selection frame, and there is no heat guard message over the field.
+- **Frame rate with many units:** when the game rules need more time than a frame has (a move order for a big army, big battles, SPEED X2), the game now runs a little slower for that moment instead of dropping to a few pictures a second. Matches against the computer; network matches as before.
+- **Every player needs 1.0.37.** A game of another version cannot join.
+
+Have 1.0.36 with the working launcher? Press **UPDATE** in the launcher: it downloads only the files that changed.
 
 ## What's new in 1.0.36
 
@@ -570,7 +586,7 @@ Everything that came since 1.0.25, the last version released here. Every line of
 
 - The game now computes every match the same way on every computer, so a match between different computers stays in step. The room checks this before a match starts.
 - When a player's game stands still or the connection stops, the others wait up to 60 seconds with a countdown. A player whose side was given to a computer player keeps watching the rest of the match.
-- **Every player needs 1.0.36.** A game of another version cannot join.
+- **Every player needs 1.0.37.** A game of another version cannot join.
 
 ### Options, speed and comfort
 

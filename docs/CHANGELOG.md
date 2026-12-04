@@ -6,6 +6,18 @@ OpenKKND3D is a free fan remake of KKnD (Krush Kill 'n Destroy, 1997) in full 3D
 game's 30th anniversary. Newest version first. In an online match **every player needs the same version**: a game of
 another version is turned away at the door with DIFFERENT GAME VERSION.
 
+## OpenKKND3D 1.0.37 (4 Dec 2026)
+
+- **Endless production in a team with a human team mate:** the endless sign of your team mate's orders no longer shows on your own build buttons and no longer blocks your clicks (the game said ENDLESS ALREADY and built nothing).
+- **An endless order builds with the oil of the player who set it.** In a team it could stand still although that player had oil.
+- **Mobile Derrick:** sent to an oil patch in an online match, it sets itself up when it gets there. No second click.
+- The tip of a build button with the endless sign says how to take the sign off (right click: back to 10).
+- **Tanker:** a Tanker with oil on board that you send to a Power Station drives there at once and unloads what it has (it used to drive to its rig first). An empty Tanker loads at its rig first; the game now says so.
+- **Repair Bay:** a click on a Repair Bay with a group selected sends only the damaged vehicles and beasts. The other units stay where they are.
+- **Unit editor:** a big beast or vehicle (for example the Mega Beetle) placed beside other units stays on its spot inside its selection frame, and there is no heat guard message over the field.
+- **Frame rate with many units:** when the game rules need more time than a frame has (a move order for a big army, big battles, SPEED X2), the game now runs a little slower for that moment instead of dropping to a few pictures a second. Matches against the computer; network matches as before.
+- **Every player needs 1.0.37.** A game of another version cannot join.
+
 ## OpenKKND3D 1.0.36 (4 Dec 2026)
 
 - **The CPU attacks in real waves:** after every wave it waits (EASY 5:00, MEDIUM 4:00, HARD 3:15, XTREME 3:00), gathers a bigger army and comes back with it. No more endless attacks of one or two units.
