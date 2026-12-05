@@ -501,17 +501,27 @@ zip. In PowerShell: `Get-FileHash OpenKKND3D_1.0.37_win64.zip.001` (and so on fo
 
 ### Linux (experimental, new in 1.0.36)
 
-**Not there yet:** the Linux files of 1.0.37 are added to this release a few hours after the Windows version. A 1.0.36 game cannot join a 1.0.37 match.
-
 It is an experiment: it was made on a Windows PC and has not been played on a real Linux machine yet, so it may not start or may not look right. The Windows version is the tested one.
 
-Download `OpenKKND3D_1.0.37_linux_EXPERIMENTAL.tar.xz.001` and `OpenKKND3D_1.0.37_linux_EXPERIMENTAL.tar.xz.002` (about 3.8 GB together) into one folder, open a terminal there and run
+Download `OpenKKND3D_1.0.37_linux_EXPERIMENTAL.tar.xz.001` and `OpenKKND3D_1.0.37_linux_EXPERIMENTAL.tar.xz.002` (about 0.4 GB together) into one folder, open a terminal there and run
 
 ```
 cat OpenKKND3D_1.0.37_linux_EXPERIMENTAL.tar.xz.0* | tar -xJf -
 ```
 
 then start `OpenKKND3D.x86_64` in the new folder. It needs a 64-bit Linux (x86-64) with a Vulkan graphics driver; no Wine, no Proton. `HOW_TO_START_ON_LINUX.txt` in the folder has every step (Steam Deck too). There is no launcher in the Linux version: a new version is a new download. If you try it, please tell us how it went.
+
+### macOS (experimental, new in 1.0.37)
+
+It is an experiment: it was made on a Windows PC and has **never been started on a real Mac**, so it may not start or may not look right. It is not signed with an Apple developer certificate, so macOS warns about it the first time. The Windows version is the tested one.
+
+Download the 3 files `OpenKKND3D_1.0.37_mac_EXPERIMENTAL.tar.xz.001` to `OpenKKND3D_1.0.37_mac_EXPERIMENTAL.tar.xz.003` (about 4.6 GB together) into one folder, open the Terminal app there and run
+
+```
+cat OpenKKND3D_1.0.37_mac_EXPERIMENTAL.tar.xz.0* | tar -xJf -
+```
+
+then move the app `OpenKKND3D` from the new folder into Applications. The first time do not double-click it: right-click it and choose **Open** (on macOS 15 and newer: System Settings, Privacy & Security, **Open Anyway**). It needs macOS 12 or newer. It is an Intel app: a Mac with an Apple chip (M1 and newer) runs it through Rosetta 2. `HOW_TO_START_ON_A_MAC.txt` in the folder has every step and what to do if it does not start. There is no launcher in the Mac version: a new version is a new download. If you try it, please tell us how it went.
 
 **For KKnD owners.** OpenKKND3D is a gift for the owners of KKnD. It looks for **KKnD Xtreme** or **KKnD 2: Krossfire**
 from Ziggurat Interactive (Steam or GOG) **installed on the same PC**: owning it is not enough, it must be installed. The
@@ -686,7 +696,7 @@ paid extras of any kind.
 No. OpenKKND3D is an unofficial fan tribute. It is not affiliated with or endorsed by Ziggurat Interactive.
 
 **Is there a Mac or Linux version?**
-Linux: yes, as an experiment since 1.0.36 (see [Linux](#linux-experimental-new-in-1036) above; it has not been played on a real Linux machine yet). Mac: not yet. The tested version is the one for Windows 10 and 11 (64-bit).
+Linux: yes, as an experiment since 1.0.36 (see [Linux](#linux-experimental-new-in-1036) above; it has not been played on a real Linux machine yet). Mac: yes, as an experiment since 1.0.37 (see macOS above; it has not been started on a real Mac yet). The tested version is the one for Windows 10 and 11 (64-bit).
 
 **What is OpenZ?**
 OpenZ is the 3D fan remake of Z (The Bitmap Brothers, 1996). OpenKKND3D is built on its engine: camera, rendering, weather,
