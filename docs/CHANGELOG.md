@@ -8,7 +8,7 @@ another version is turned away at the door with DIFFERENT GAME VERSION.
 
 ## OpenKKND3D 1.0.39 (5 Dec 2026)
 
-For Windows; the Linux and the macOS versions are still 1.0.37.
+For Windows, Linux and macOS.
 
 - **Repair Bay:** a Repair Bay can no longer be placed with its entry or exit against rock, a decoration or a building, and nothing can be built onto the entry or exit of a standing bay.
 - The pale build area no longer marks sloped ground as free where the game then refuses the building.
@@ -17,7 +17,7 @@ For Windows; the Linux and the macOS versions are still 1.0.37.
 - Long matches against the computer with big armies: a short stutter every half minute was reduced.
 - The log no longer says that the last session ended badly after a normal quit.
 - **Balance:** Plasma Cannon 15 % more damage; Missile Crab 15 % less health; Barrage Craft 15 % less health; Radar and Scrap Radar 15 % more range.
-- **Every player needs 1.0.39.** A game of another version cannot join. The Linux and the macOS versions are still 1.0.37 for now.
+- **Every player needs 1.0.39.** A game of another version cannot join.
 
 ## OpenKKND3D 1.0.38 (5 Dec 2026)
 

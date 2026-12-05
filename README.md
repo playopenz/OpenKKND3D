@@ -501,14 +501,12 @@ zip. In PowerShell: `Get-FileHash OpenKKND3D_1.0.39_win64.zip.001` (and so on fo
 
 ### Linux (experimental, new in 1.0.36)
 
-**Still 1.0.37.** The Linux files are on the [1.0.37 release page](https://github.com/playopenz/OpenKKND3D/releases/tag/v1.0.37), not on this one. A 1.0.37 game cannot join a 1.0.39 match, so play with others who have 1.0.37.
-
 It is an experiment: it was made on a Windows PC and has not been played on a real Linux machine yet, so it may not start or may not look right. The Windows version is the tested one.
 
-Download `OpenKKND3D_1.0.37_linux_EXPERIMENTAL.tar.xz.001` and `OpenKKND3D_1.0.37_linux_EXPERIMENTAL.tar.xz.002` (about 3.8 GB together) into one folder, open a terminal there and run
+Download `OpenKKND3D_1.0.39_linux_EXPERIMENTAL.tar.xz.001` and `OpenKKND3D_1.0.39_linux_EXPERIMENTAL.tar.xz.002` (about 3.8 GB together) into one folder, open a terminal there and run
 
 ```
-cat OpenKKND3D_1.0.37_linux_EXPERIMENTAL.tar.xz.0* | tar -xJf -
+cat OpenKKND3D_1.0.39_linux_EXPERIMENTAL.tar.xz.0* | tar -xJf -
 ```
 
 then start `OpenKKND3D.x86_64` in the new folder. It needs a 64-bit Linux (x86-64) with a Vulkan graphics driver; no Wine, no Proton. `HOW_TO_START_ON_LINUX.txt` in the folder has every step (Steam Deck too). There is no launcher in the Linux version: a new version is a new download. If you try it, please tell us how it went.
@@ -551,7 +549,7 @@ by step.
 - Long matches against the computer with big armies: a short stutter every half minute was reduced.
 - The log no longer says that the last session ended badly after a normal quit.
 - **Balance:** Plasma Cannon 15 % more damage; Missile Crab 15 % less health; Barrage Craft 15 % less health; Radar and Scrap Radar 15 % more range.
-- **Every player needs 1.0.39.** A game of another version cannot join. The Linux and the macOS versions are still 1.0.37 for now.
+- **Every player needs 1.0.39.** A game of another version cannot join.
 
 Have 1.0.36, 1.0.37 or 1.0.38 with the working launcher? Press **UPDATE** in the launcher: it downloads only the files that changed.
 
@@ -714,7 +712,7 @@ paid extras of any kind.
 No. OpenKKND3D is an unofficial fan tribute. It is not affiliated with or endorsed by Ziggurat Interactive.
 
 **Is there a Mac or Linux version?**
-Linux: yes, as an experiment since 1.0.36 (see [Linux](#linux-experimental-new-in-1036) above; it has not been played on a real Linux machine yet). Mac: yes, as an experiment since 1.0.37 (see macOS above; it has not been started on a real Mac yet). Both are still version 1.0.37 (on the 1.0.37 release page) and cannot join a 1.0.39 match. The tested version is the one for Windows 10 and 11 (64-bit).
+Linux: yes, as an experiment since 1.0.36 (see [Linux](#linux-experimental-new-in-1036) above; it has not been played on a real Linux machine yet). Mac: yes, as an experiment since 1.0.37 (see macOS above; it has not been started on a real Mac yet). The tested version is the one for Windows 10 and 11 (64-bit).
 
 **What is OpenZ?**
 OpenZ is the 3D fan remake of Z (The Bitmap Brothers, 1996). OpenKKND3D is built on its engine: camera, rendering, weather,
