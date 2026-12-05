@@ -20,11 +20,11 @@
   <a href="https://www.youtube.com/@OpenKKND3d"><img src="https://img.shields.io/badge/YouTube-Open%20KKND%203D-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
-<h2 align="center">OpenKKND3D 1.0.37 for Windows (free, 30th Anniversary Edition)</h2>
+<h2 align="center">OpenKKND3D 1.0.38 for Windows (free, 30th Anniversary Edition)</h2>
 
 <p align="center">
-  <b><a href="https://github.com/playopenz/OpenKKND3D/releases/latest">Download OpenKKND3D 1.0.37 for Windows (3 parts, about 5.2 GB)</a></b><br>
-  <b>Start in 3 steps:</b> 1. Download <code>OpenKKND3D_1.0.37_win64.zip.001</code>, <code>.002</code> and <code>.003</code> into one folder.
+  <b><a href="https://github.com/playopenz/OpenKKND3D/releases/latest">Download OpenKKND3D 1.0.38 for Windows (3 parts, about 5.2 GB)</a></b><br>
+  <b>Start in 3 steps:</b> 1. Download <code>OpenKKND3D_1.0.38_win64.zip.001</code>, <code>.002</code> and <code>.003</code> into one folder.
   2. Open the <code>.001</code> part with <a href="https://7-zip.org">7-Zip</a> and extract (no 7-Zip? join the parts with <code>copy /b</code>, see <a href="#how-to-install">How to install</a>).
   3. Double-click <code>OpenKKND3D Launcher.exe</code> and press PLAY.<br>
   Made for KKnD owners: it needs KKnD Xtreme or KKnD 2: Krossfire (Steam or GOG) installed on the same PC. No account, nothing to buy.<br>
@@ -467,23 +467,23 @@ experiments to try and tips for balance testing.
 ## How to install
 
 The game comes in **3 parts** because one file is too big for a single download:
-`OpenKKND3D_1.0.37_win64.zip.001`, `OpenKKND3D_1.0.37_win64.zip.002` and `OpenKKND3D_1.0.37_win64.zip.003`
+`OpenKKND3D_1.0.38_win64.zip.001`, `OpenKKND3D_1.0.38_win64.zip.002` and `OpenKKND3D_1.0.38_win64.zip.003`
 ([latest release](https://github.com/playopenz/OpenKKND3D/releases/latest), about 5.2 GB in all).
 
 1. **Download all 3 parts into one folder.**
 2. **Unpack, one of two ways:**
-   - **With 7-Zip** (free, [7-zip.org](https://7-zip.org)): right-click `OpenKKND3D_1.0.37_win64.zip.001`, open it with
+   - **With 7-Zip** (free, [7-zip.org](https://7-zip.org)): right-click `OpenKKND3D_1.0.38_win64.zip.001`, open it with
      7-Zip, then *Extract*. 7-Zip joins the parts by itself.
    - **Without 7-Zip:** open PowerShell in that folder (Shift + right-click in the folder, *Open PowerShell window here*,
      or type `powershell` in the folder's address bar) and run this one line:
 
      ```
-     cmd /c copy /b OpenKKND3D_1.0.37_win64.zip.001+OpenKKND3D_1.0.37_win64.zip.002+OpenKKND3D_1.0.37_win64.zip.003 OpenKKND3D_1.0.37_win64.zip
+     cmd /c copy /b OpenKKND3D_1.0.38_win64.zip.001+OpenKKND3D_1.0.38_win64.zip.002+OpenKKND3D_1.0.38_win64.zip.003 OpenKKND3D_1.0.38_win64.zip
      ```
 
-     Then right-click `OpenKKND3D_1.0.37_win64.zip` and choose *Extract All*.
+     Then right-click `OpenKKND3D_1.0.38_win64.zip` and choose *Extract All*.
 
-   You get the folder `OpenKKND3D_1.0.37`. Keep every file in it together: the game needs `OpenKKND3D_Data` and
+   You get the folder `OpenKKND3D_1.0.38`. Keep every file in it together: the game needs `OpenKKND3D_Data` and
    `UnityPlayer.dll` beside it.
 3. **Start the game:** double-click `OpenKKND3D Launcher.exe` in that folder and press **PLAY**, or start
    `OpenKKND3D.exe` directly. The launcher can also repair the game files (the three dots at its top right).
@@ -494,12 +494,14 @@ downloads only the files that changed. No more downloading the parts again.
 **Have an older download** (1.0.25, or 1.0.36 from before the evening of 4 Dec 2026)? Its launcher cannot find updates. Download `OpenKKND3D_launcher_update_fix.zip` from the release, copy its two files into your game folder (let Windows replace the old ones), start the launcher and press **UPDATE**. You do this once; your saves and settings stay.
 
 **Check your download (optional):** `RELEASE_SHA256.txt` on the release lists the SHA-256 of every part and of the joined
-zip. In PowerShell: `Get-FileHash OpenKKND3D_1.0.37_win64.zip.001` (and so on for each file). The release also has
+zip. In PowerShell: `Get-FileHash OpenKKND3D_1.0.38_win64.zip.001` (and so on for each file). The release also has
 `HOW_TO_INSTALL.txt` with these steps.
 
-**Online matches:** every player needs 1.0.37. A game of another version cannot join.
+**Online matches:** every player needs 1.0.38. A game of another version cannot join.
 
 ### Linux (experimental, new in 1.0.36)
+
+**Still 1.0.37.** The Linux files are on the [1.0.37 release page](https://github.com/playopenz/OpenKKND3D/releases/tag/v1.0.37), not on this one. A 1.0.37 game cannot join a 1.0.38 match, so play with others who have 1.0.37.
 
 It is an experiment: it was made on a Windows PC and has not been played on a real Linux machine yet, so it may not start or may not look right. The Windows version is the tested one.
 
@@ -512,6 +514,8 @@ cat OpenKKND3D_1.0.37_linux_EXPERIMENTAL.tar.xz.0* | tar -xJf -
 then start `OpenKKND3D.x86_64` in the new folder. It needs a 64-bit Linux (x86-64) with a Vulkan graphics driver; no Wine, no Proton. `HOW_TO_START_ON_LINUX.txt` in the folder has every step (Steam Deck too). There is no launcher in the Linux version: a new version is a new download. If you try it, please tell us how it went.
 
 ### macOS (experimental, new in 1.0.37)
+
+**Still 1.0.37.** The macOS files are on the [1.0.37 release page](https://github.com/playopenz/OpenKKND3D/releases/tag/v1.0.37), not on this one. A 1.0.37 game cannot join a 1.0.38 match, so play with others who have 1.0.37.
 
 It is an experiment: it was made on a Windows PC and has **never been started on a real Mac**, so it may not start or may not look right. It is not signed with an Apple developer certificate, so macOS warns about it the first time. The Windows version is the tested one.
 
@@ -540,6 +544,14 @@ plus about 11 GB more while you unpack (the parts and the zip), and KKnD Xtreme 
 **New to KKnD, or back after 30 years?** Read [how to play and all the controls](docs/CONTROLS.md): your first match step
 by step.
 
+## What's new in 1.0.38
+
+- **Speed with big armies:** unit movement, attack-move and path finding need less processor time (measured with 300 units: about a tenth less time for the game rules, a third fewer slowed-down frames). The game plays exactly as before.
+- The game's log file is smaller: plain lines no longer carry a call list.
+- **Every player needs 1.0.38.** A game of another version cannot join. The Linux and the macOS versions stay at 1.0.37 for now.
+
+Have 1.0.36 or 1.0.37 with the working launcher? Press **UPDATE** in the launcher: it downloads only the files that changed.
+
 ## What's new in 1.0.37
 
 - **Endless production in a team with a human team mate:** the endless sign of your team mate's orders no longer shows on your own build buttons and no longer blocks your clicks (the game said ENDLESS ALREADY and built nothing).
@@ -550,9 +562,7 @@ by step.
 - **Repair Bay:** a click on a Repair Bay with a group selected sends only the damaged vehicles and beasts. The other units stay where they are.
 - **Unit editor:** a big beast or vehicle (for example the Mega Beetle) placed beside other units stays on its spot inside its selection frame, and there is no heat guard message over the field.
 - **Frame rate with many units:** when the game rules need more time than a frame has (a move order for a big army, big battles, SPEED X2), the game now runs a little slower for that moment instead of dropping to a few pictures a second. Matches against the computer; network matches as before.
-- **Every player needs 1.0.37.** A game of another version cannot join.
-
-Have 1.0.36 with the working launcher? Press **UPDATE** in the launcher: it downloads only the files that changed.
+- **Every player needs 1.0.38.** A game of another version cannot join.
 
 ## What's new in 1.0.36
 
@@ -596,7 +606,7 @@ Everything that came since 1.0.25, the last version released here. Every line of
 
 - The game now computes every match the same way on every computer, so a match between different computers stays in step. The room checks this before a match starts.
 - When a player's game stands still or the connection stops, the others wait up to 60 seconds with a countdown. A player whose side was given to a computer player keeps watching the rest of the match.
-- **Every player needs 1.0.37.** A game of another version cannot join.
+- **Every player needs 1.0.38.** A game of another version cannot join.
 
 ### Options, speed and comfort
 
@@ -696,7 +706,7 @@ paid extras of any kind.
 No. OpenKKND3D is an unofficial fan tribute. It is not affiliated with or endorsed by Ziggurat Interactive.
 
 **Is there a Mac or Linux version?**
-Linux: yes, as an experiment since 1.0.36 (see [Linux](#linux-experimental-new-in-1036) above; it has not been played on a real Linux machine yet). Mac: yes, as an experiment since 1.0.37 (see macOS above; it has not been started on a real Mac yet). The tested version is the one for Windows 10 and 11 (64-bit).
+Linux: yes, as an experiment since 1.0.36 (see [Linux](#linux-experimental-new-in-1036) above; it has not been played on a real Linux machine yet). Mac: yes, as an experiment since 1.0.37 (see macOS above; it has not been started on a real Mac yet). Both are still version 1.0.37 (on the 1.0.37 release page) and cannot join a 1.0.38 match. The tested version is the one for Windows 10 and 11 (64-bit).
 
 **What is OpenZ?**
 OpenZ is the 3D fan remake of Z (The Bitmap Brothers, 1996). OpenKKND3D is built on its engine: camera, rendering, weather,

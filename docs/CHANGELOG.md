@@ -6,6 +6,14 @@ OpenKKND3D is a free fan remake of KKnD (Krush Kill 'n Destroy, 1997) in full 3D
 game's 30th anniversary. Newest version first. In an online match **every player needs the same version**: a game of
 another version is turned away at the door with DIFFERENT GAME VERSION.
 
+## OpenKKND3D 1.0.38 (5 Dec 2026)
+
+Windows only; the Linux and the macOS versions stay at 1.0.37.
+
+- **Speed with big armies:** unit movement, attack-move and path finding need less processor time (measured with 300 units: about a tenth less time for the game rules, a third fewer slowed-down frames). The game plays exactly as before.
+- The game's log file is smaller: plain lines no longer carry a call list.
+- **Every player needs 1.0.38.** A game of another version cannot join. The Linux and the macOS versions stay at 1.0.37 for now.
+
 ## OpenKKND3D 1.0.37 (4 Dec 2026)
 
 - **Endless production in a team with a human team mate:** the endless sign of your team mate's orders no longer shows on your own build buttons and no longer blocks your clicks (the game said ENDLESS ALREADY and built nothing).
