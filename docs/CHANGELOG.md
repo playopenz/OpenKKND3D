@@ -6,6 +6,19 @@ OpenKKND3D is a free fan remake of KKnD (Krush Kill 'n Destroy, 1997) in full 3D
 game's 30th anniversary. Newest version first. In an online match **every player needs the same version**: a game of
 another version is turned away at the door with DIFFERENT GAME VERSION.
 
+## OpenKKND3D 1.0.39 (5 Dec 2026)
+
+For Windows; the Linux and the macOS versions are still 1.0.37.
+
+- **Repair Bay:** a Repair Bay can no longer be placed with its entry or exit against rock, a decoration or a building, and nothing can be built onto the entry or exit of a standing bay.
+- The pale build area no longer marks sloped ground as free where the game then refuses the building.
+- The "LEVEL 2" text after an upgrade no longer sits on top of the building's level label.
+- One wording when the oil is short: "NOT ENOUGH OIL" everywhere.
+- Long matches against the computer with big armies: a short stutter every half minute was reduced.
+- The log no longer says that the last session ended badly after a normal quit.
+- **Balance:** Plasma Cannon 15 % more damage; Missile Crab 15 % less health; Barrage Craft 15 % less health; Radar and Scrap Radar 15 % more range.
+- **Every player needs 1.0.39.** A game of another version cannot join. The Linux and the macOS versions are still 1.0.37 for now.
+
 ## OpenKKND3D 1.0.38 (5 Dec 2026)
 
 Windows only; the Linux and the macOS versions stay at 1.0.37.
