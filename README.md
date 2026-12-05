@@ -501,9 +501,11 @@ zip. In PowerShell: `Get-FileHash OpenKKND3D_1.0.37_win64.zip.001` (and so on fo
 
 ### Linux (experimental, new in 1.0.36)
 
+**Not there yet:** the Linux files of 1.0.37 are added to this release a few hours after the Windows version. A 1.0.36 game cannot join a 1.0.37 match.
+
 It is an experiment: it was made on a Windows PC and has not been played on a real Linux machine yet, so it may not start or may not look right. The Windows version is the tested one.
 
-Download `OpenKKND3D_1.0.37_linux_EXPERIMENTAL.tar.xz.001` and `OpenKKND3D_1.0.37_linux_EXPERIMENTAL.tar.xz.002` (about 0.4 GB together) into one folder, open a terminal there and run
+Download `OpenKKND3D_1.0.37_linux_EXPERIMENTAL.tar.xz.001` and `OpenKKND3D_1.0.37_linux_EXPERIMENTAL.tar.xz.002` (about 3.8 GB together) into one folder, open a terminal there and run
 
 ```
 cat OpenKKND3D_1.0.37_linux_EXPERIMENTAL.tar.xz.0* | tar -xJf -
