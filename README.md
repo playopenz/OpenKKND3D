@@ -515,14 +515,12 @@ then start `OpenKKND3D.x86_64` in the new folder. It needs a 64-bit Linux (x86-6
 
 ### macOS (experimental, new in 1.0.37)
 
-**Still 1.0.37.** The macOS files are on the [1.0.37 release page](https://github.com/playopenz/OpenKKND3D/releases/tag/v1.0.37), not on this one. A 1.0.37 game cannot join a 1.0.39 match, so play with others who have 1.0.37.
-
 It is an experiment: it was made on a Windows PC and has **never been started on a real Mac**, so it may not start or may not look right. It is not signed with an Apple developer certificate, so macOS warns about it the first time. The Windows version is the tested one.
 
-Download the 3 files `OpenKKND3D_1.0.37_mac_EXPERIMENTAL.tar.xz.001` to `OpenKKND3D_1.0.37_mac_EXPERIMENTAL.tar.xz.003` (about 4.6 GB together) into one folder, open the Terminal app there and run
+Download the 3 files `OpenKKND3D_1.0.39_mac_EXPERIMENTAL.tar.xz.001` to `OpenKKND3D_1.0.39_mac_EXPERIMENTAL.tar.xz.003` (about 4.6 GB together) into one folder, open the Terminal app there and run
 
 ```
-cat OpenKKND3D_1.0.37_mac_EXPERIMENTAL.tar.xz.0* | tar -xJf -
+cat OpenKKND3D_1.0.39_mac_EXPERIMENTAL.tar.xz.0* | tar -xJf -
 ```
 
 then move the app `OpenKKND3D` from the new folder into Applications. The first time do not double-click it: right-click it and choose **Open** (on macOS 15 and newer: System Settings, Privacy & Security, **Open Anyway**). It needs macOS 12 or newer. It is an Intel app: a Mac with an Apple chip (M1 and newer) runs it through Rosetta 2. `HOW_TO_START_ON_A_MAC.txt` in the folder has every step and what to do if it does not start. There is no launcher in the Mac version: a new version is a new download. If you try it, please tell us how it went.
