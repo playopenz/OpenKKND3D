@@ -6,6 +6,35 @@ OpenKKND3D is a free fan remake of KKnD (Krush Kill 'n Destroy, 1997) in full 3D
 game's 30th anniversary. Newest version first. In an online match **every player needs the same version**: a game of
 another version is turned away at the door with DIFFERENT GAME VERSION.
 
+## OpenKKND3D 1.0.40 (6 Dec 2026)
+
+For Windows; the Linux and the macOS versions are still 1.0.39.
+
+- **TANKERS:** oil tankers no longer drive to a far spot before their rig or Power Station: they go straight to a free dock and wait right beside a busy one. A tanker keeps its own rig and station instead of crossing the map to another pair, a new tanker goes to work from the factory door instead of to the factory's rally point, and a new Power Station's own tanker starts at the rig beside it.
+- **TANKERS:** tankers no longer float in the air beside a drill rig; they stand on the ground and only climb the real dock ramps.
+- **EXIT DOORS:** a factory, hall or Power Station can no longer be placed with its exit door against the map edge, a cliff, water, rocks or another building ("EXIT DOOR BLOCKED": turn it with R so the door faces open ground), and nothing can be built on a factory's exit lane ("KEEP THE EXIT CLEAR"). Units made by a building whose door is blocked anyway now come out beside the door instead of getting stuck.
+- **D KEY:** the D key no longer deploys anything: W A S D always scroll the camera. Deploy with the DEPLOY slot or by clicking the selected mobile base or derrick again.
+- Clicking the build column while the HQ unpacks now says "HQ UNPACKING: WAIT UNTIL IT IS DONE" instead of nothing.
+- **COMPUTER PLAYER:** the XTREME computer player attacks more often: its attack waves always fit the match's unit limit (on every level), it attacks with its whole home army when it stands at the unit limit, it keeps attacking when its army stays small instead of gathering at home for many minutes, and its raids no longer take the troops a due main attack needs and pick a new target after a failed raid.
+- **COMPUTER PLAYER:** oil derricks now go only to safe patches, well away from enemy buildings and armies, never into enemy lines. After losing a rig or units near a patch the computer keeps away from it for 5 minutes; with no safe patch left it keeps its derrick at home.
+- **TOWERS:** towers no longer stay silent when an enemy shoots at them from a spot next to rocks, props, cliffs or buildings: the Grapeshot Cannon now answers the Laser Soldier.
+- WALLS AND GATES of both factions take twice as long to build, so they cannot be spammed.
+- **GATES:** units ordered past a gate while it was still being built now use the gate as soon as it is finished, and groups of big units (crabs, beetles, mobile bases, tanks) file through their own gate one after another instead of some walking round the wall.
+- STRONG TEAM COLOURS (OPTIONS > GAME) now really shows: with the option on, the cloth, armour and hide of every unit and building are drawn in a bright, saturated team colour, in every seat colour and in team matches. Off looks exactly as before.
+- Double-click one of your units to select all your units of that kind on screen; hold Shift to add them to your selection.
+- In the research list, fully upgraded buildings move to the bottom; buildings you can still upgrade stay on top.
+- The mobile derrick limit now says how many you have and how many are still waiting in a factory queue ("MOBILE DERRICK LIMIT 4 OF 4 (2 QUEUED)").
+- Units wading through rivers and fords now leave soft ripples in the water instead of blue sparks; shots into water splash as soft drops.
+- Soldiers marching in a column on roads and bridges no longer walk in one exact line: each keeps his own small step to the side, pace and stride.
+- Close camera (Alt+F): units you get close to now fade away smoothly instead of vanishing at once.
+- **UNIT EDITOR:** the Missile Crab, Mega Beetle and Widowmaker no longer float away from their spot while the field is paused.
+- **ONLINE:** rooms now start on a MEDIUM map, and hosting shows "CREATING ROOM CODE - PLEASE WAIT" until the room code appears.
+- **ONLINE:** a friend who reconnects to the lobby (for example after switching VPN) now keeps one place in the room instead of appearing several times; a friend whose line goes silent in the lobby is removed after 20 seconds.
+- **ONLINE:** a mobile derrick sent to an oil patch no longer reports "Location unsuitable" while it sets up.
+- **FASTER ON HIGH:** lighter far shadows when zoomed out, half-resolution ambient occlusion and 2x multisampling under the same edge smoothing; the mouse-over check now looks only at units near the cursor.
+- No more stutter when the first Repair Bay is placed or finished, or at the first sight of a Mega Beetle, Missile Crab or Widowmaker: they are prepared during loading.
+- **Every player needs 1.0.40.** A game of another version cannot join. The Linux and the macOS versions are still 1.0.39 for now.
+
 ## OpenKKND3D 1.0.39 (5 Dec 2026)
 
 For Windows, Linux and macOS.

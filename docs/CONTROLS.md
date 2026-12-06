@@ -12,10 +12,10 @@ Guard yours.
 1. **Choose your side** on the start screen: click **SURVIVORS** or **EVOLVED** (or press 1 / 2), then **START** (or Enter).
    Pick the map size and the CPU level on the same screen. OPTIONS is there too.
 2. **Deploy your base.** You start with a **MOBILE BASE** (already selected, with the outline of the base under it), a
-   **MOBILE DERRICK** and a few soldiers. Drive the mobile base to a good spot. Where the outline is green, press **D** or
-   click the **DEPLOY** slot in the right column. It unpacks in about 8 seconds.
-3. **Pump oil.** Select the derrick: every free oil patch you have seen gets an amber ring. Drive the derrick onto a patch and
-   press **D** (or the DEPLOY slot): it sets up a **drill rig**. Build a **Power Station**: it brings a **tanker**, and the
+   **MOBILE DERRICK** and a few soldiers. Drive the mobile base to a good spot. Where the outline is green, click the
+   **DEPLOY** slot in the right column (or click the mobile base itself again). It unpacks in about 8 seconds.
+3. **Pump oil.** Select the derrick: every free oil patch you have seen gets an amber ring. Send the derrick onto a patch with a
+   click on the patch (or drive it there and click the DEPLOY slot): it sets up a **drill rig**. Build a **Power Station**: it brings a **tanker**, and the
    tankers carry the oil from the rig to the station while your money counts up. The small plate under the money shows your
    rigs, tankers and income. A patch runs dry in the end, so look for the next one. More derricks come from the Machine Shop
    (Survivors) or the Beast Enclosure (Evolved).
@@ -59,7 +59,7 @@ In the seat tables (SKIRMISH and the online room) a click on a cell steps it for
 | Minimap, left click | Jump the view there |
 | Eye button in the right column | First-person view of the one selected unit (Esc leaves it) |
 
-While a mobile base or a derrick is selected, **D** deploys it instead of scrolling (the arrow keys still scroll).
+**W A S D** always scroll the camera, whatever is selected. Deploying is done with the **DEPLOY** slot or a click (since 1.0.40 the D key no longer deploys).
 
 ## Selecting
 

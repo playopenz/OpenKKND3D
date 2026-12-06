@@ -239,14 +239,14 @@ corpses, acid pools and burnt ground stay where the battle was, until you press 
 
 ## Oil, derricks and tankers
 
-<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_15_oil_patch_and_mobile_derrick.jpg"><img src="../media/unit_editor/web/ue_15_oil_patch_and_mobile_derrick.jpg" alt="An oil patch placed from the EXTRAS with its label OIL FIELD 75,000, and a picked Mobile Derrick with the hint CLICK THE OIL OR PRESS D: DEPLOY; its stats page says it sets up an oil derrick on a free oil patch" width="100%"></a></p>
-<p align="center"><i>An oil patch (75,000 oil) and a picked Mobile Derrick: CLICK THE OIL OR PRESS D: DEPLOY.</i></p>
+<p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_15_oil_patch_and_mobile_derrick.jpg"><img src="../media/unit_editor/web/ue_15_oil_patch_and_mobile_derrick.jpg" alt="An oil patch placed from the EXTRAS with its label OIL FIELD 75,000, and a picked Mobile Derrick with its deploy hint (picture from an earlier version: the hint now reads CLICK THE OIL: DEPLOY); its stats page says it sets up an oil derrick on a free oil patch" width="100%"></a></p>
+<p align="center"><i>An oil patch (75,000 oil) and a picked Mobile Derrick (picture from an earlier version; the hint now reads CLICK THE OIL: DEPLOY).</i></p>
 
 KKnD is a war for oil, and the editor has the real thing:
 
 1. Drag **OIL** from the EXTRAS onto open ground. It is a real oil patch of the game, the same size and stock as on a map
    (*OIL FIELD 75,000*). Not on water, a cliff, a building or another patch.
-2. Place a **Mobile Derrick** (group BASE) and click it. The hint says **CLICK THE OIL OR PRESS D: DEPLOY**.
+2. Place a **Mobile Derrick** (group BASE) and click it. The hint says **CLICK THE OIL: DEPLOY**.
 3. **Click the oil patch**: the derrick drives there and unfolds into a **Drill Rig**, with the match's own animation and
    sound. On or beside a patch, **D** does the same.
 
@@ -268,8 +268,8 @@ them off?
 - **Walls, fences and gates** are buildings too: wall in a base of your own and see what gets through.
 - **Towers** (Guard Tower, Missile Battery, Machine Gun Nest, Grapeshot Cannon) stand in the BASE group and shoot on their
   own, as in a match.
-- **The mobile bases unfold.** Place a **Mobile Outpost** or a **Mobile Clan Hall**, pick it, and press **D** (or click it
-  again): it unpacks into its Outpost or Clan Hall, with the real animation and sound.
+- **The mobile bases unfold.** Place a **Mobile Outpost** or a **Mobile Clan Hall**, pick it, and click it
+  again: it unpacks into its Outpost or Clan Hall, with the real animation and sound.
 
 Then throw an army at it. Watching a Survivors column grind through a Clan Hall's defences, building by building, is one
 of the best shows the editor has.
@@ -403,7 +403,7 @@ In the editor the right mouse button is only ever an order or a pick: it never m
 | Click / Shift-click / drag a box | Pick units of either side |
 | Right-click | Ground = move, enemy = attack; nothing picked = pick and open its page |
 | Ctrl + right-click | Forced attack |
-| D, or a second click | Deploy a picked Mobile Outpost, Mobile Clan Hall or Mobile Derrick |
+| A second click | Deploy a picked Mobile Outpost, Mobile Clan Hall or Mobile Derrick |
 | Click an oil patch | Send the picked Mobile Derrick there to set up |
 | Space | Play / pause |
 | 1 / 2 / 3 | New units join the Survivors / the Evolved / neutral (empty OpenZ vehicles and guns) |

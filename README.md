@@ -20,11 +20,11 @@
   <a href="https://www.youtube.com/@OpenKKND3d"><img src="https://img.shields.io/badge/YouTube-Open%20KKND%203D-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
-<h2 align="center">OpenKKND3D 1.0.39 for Windows (free, 30th Anniversary Edition)</h2>
+<h2 align="center">OpenKKND3D 1.0.40 for Windows (free, 30th Anniversary Edition)</h2>
 
 <p align="center">
-  <b><a href="https://github.com/playopenz/OpenKKND3D/releases/latest">Download OpenKKND3D 1.0.39 for Windows (3 parts, about 5.2 GB)</a></b><br>
-  <b>Start in 3 steps:</b> 1. Download <code>OpenKKND3D_1.0.39_win64.zip.001</code>, <code>.002</code> and <code>.003</code> into one folder.
+  <b><a href="https://github.com/playopenz/OpenKKND3D/releases/latest">Download OpenKKND3D 1.0.40 for Windows (3 parts, about 5.2 GB)</a></b><br>
+  <b>Start in 3 steps:</b> 1. Download <code>OpenKKND3D_1.0.40_win64.zip.001</code>, <code>.002</code> and <code>.003</code> into one folder.
   2. Open the <code>.001</code> part with <a href="https://7-zip.org">7-Zip</a> and extract (no 7-Zip? join the parts with <code>copy /b</code>, see <a href="#how-to-install">How to install</a>).
   3. Double-click <code>OpenKKND3D Launcher.exe</code> and press PLAY.<br>
   Made for KKnD owners: it needs KKnD Xtreme or KKnD 2: Krossfire (Steam or GOG) installed on the same PC. No account, nothing to buy.<br>
@@ -467,23 +467,23 @@ experiments to try and tips for balance testing.
 ## How to install
 
 The game comes in **3 parts** because one file is too big for a single download:
-`OpenKKND3D_1.0.39_win64.zip.001`, `OpenKKND3D_1.0.39_win64.zip.002` and `OpenKKND3D_1.0.39_win64.zip.003`
+`OpenKKND3D_1.0.40_win64.zip.001`, `OpenKKND3D_1.0.40_win64.zip.002` and `OpenKKND3D_1.0.40_win64.zip.003`
 ([latest release](https://github.com/playopenz/OpenKKND3D/releases/latest), about 5.2 GB in all).
 
 1. **Download all 3 parts into one folder.**
 2. **Unpack, one of two ways:**
-   - **With 7-Zip** (free, [7-zip.org](https://7-zip.org)): right-click `OpenKKND3D_1.0.39_win64.zip.001`, open it with
+   - **With 7-Zip** (free, [7-zip.org](https://7-zip.org)): right-click `OpenKKND3D_1.0.40_win64.zip.001`, open it with
      7-Zip, then *Extract*. 7-Zip joins the parts by itself.
    - **Without 7-Zip:** open PowerShell in that folder (Shift + right-click in the folder, *Open PowerShell window here*,
      or type `powershell` in the folder's address bar) and run this one line:
 
      ```
-     cmd /c copy /b OpenKKND3D_1.0.39_win64.zip.001+OpenKKND3D_1.0.39_win64.zip.002+OpenKKND3D_1.0.39_win64.zip.003 OpenKKND3D_1.0.39_win64.zip
+     cmd /c copy /b OpenKKND3D_1.0.40_win64.zip.001+OpenKKND3D_1.0.40_win64.zip.002+OpenKKND3D_1.0.40_win64.zip.003 OpenKKND3D_1.0.40_win64.zip
      ```
 
-     Then right-click `OpenKKND3D_1.0.39_win64.zip` and choose *Extract All*.
+     Then right-click `OpenKKND3D_1.0.40_win64.zip` and choose *Extract All*.
 
-   You get the folder `OpenKKND3D_1.0.39`. Keep every file in it together: the game needs `OpenKKND3D_Data` and
+   You get the folder `OpenKKND3D_1.0.40`. Keep every file in it together: the game needs `OpenKKND3D_Data` and
    `UnityPlayer.dll` beside it.
 3. **Start the game:** double-click `OpenKKND3D Launcher.exe` in that folder and press **PLAY**, or start
    `OpenKKND3D.exe` directly. The launcher can also repair the game files (the three dots at its top right).
@@ -494,12 +494,14 @@ downloads only the files that changed. No more downloading the parts again.
 **Have an older download** (1.0.25, or 1.0.36 from before the evening of 4 Dec 2026)? Its launcher cannot find updates. Download `OpenKKND3D_launcher_update_fix.zip` from the release, copy its two files into your game folder (let Windows replace the old ones), start the launcher and press **UPDATE**. You do this once; your saves and settings stay.
 
 **Check your download (optional):** `RELEASE_SHA256.txt` on the release lists the SHA-256 of every part and of the joined
-zip. In PowerShell: `Get-FileHash OpenKKND3D_1.0.39_win64.zip.001` (and so on for each file). The release also has
+zip. In PowerShell: `Get-FileHash OpenKKND3D_1.0.40_win64.zip.001` (and so on for each file). The release also has
 `HOW_TO_INSTALL.txt` with these steps.
 
-**Online matches:** every player needs 1.0.39. A game of another version cannot join.
+**Online matches:** every player needs 1.0.40. A game of another version cannot join.
 
 ### Linux (experimental, new in 1.0.36)
+
+**Still 1.0.39.** The Linux files are on the [1.0.39 release page](https://github.com/playopenz/OpenKKND3D/releases/tag/v1.0.39), not on this one. A 1.0.39 game cannot join a 1.0.40 match, so play with others who have 1.0.39.
 
 It is an experiment: it was made on a Windows PC and has not been played on a real Linux machine yet, so it may not start or may not look right. The Windows version is the tested one.
 
@@ -512,6 +514,8 @@ cat OpenKKND3D_1.0.39_linux_EXPERIMENTAL.tar.xz.0* | tar -xJf -
 then start `OpenKKND3D.x86_64` in the new folder. It needs a 64-bit Linux (x86-64) with a Vulkan graphics driver; no Wine, no Proton. `HOW_TO_START_ON_LINUX.txt` in the folder has every step (Steam Deck too). There is no launcher in the Linux version: a new version is a new download. If you try it, please tell us how it went.
 
 ### macOS (experimental, new in 1.0.37)
+
+**Still 1.0.39.** The macOS files are on the [1.0.39 release page](https://github.com/playopenz/OpenKKND3D/releases/tag/v1.0.39), not on this one. A 1.0.39 game cannot join a 1.0.40 match, so play with others who have 1.0.39.
 
 It is an experiment: it was made on a Windows PC and has **never been started on a real Mac**, so it may not start or may not look right. It is not signed with an Apple developer certificate, so macOS warns about it the first time. The Windows version is the tested one.
 
@@ -540,6 +544,35 @@ plus about 11 GB more while you unpack (the parts and the zip), and KKnD Xtreme 
 **New to KKnD, or back after 30 years?** Read [how to play and all the controls](docs/CONTROLS.md): your first match step
 by step.
 
+## What's new in 1.0.40
+
+- **TANKERS:** oil tankers no longer drive to a far spot before their rig or Power Station: they go straight to a free dock and wait right beside a busy one. A tanker keeps its own rig and station instead of crossing the map to another pair, a new tanker goes to work from the factory door instead of to the factory's rally point, and a new Power Station's own tanker starts at the rig beside it.
+- **TANKERS:** tankers no longer float in the air beside a drill rig; they stand on the ground and only climb the real dock ramps.
+- **EXIT DOORS:** a factory, hall or Power Station can no longer be placed with its exit door against the map edge, a cliff, water, rocks or another building ("EXIT DOOR BLOCKED": turn it with R so the door faces open ground), and nothing can be built on a factory's exit lane ("KEEP THE EXIT CLEAR"). Units made by a building whose door is blocked anyway now come out beside the door instead of getting stuck.
+- **D KEY:** the D key no longer deploys anything: W A S D always scroll the camera. Deploy with the DEPLOY slot or by clicking the selected mobile base or derrick again.
+- Clicking the build column while the HQ unpacks now says "HQ UNPACKING: WAIT UNTIL IT IS DONE" instead of nothing.
+- **COMPUTER PLAYER:** the XTREME computer player attacks more often: its attack waves always fit the match's unit limit (on every level), it attacks with its whole home army when it stands at the unit limit, it keeps attacking when its army stays small instead of gathering at home for many minutes, and its raids no longer take the troops a due main attack needs and pick a new target after a failed raid.
+- **COMPUTER PLAYER:** oil derricks now go only to safe patches, well away from enemy buildings and armies, never into enemy lines. After losing a rig or units near a patch the computer keeps away from it for 5 minutes; with no safe patch left it keeps its derrick at home.
+- **TOWERS:** towers no longer stay silent when an enemy shoots at them from a spot next to rocks, props, cliffs or buildings: the Grapeshot Cannon now answers the Laser Soldier.
+- WALLS AND GATES of both factions take twice as long to build, so they cannot be spammed.
+- **GATES:** units ordered past a gate while it was still being built now use the gate as soon as it is finished, and groups of big units (crabs, beetles, mobile bases, tanks) file through their own gate one after another instead of some walking round the wall.
+- STRONG TEAM COLOURS (OPTIONS > GAME) now really shows: with the option on, the cloth, armour and hide of every unit and building are drawn in a bright, saturated team colour, in every seat colour and in team matches. Off looks exactly as before.
+- Double-click one of your units to select all your units of that kind on screen; hold Shift to add them to your selection.
+- In the research list, fully upgraded buildings move to the bottom; buildings you can still upgrade stay on top.
+- The mobile derrick limit now says how many you have and how many are still waiting in a factory queue ("MOBILE DERRICK LIMIT 4 OF 4 (2 QUEUED)").
+- Units wading through rivers and fords now leave soft ripples in the water instead of blue sparks; shots into water splash as soft drops.
+- Soldiers marching in a column on roads and bridges no longer walk in one exact line: each keeps his own small step to the side, pace and stride.
+- Close camera (Alt+F): units you get close to now fade away smoothly instead of vanishing at once.
+- **UNIT EDITOR:** the Missile Crab, Mega Beetle and Widowmaker no longer float away from their spot while the field is paused.
+- **ONLINE:** rooms now start on a MEDIUM map, and hosting shows "CREATING ROOM CODE - PLEASE WAIT" until the room code appears.
+- **ONLINE:** a friend who reconnects to the lobby (for example after switching VPN) now keeps one place in the room instead of appearing several times; a friend whose line goes silent in the lobby is removed after 20 seconds.
+- **ONLINE:** a mobile derrick sent to an oil patch no longer reports "Location unsuitable" while it sets up.
+- **FASTER ON HIGH:** lighter far shadows when zoomed out, half-resolution ambient occlusion and 2x multisampling under the same edge smoothing; the mouse-over check now looks only at units near the cursor.
+- No more stutter when the first Repair Bay is placed or finished, or at the first sight of a Mega Beetle, Missile Crab or Widowmaker: they are prepared during loading.
+- **Every player needs 1.0.40.** A game of another version cannot join. The Linux and the macOS versions are still 1.0.39 for now.
+
+Have 1.0.36, 1.0.37, 1.0.38 or 1.0.39 with the working launcher? Press **UPDATE** in the launcher: it downloads only the files that changed.
+
 ## What's new in 1.0.39
 
 - **Repair Bay:** a Repair Bay can no longer be placed with its entry or exit against rock, a decoration or a building, and nothing can be built onto the entry or exit of a standing bay.
@@ -549,9 +582,6 @@ by step.
 - Long matches against the computer with big armies: a short stutter every half minute was reduced.
 - The log no longer says that the last session ended badly after a normal quit.
 - **Balance:** Plasma Cannon 15 % more damage; Missile Crab 15 % less health; Barrage Craft 15 % less health; Radar and Scrap Radar 15 % more range.
-- **Every player needs 1.0.39.** A game of another version cannot join.
-
-Have 1.0.36, 1.0.37 or 1.0.38 with the working launcher? Press **UPDATE** in the launcher: it downloads only the files that changed.
 
 ## What's new in 1.0.38
 
@@ -568,7 +598,7 @@ Have 1.0.36, 1.0.37 or 1.0.38 with the working launcher? Press **UPDATE** in the
 - **Repair Bay:** a click on a Repair Bay with a group selected sends only the damaged vehicles and beasts. The other units stay where they are.
 - **Unit editor:** a big beast or vehicle (for example the Mega Beetle) placed beside other units stays on its spot inside its selection frame, and there is no heat guard message over the field.
 - **Frame rate with many units:** when the game rules need more time than a frame has (a move order for a big army, big battles, SPEED X2), the game now runs a little slower for that moment instead of dropping to a few pictures a second. Matches against the computer; network matches as before.
-- **Every player needs 1.0.39.** A game of another version cannot join.
+- **Every player needs 1.0.40.** A game of another version cannot join.
 
 ## What's new in 1.0.36
 
@@ -612,7 +642,7 @@ Everything that came since 1.0.25, the last version released here. Every line of
 
 - The game now computes every match the same way on every computer, so a match between different computers stays in step. The room checks this before a match starts.
 - When a player's game stands still or the connection stops, the others wait up to 60 seconds with a countdown. A player whose side was given to a computer player keeps watching the rest of the match.
-- **Every player needs 1.0.39.** A game of another version cannot join.
+- **Every player needs 1.0.40.** A game of another version cannot join.
 
 ### Options, speed and comfort
 
@@ -712,7 +742,7 @@ paid extras of any kind.
 No. OpenKKND3D is an unofficial fan tribute. It is not affiliated with or endorsed by Ziggurat Interactive.
 
 **Is there a Mac or Linux version?**
-Linux: yes, as an experiment since 1.0.36 (see [Linux](#linux-experimental-new-in-1036) above; it has not been played on a real Linux machine yet). Mac: yes, as an experiment since 1.0.37 (see macOS above; it has not been started on a real Mac yet). The tested version is the one for Windows 10 and 11 (64-bit).
+Linux: yes, as an experiment since 1.0.36 (see [Linux](#linux-experimental-new-in-1036) above; it has not been played on a real Linux machine yet). Mac: yes, as an experiment since 1.0.37 (see macOS above; it has not been started on a real Mac yet). Both are still version 1.0.39 (on the 1.0.39 release page) and cannot join a 1.0.40 match. The tested version is the one for Windows 10 and 11 (64-bit).
 
 **What is OpenZ?**
 OpenZ is the 3D fan remake of Z (The Bitmap Brothers, 1996). OpenKKND3D is built on its engine: camera, rendering, weather,
