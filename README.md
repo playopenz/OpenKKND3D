@@ -501,14 +501,12 @@ zip. In PowerShell: `Get-FileHash OpenKKND3D_1.0.40_win64.zip.001` (and so on fo
 
 ### Linux (experimental, new in 1.0.36)
 
-**Still 1.0.39.** The Linux files are on the [1.0.39 release page](https://github.com/playopenz/OpenKKND3D/releases/tag/v1.0.39), not on this one. A 1.0.39 game cannot join a 1.0.40 match, so play with others who have 1.0.39.
-
 It is an experiment: it was made on a Windows PC and has not been played on a real Linux machine yet, so it may not start or may not look right. The Windows version is the tested one.
 
-Download `OpenKKND3D_1.0.39_linux_EXPERIMENTAL.tar.xz.001` and `OpenKKND3D_1.0.39_linux_EXPERIMENTAL.tar.xz.002` (about 3.8 GB together) into one folder, open a terminal there and run
+Download `OpenKKND3D_1.0.40_linux_EXPERIMENTAL.tar.xz.001` and `OpenKKND3D_1.0.40_linux_EXPERIMENTAL.tar.xz.002` (about 3.8 GB together) into one folder, open a terminal there and run
 
 ```
-cat OpenKKND3D_1.0.39_linux_EXPERIMENTAL.tar.xz.0* | tar -xJf -
+cat OpenKKND3D_1.0.40_linux_EXPERIMENTAL.tar.xz.0* | tar -xJf -
 ```
 
 then start `OpenKKND3D.x86_64` in the new folder. It needs a 64-bit Linux (x86-64) with a Vulkan graphics driver; no Wine, no Proton. `HOW_TO_START_ON_LINUX.txt` in the folder has every step (Steam Deck too). There is no launcher in the Linux version: a new version is a new download. If you try it, please tell us how it went.
@@ -567,7 +565,7 @@ by step.
 - **ONLINE:** a mobile derrick sent to an oil patch no longer reports "Location unsuitable" while it sets up.
 - **FASTER ON HIGH:** lighter far shadows when zoomed out, half-resolution ambient occlusion and 2x multisampling under the same edge smoothing; the mouse-over check now looks only at units near the cursor.
 - No more stutter when the first Repair Bay is placed or finished, or at the first sight of a Mega Beetle, Missile Crab or Widowmaker: they are prepared during loading.
-- **Every player needs 1.0.40.** A game of another version cannot join. The Linux version is still 1.0.39 for now.
+- **Every player needs 1.0.40.** A game of another version cannot join.
 
 Have 1.0.36, 1.0.37, 1.0.38 or 1.0.39 with the working launcher? Press **UPDATE** in the launcher: it downloads only the files that changed.
 
@@ -740,7 +738,7 @@ paid extras of any kind.
 No. OpenKKND3D is an unofficial fan tribute. It is not affiliated with or endorsed by Ziggurat Interactive.
 
 **Is there a Mac or Linux version?**
-Linux: yes, as an experiment since 1.0.36 (see [Linux](#linux-experimental-new-in-1036) above; it has not been played on a real Linux machine yet). Mac: yes, as an experiment since 1.0.37 (see macOS above; it has not been started on a real Mac yet). Linux is still version 1.0.39 (on the 1.0.39 release page) and cannot join a 1.0.40 match. The tested version is the one for Windows 10 and 11 (64-bit).
+Linux: yes, as an experiment since 1.0.36 (see [Linux](#linux-experimental-new-in-1036) above; it has not been played on a real Linux machine yet). Mac: yes, as an experiment since 1.0.37 (see macOS above; it has not been started on a real Mac yet). The tested version is the one for Windows 10 and 11 (64-bit).
 
 **What is OpenZ?**
 OpenZ is the 3D fan remake of Z (The Bitmap Brothers, 1996). OpenKKND3D is built on its engine: camera, rendering, weather,

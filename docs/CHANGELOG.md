@@ -8,7 +8,7 @@ another version is turned away at the door with DIFFERENT GAME VERSION.
 
 ## OpenKKND3D 1.0.40 (6 Dec 2026)
 
-For Windows and macOS; the Linux version is still 1.0.39.
+For Windows, Linux and macOS.
 
 - **TANKERS:** oil tankers no longer drive to a far spot before their rig or Power Station: they go straight to a free dock and wait right beside a busy one. A tanker keeps its own rig and station instead of crossing the map to another pair, a new tanker goes to work from the factory door instead of to the factory's rally point, and a new Power Station's own tanker starts at the rig beside it.
 - **TANKERS:** tankers no longer float in the air beside a drill rig; they stand on the ground and only climb the real dock ramps.
@@ -33,7 +33,7 @@ For Windows and macOS; the Linux version is still 1.0.39.
 - **ONLINE:** a mobile derrick sent to an oil patch no longer reports "Location unsuitable" while it sets up.
 - **FASTER ON HIGH:** lighter far shadows when zoomed out, half-resolution ambient occlusion and 2x multisampling under the same edge smoothing; the mouse-over check now looks only at units near the cursor.
 - No more stutter when the first Repair Bay is placed or finished, or at the first sight of a Mega Beetle, Missile Crab or Widowmaker: they are prepared during loading.
-- **Every player needs 1.0.40.** A game of another version cannot join. The Linux version is still 1.0.39 for now.
+- **Every player needs 1.0.40.** A game of another version cannot join.
 
 ## OpenKKND3D 1.0.39 (5 Dec 2026)
 
