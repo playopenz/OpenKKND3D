@@ -515,14 +515,12 @@ then start `OpenKKND3D.x86_64` in the new folder. It needs a 64-bit Linux (x86-6
 
 ### macOS (experimental, new in 1.0.37)
 
-**Still 1.0.39.** The macOS files are on the [1.0.39 release page](https://github.com/playopenz/OpenKKND3D/releases/tag/v1.0.39), not on this one. A 1.0.39 game cannot join a 1.0.40 match, so play with others who have 1.0.39.
-
 It is an experiment: it was made on a Windows PC and has **never been started on a real Mac**, so it may not start or may not look right. It is not signed with an Apple developer certificate, so macOS warns about it the first time. The Windows version is the tested one.
 
-Download the 3 files `OpenKKND3D_1.0.39_mac_EXPERIMENTAL.tar.xz.001` to `OpenKKND3D_1.0.39_mac_EXPERIMENTAL.tar.xz.003` (about 4.6 GB together) into one folder, open the Terminal app there and run
+Download the 3 files `OpenKKND3D_1.0.40_mac_EXPERIMENTAL.tar.xz.001` to `OpenKKND3D_1.0.40_mac_EXPERIMENTAL.tar.xz.003` (about 4.6 GB together) into one folder, open the Terminal app there and run
 
 ```
-cat OpenKKND3D_1.0.39_mac_EXPERIMENTAL.tar.xz.0* | tar -xJf -
+cat OpenKKND3D_1.0.40_mac_EXPERIMENTAL.tar.xz.0* | tar -xJf -
 ```
 
 then move the app `OpenKKND3D` from the new folder into Applications. The first time do not double-click it: right-click it and choose **Open** (on macOS 15 and newer: System Settings, Privacy & Security, **Open Anyway**). It needs macOS 12 or newer. It is an Intel app: a Mac with an Apple chip (M1 and newer) runs it through Rosetta 2. `HOW_TO_START_ON_A_MAC.txt` in the folder has every step and what to do if it does not start. There is no launcher in the Mac version: a new version is a new download. If you try it, please tell us how it went.
@@ -569,7 +567,7 @@ by step.
 - **ONLINE:** a mobile derrick sent to an oil patch no longer reports "Location unsuitable" while it sets up.
 - **FASTER ON HIGH:** lighter far shadows when zoomed out, half-resolution ambient occlusion and 2x multisampling under the same edge smoothing; the mouse-over check now looks only at units near the cursor.
 - No more stutter when the first Repair Bay is placed or finished, or at the first sight of a Mega Beetle, Missile Crab or Widowmaker: they are prepared during loading.
-- **Every player needs 1.0.40.** A game of another version cannot join. The Linux and the macOS versions are still 1.0.39 for now.
+- **Every player needs 1.0.40.** A game of another version cannot join. The Linux version is still 1.0.39 for now.
 
 Have 1.0.36, 1.0.37, 1.0.38 or 1.0.39 with the working launcher? Press **UPDATE** in the launcher: it downloads only the files that changed.
 
@@ -742,7 +740,7 @@ paid extras of any kind.
 No. OpenKKND3D is an unofficial fan tribute. It is not affiliated with or endorsed by Ziggurat Interactive.
 
 **Is there a Mac or Linux version?**
-Linux: yes, as an experiment since 1.0.36 (see [Linux](#linux-experimental-new-in-1036) above; it has not been played on a real Linux machine yet). Mac: yes, as an experiment since 1.0.37 (see macOS above; it has not been started on a real Mac yet). Both are still version 1.0.39 (on the 1.0.39 release page) and cannot join a 1.0.40 match. The tested version is the one for Windows 10 and 11 (64-bit).
+Linux: yes, as an experiment since 1.0.36 (see [Linux](#linux-experimental-new-in-1036) above; it has not been played on a real Linux machine yet). Mac: yes, as an experiment since 1.0.37 (see macOS above; it has not been started on a real Mac yet). Linux is still version 1.0.39 (on the 1.0.39 release page) and cannot join a 1.0.40 match. The tested version is the one for Windows 10 and 11 (64-bit).
 
 **What is OpenZ?**
 OpenZ is the 3D fan remake of Z (The Bitmap Brothers, 1996). OpenKKND3D is built on its engine: camera, rendering, weather,
