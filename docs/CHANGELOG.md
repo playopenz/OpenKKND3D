@@ -6,6 +6,57 @@ OpenKKND3D is a free fan remake of KKnD (Krush Kill 'n Destroy, 1997) in full 3D
 game's 30th anniversary. Newest version first. In an online match **every player needs the same version**: a game of
 another version is turned away at the door with DIFFERENT GAME VERSION.
 
+## OpenKKND3D 1.0.41 (8 Dec 2026)
+
+For Windows; the Linux and the macOS versions are still 1.0.40.
+
+- WIDOWMAKER PARASITES (new): soldiers caught in a Widowmaker's net die when the net ends, or earlier if something kills them in the net, and 2 baby spiders burst out of them. Vehicles caught in the net become parasitized: 30 % slower, 30 % longer reload, they lose 10 % of their health every minute, their body turns dark, many spider legs, short tentacles and spines grow out of them and move, and goo drips from the hull with wet dripping sounds and leaves a green trail on the ground while it drives. When a parasitized vehicle dies, however it is killed, it bursts in goo, its legs and horns fly off and 4 baby spiders come out. A full repair at a Repair Bay or by a Technician or Mekanik cures it.
+- **ANNOUNCER:** when one of your parasitized vehicles comes out of a fight alive, the announcer warns "Our unit is parasitized. Urgent repairs needed." (at most once every 5 minutes).
+- **COMPUTER PLAYER:** HARD and XTREME computer players attack all game long again: a new wave every two minutes or so from minute 3 to 4, no long pauses after a beaten wave, and an all-out attack with every unit once they are clearly ahead.
+- **COMPUTER PLAYER:** HARD and XTREME computer players may field a slightly bigger army than the player's unit limit (XTREME +25 %, HARD +10 %); never a computer on the player's own team.
+- **COMPUTER PLAYER:** a rich HARD or XTREME computer no longer turns its attack home half-way: while it has money it fights on.
+- **COMPUTER PLAYER:** computer players now bring the Series 9 Bot from a captured Tech Bunker into their attacks instead of leaving it beside the bunker or an oil rig.
+- **RECYCLE:** recycle mode now stays on after each sale: left click sells; right click, Esc or the RECYCLE button turns it off.
+- WALLS AND GATES can now be built right up against cliffs, mesas, rocks and decorations; a wall line ends flush against the cliff rock, with no gap.
+- **WALLS:** a destroyed wall piece no longer leaves lit lamp parts hanging in the air.
+- **PATHS:** units now pass through narrow gaps between cliffs and rocks that are wide enough, instead of driving the long way round.
+- **TOWERS:** towers no longer have blind spots beside cliffs, rocks and decorations: a tower fires whenever its straight line to the enemy is clear, and the grey sectors of its range ring show only the real blind spots.
+- **TOWER LIMIT:** a player can now have at most 2 Plasma Cannons (was 4), like the Rotary Cannon; the other tower limits stay at 4.
+- **RANGE CIRCLES:** a selected group now shows one combined range outline instead of many overlapping circles.
+- **SELECTION:** the selection marks and range rings of a big army are prepared at the start of a match, so the first big selection stutters less.
+- **RIGHT PANEL:** in small game windows and with a big UI SIZE every right-panel button (including the map button) stays on the screen, an upgrade list beside the command buttons sits on one joined panel instead of floating over the battlefield, and the mouse wheel scrolls a long build list.
+- **PAUSE SCREEN:** Esc in skirmish and online matches now shows a chart of the match so far (score, army and oil over time; enemy numbers only when you could already see them) and a fighting line that fits how the match is going.
+- **VOICES:** with no oil the announcer now says the "not enough oil" line, never "cannot build there"; "cannot build there" is said only when the place itself is wrong.
+- **VICTORY AND DEFEAT:** when a match ends, unit and announcer voices fade out and stay quiet, and the battle behind the victory or defeat screen is turned down.
+- **MOBILE DERRICK:** no more red "no" sign over free oil: pointing anywhere on a free oil patch or its glowing ring shows the drill sign, and a click sends the derrick to set up there.
+- POWER STATIONS no longer take a rally point: a new oil tanker always goes straight to work from the door.
+- **TANKERS:** at the tanker limit, a Power Station with no tanker now takes one from a station that has two, so a station built far away beside its own rig gets used.
+- RADARS of both sides get one upgrade (600 RU, 30 s at a lab) for 15 % more radar range (52 to 60 tiles).
+- **DECORATIONS:** rockets and shells, including the Barrage Craft's arcing rockets, no longer fly through trees, signs, containers, rock pillars and other decorations: they hit them. Mesas and other decorations now take real damage from stray rockets and nearby explosions and break during normal battles.
+- **REPAIR BAY:** the waiting line now queues at the entry end; the next vehicle rolls up while the repaired one drives off the far end, a repaired vehicle drives back to the spot it came from, and a vehicle that drove into the bay always leaves fully repaired.
+- **WAR MASTODON:** it now falls by physics: away from the hit that killed it (sometimes toward it) and downhill on slopes; it lands head-first, rump-first or flat on its side, and every death lies a little differently. Six new death cries.
+- **GIANT SCORPION:** 15 % more health and 15 % more damage, and its goo now slows the enemies it hits for 4 seconds.
+- **TRIPOD:** walks about 17 % faster.
+- **CLAN HALL AND OUTPOST:** a destroyed Clan Hall or Outpost now goes up with a full mushroom cloud.
+- **EXPLOSIONS:** the haze over the land outside the map no longer draws over explosions and fires that stand in front of it.
+- **BEAST SOUNDS:** crabs, beetles, scorpions, wolves, mastodons and the Widowmaker often answer with their own clicks, hisses, growls and bellows instead of always a human voice.
+- **CONSTRUCTION SOUNDS:** building now plays a large varied set of hammering, welding, ratchet, saw, chain, rope and digging sounds; a new building site lands with a heavy drop sound instead of pop sounds, and the free tanker of a new Power Station and the Evolved fire pit no longer pop.
+- **MONEY SOUND:** the money gauge sound plays every time in the first 3 minutes, then only while you look at the Power Station that is unloading, at most once a minute.
+- **POWER STATION CRACKLE:** the electric crackle no longer repeats all the time: you hear it only when you zoom in close on a station, at most once a minute.
+- **FOG:** enemy towers and buildings you are not watching no longer show glowing eyes, fires, lamps, glows or chimney smoke through the fog.
+- **MAP EDGE:** a unit stuck at the map edge is moved back onto open ground and obeys orders again.
+- **TOOLTIPS:** fast clicking on a build button no longer makes its tooltip blink or jump.
+- **RELICS:** hovering an empty relic vehicle now also shows a small hint: "SEND ANY INFANTRY TO CAPTURE".
+- **LOADING:** long loading screens now show a second tip after 10 seconds, and tips do not repeat until you have seen them all.
+- **TANKERS:** a damaged or parasitized oil tanker now stands still for a Technician or Mekanik you order to repair it, so the repair finishes.
+- **TANKERS:** an oil tanker no longer leans over or hangs in the air at docks, mounds and rocks.
+- **MAMMOTH TANK AND RELICS:** the Mammoth Tank has 15 % more range and is 10 % faster; relic vehicles have 15 % more range, the relic Mech 20 % more.
+- **INFANTRY:** all infantry of both sides have 20 % more health.
+- **UNIT LIMIT:** a soldier now takes only one third of a unit slot, so three soldiers count as one vehicle.
+- **KEYS:** F1 to F8 open the menus of the right panel (first menu on F1, second on F2 and so on); the help screen moved to F12. The keys can be changed in the controls list.
+- **MOUSE OVER:** the frame around a unit or building under the mouse has a new look with corner brackets.
+- **Every player needs 1.0.41.** A game of another version cannot join. The Linux and the macOS versions are still 1.0.40 for now.
+
 ## OpenKKND3D 1.0.40 (6 Dec 2026)
 
 For Windows, Linux and macOS.

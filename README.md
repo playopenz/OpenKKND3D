@@ -20,12 +20,12 @@
   <a href="https://www.youtube.com/@OpenKKND3d"><img src="https://img.shields.io/badge/YouTube-Open%20KKND%203D-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
-<h2 align="center">OpenKKND3D 1.0.40 for Windows (free, 30th Anniversary Edition)</h2>
+<h2 align="center">OpenKKND3D 1.0.41 for Windows (free, 30th Anniversary Edition)</h2>
 
 <p align="center">
-  <b><a href="https://github.com/playopenz/OpenKKND3D/releases/latest">Download OpenKKND3D 1.0.40 for Windows (3 parts, about 5.2 GB)</a></b><br>
-  <b>Start in 3 steps:</b> 1. Download <code>OpenKKND3D_1.0.40_win64.zip.001</code>, <code>.002</code> and <code>.003</code> into one folder.
-  2. Open the <code>.001</code> part with <a href="https://7-zip.org">7-Zip</a> and extract (no 7-Zip? join the parts with <code>copy /b</code>, see <a href="#how-to-install">How to install</a>).
+  <b><a href="https://github.com/playopenz/OpenKKND3D/releases/latest">Download OpenKKND3D 1.0.41 for Windows (3 parts, about 5.2 GB)</a></b><br>
+  <b>Start in 3 steps:</b> 1. Download <code>OpenKKND3D_1.0.41_win64.zip.001</code>, <code>.002</code> and <code>.003</code> into one folder.
+  2. Double-click <code>UNPACK_OpenKKND3D_1.0.41_windows.bat</code> from the same release, or open the <code>.001</code> part with <a href="https://7-zip.org">7-Zip</a> and extract (no 7-Zip? join the parts with <code>copy /b</code>, see <a href="#how-to-install">How to install</a>).
   3. Double-click <code>OpenKKND3D Launcher.exe</code> and press PLAY.<br>
   Made for KKnD owners: it needs KKnD Xtreme or KKnD 2: Krossfire (Steam or GOG) installed on the same PC. No account, nothing to buy.<br>
   <a href="#trailer">Trailer</a> |
@@ -467,23 +467,25 @@ experiments to try and tips for balance testing.
 ## How to install
 
 The game comes in **3 parts** because one file is too big for a single download:
-`OpenKKND3D_1.0.40_win64.zip.001`, `OpenKKND3D_1.0.40_win64.zip.002` and `OpenKKND3D_1.0.40_win64.zip.003`
+`OpenKKND3D_1.0.41_win64.zip.001`, `OpenKKND3D_1.0.41_win64.zip.002` and `OpenKKND3D_1.0.41_win64.zip.003`
 ([latest release](https://github.com/playopenz/OpenKKND3D/releases/latest), about 5.2 GB in all).
+
+**Easiest:** download all 3 parts and `UNPACK_OpenKKND3D_1.0.41_windows.bat` from the release into one folder and double-click the `.bat`: it checks every part, joins them and unpacks the game (one part alone does not open). Then go to step 3. By hand:
 
 1. **Download all 3 parts into one folder.**
 2. **Unpack, one of two ways:**
-   - **With 7-Zip** (free, [7-zip.org](https://7-zip.org)): right-click `OpenKKND3D_1.0.40_win64.zip.001`, open it with
+   - **With 7-Zip** (free, [7-zip.org](https://7-zip.org)): right-click `OpenKKND3D_1.0.41_win64.zip.001`, open it with
      7-Zip, then *Extract*. 7-Zip joins the parts by itself.
    - **Without 7-Zip:** open PowerShell in that folder (Shift + right-click in the folder, *Open PowerShell window here*,
      or type `powershell` in the folder's address bar) and run this one line:
 
      ```
-     cmd /c copy /b OpenKKND3D_1.0.40_win64.zip.001+OpenKKND3D_1.0.40_win64.zip.002+OpenKKND3D_1.0.40_win64.zip.003 OpenKKND3D_1.0.40_win64.zip
+     cmd /c copy /b OpenKKND3D_1.0.41_win64.zip.001+OpenKKND3D_1.0.41_win64.zip.002+OpenKKND3D_1.0.41_win64.zip.003 OpenKKND3D_1.0.41_win64.zip
      ```
 
-     Then right-click `OpenKKND3D_1.0.40_win64.zip` and choose *Extract All*.
+     Then right-click `OpenKKND3D_1.0.41_win64.zip` and choose *Extract All*.
 
-   You get the folder `OpenKKND3D_1.0.40`. Keep every file in it together: the game needs `OpenKKND3D_Data` and
+   You get the folder `OpenKKND3D_1.0.41`. Keep every file in it together: the game needs `OpenKKND3D_Data` and
    `UnityPlayer.dll` beside it.
 3. **Start the game:** double-click `OpenKKND3D Launcher.exe` in that folder and press **PLAY**, or start
    `OpenKKND3D.exe` directly. The launcher can also repair the game files (the three dots at its top right).
@@ -494,12 +496,14 @@ downloads only the files that changed. No more downloading the parts again.
 **Have an older download** (1.0.25, or 1.0.36 from before the evening of 4 Dec 2026)? Its launcher cannot find updates. Download `OpenKKND3D_launcher_update_fix.zip` from the release, copy its two files into your game folder (let Windows replace the old ones), start the launcher and press **UPDATE**. You do this once; your saves and settings stay.
 
 **Check your download (optional):** `RELEASE_SHA256.txt` on the release lists the SHA-256 of every part and of the joined
-zip. In PowerShell: `Get-FileHash OpenKKND3D_1.0.40_win64.zip.001` (and so on for each file). The release also has
+zip. In PowerShell: `Get-FileHash OpenKKND3D_1.0.41_win64.zip.001` (and so on for each file). The release also has
 `HOW_TO_INSTALL.txt` with these steps.
 
-**Online matches:** every player needs 1.0.40. A game of another version cannot join.
+**Online matches:** every player needs 1.0.41. A game of another version cannot join.
 
 ### Linux (experimental, new in 1.0.36)
+
+**Still 1.0.40.** The Linux files are on the [1.0.40 release page](https://github.com/playopenz/OpenKKND3D/releases/tag/v1.0.40), not on this one. A 1.0.40 game cannot join a 1.0.41 match, so play with others who have 1.0.40.
 
 It is an experiment: it was made on a Windows PC and has not been played on a real Linux machine yet, so it may not start or may not look right. The Windows version is the tested one.
 
@@ -512,6 +516,8 @@ cat OpenKKND3D_1.0.40_linux_EXPERIMENTAL.tar.xz.0* | tar -xJf -
 then start `OpenKKND3D.x86_64` in the new folder. It needs a 64-bit Linux (x86-64) with a Vulkan graphics driver; no Wine, no Proton. `HOW_TO_START_ON_LINUX.txt` in the folder has every step (Steam Deck too). There is no launcher in the Linux version: a new version is a new download. If you try it, please tell us how it went.
 
 ### macOS (experimental, new in 1.0.37)
+
+**Still 1.0.40.** The macOS files are on the [1.0.40 release page](https://github.com/playopenz/OpenKKND3D/releases/tag/v1.0.40), not on this one. A 1.0.40 game cannot join a 1.0.41 match, so play with others who have 1.0.40.
 
 It is an experiment: it was made on a Windows PC and has **never been started on a real Mac**, so it may not start or may not look right. It is not signed with an Apple developer certificate, so macOS warns about it the first time. The Windows version is the tested one.
 
@@ -540,6 +546,57 @@ plus about 11 GB more while you unpack (the parts and the zip), and KKnD Xtreme 
 **New to KKnD, or back after 30 years?** Read [how to play and all the controls](docs/CONTROLS.md): your first match step
 by step.
 
+## What's new in 1.0.41
+
+- WIDOWMAKER PARASITES (new): soldiers caught in a Widowmaker's net die when the net ends, or earlier if something kills them in the net, and 2 baby spiders burst out of them. Vehicles caught in the net become parasitized: 30 % slower, 30 % longer reload, they lose 10 % of their health every minute, their body turns dark, many spider legs, short tentacles and spines grow out of them and move, and goo drips from the hull with wet dripping sounds and leaves a green trail on the ground while it drives. When a parasitized vehicle dies, however it is killed, it bursts in goo, its legs and horns fly off and 4 baby spiders come out. A full repair at a Repair Bay or by a Technician or Mekanik cures it.
+- **ANNOUNCER:** when one of your parasitized vehicles comes out of a fight alive, the announcer warns "Our unit is parasitized. Urgent repairs needed." (at most once every 5 minutes).
+- **COMPUTER PLAYER:** HARD and XTREME computer players attack all game long again: a new wave every two minutes or so from minute 3 to 4, no long pauses after a beaten wave, and an all-out attack with every unit once they are clearly ahead.
+- **COMPUTER PLAYER:** HARD and XTREME computer players may field a slightly bigger army than the player's unit limit (XTREME +25 %, HARD +10 %); never a computer on the player's own team.
+- **COMPUTER PLAYER:** a rich HARD or XTREME computer no longer turns its attack home half-way: while it has money it fights on.
+- **COMPUTER PLAYER:** computer players now bring the Series 9 Bot from a captured Tech Bunker into their attacks instead of leaving it beside the bunker or an oil rig.
+- **RECYCLE:** recycle mode now stays on after each sale: left click sells; right click, Esc or the RECYCLE button turns it off.
+- WALLS AND GATES can now be built right up against cliffs, mesas, rocks and decorations; a wall line ends flush against the cliff rock, with no gap.
+- **WALLS:** a destroyed wall piece no longer leaves lit lamp parts hanging in the air.
+- **PATHS:** units now pass through narrow gaps between cliffs and rocks that are wide enough, instead of driving the long way round.
+- **TOWERS:** towers no longer have blind spots beside cliffs, rocks and decorations: a tower fires whenever its straight line to the enemy is clear, and the grey sectors of its range ring show only the real blind spots.
+- **TOWER LIMIT:** a player can now have at most 2 Plasma Cannons (was 4), like the Rotary Cannon; the other tower limits stay at 4.
+- **RANGE CIRCLES:** a selected group now shows one combined range outline instead of many overlapping circles.
+- **SELECTION:** the selection marks and range rings of a big army are prepared at the start of a match, so the first big selection stutters less.
+- **RIGHT PANEL:** in small game windows and with a big UI SIZE every right-panel button (including the map button) stays on the screen, an upgrade list beside the command buttons sits on one joined panel instead of floating over the battlefield, and the mouse wheel scrolls a long build list.
+- **PAUSE SCREEN:** Esc in skirmish and online matches now shows a chart of the match so far (score, army and oil over time; enemy numbers only when you could already see them) and a fighting line that fits how the match is going.
+- **VOICES:** with no oil the announcer now says the "not enough oil" line, never "cannot build there"; "cannot build there" is said only when the place itself is wrong.
+- **VICTORY AND DEFEAT:** when a match ends, unit and announcer voices fade out and stay quiet, and the battle behind the victory or defeat screen is turned down.
+- **MOBILE DERRICK:** no more red "no" sign over free oil: pointing anywhere on a free oil patch or its glowing ring shows the drill sign, and a click sends the derrick to set up there.
+- POWER STATIONS no longer take a rally point: a new oil tanker always goes straight to work from the door.
+- **TANKERS:** at the tanker limit, a Power Station with no tanker now takes one from a station that has two, so a station built far away beside its own rig gets used.
+- RADARS of both sides get one upgrade (600 RU, 30 s at a lab) for 15 % more radar range (52 to 60 tiles).
+- **DECORATIONS:** rockets and shells, including the Barrage Craft's arcing rockets, no longer fly through trees, signs, containers, rock pillars and other decorations: they hit them. Mesas and other decorations now take real damage from stray rockets and nearby explosions and break during normal battles.
+- **REPAIR BAY:** the waiting line now queues at the entry end; the next vehicle rolls up while the repaired one drives off the far end, a repaired vehicle drives back to the spot it came from, and a vehicle that drove into the bay always leaves fully repaired.
+- **WAR MASTODON:** it now falls by physics: away from the hit that killed it (sometimes toward it) and downhill on slopes; it lands head-first, rump-first or flat on its side, and every death lies a little differently. Six new death cries.
+- **GIANT SCORPION:** 15 % more health and 15 % more damage, and its goo now slows the enemies it hits for 4 seconds.
+- **TRIPOD:** walks about 17 % faster.
+- **CLAN HALL AND OUTPOST:** a destroyed Clan Hall or Outpost now goes up with a full mushroom cloud.
+- **EXPLOSIONS:** the haze over the land outside the map no longer draws over explosions and fires that stand in front of it.
+- **BEAST SOUNDS:** crabs, beetles, scorpions, wolves, mastodons and the Widowmaker often answer with their own clicks, hisses, growls and bellows instead of always a human voice.
+- **CONSTRUCTION SOUNDS:** building now plays a large varied set of hammering, welding, ratchet, saw, chain, rope and digging sounds; a new building site lands with a heavy drop sound instead of pop sounds, and the free tanker of a new Power Station and the Evolved fire pit no longer pop.
+- **MONEY SOUND:** the money gauge sound plays every time in the first 3 minutes, then only while you look at the Power Station that is unloading, at most once a minute.
+- **POWER STATION CRACKLE:** the electric crackle no longer repeats all the time: you hear it only when you zoom in close on a station, at most once a minute.
+- **FOG:** enemy towers and buildings you are not watching no longer show glowing eyes, fires, lamps, glows or chimney smoke through the fog.
+- **MAP EDGE:** a unit stuck at the map edge is moved back onto open ground and obeys orders again.
+- **TOOLTIPS:** fast clicking on a build button no longer makes its tooltip blink or jump.
+- **RELICS:** hovering an empty relic vehicle now also shows a small hint: "SEND ANY INFANTRY TO CAPTURE".
+- **LOADING:** long loading screens now show a second tip after 10 seconds, and tips do not repeat until you have seen them all.
+- **TANKERS:** a damaged or parasitized oil tanker now stands still for a Technician or Mekanik you order to repair it, so the repair finishes.
+- **TANKERS:** an oil tanker no longer leans over or hangs in the air at docks, mounds and rocks.
+- **MAMMOTH TANK AND RELICS:** the Mammoth Tank has 15 % more range and is 10 % faster; relic vehicles have 15 % more range, the relic Mech 20 % more.
+- **INFANTRY:** all infantry of both sides have 20 % more health.
+- **UNIT LIMIT:** a soldier now takes only one third of a unit slot, so three soldiers count as one vehicle.
+- **KEYS:** F1 to F8 open the menus of the right panel (first menu on F1, second on F2 and so on); the help screen moved to F12. The keys can be changed in the controls list.
+- **MOUSE OVER:** the frame around a unit or building under the mouse has a new look with corner brackets.
+- **Every player needs 1.0.41.** A game of another version cannot join. The Linux and the macOS versions are still 1.0.40 for now.
+
+Have 1.0.36, 1.0.37, 1.0.38, 1.0.39 or 1.0.40 with the working launcher? Press **UPDATE** in the launcher: it downloads only the files that changed.
+
 ## What's new in 1.0.40
 
 - **TANKERS:** oil tankers no longer drive to a far spot before their rig or Power Station: they go straight to a free dock and wait right beside a busy one. A tanker keeps its own rig and station instead of crossing the map to another pair, a new tanker goes to work from the factory door instead of to the factory's rally point, and a new Power Station's own tanker starts at the rig beside it.
@@ -565,9 +622,6 @@ by step.
 - **ONLINE:** a mobile derrick sent to an oil patch no longer reports "Location unsuitable" while it sets up.
 - **FASTER ON HIGH:** lighter far shadows when zoomed out, half-resolution ambient occlusion and 2x multisampling under the same edge smoothing; the mouse-over check now looks only at units near the cursor.
 - No more stutter when the first Repair Bay is placed or finished, or at the first sight of a Mega Beetle, Missile Crab or Widowmaker: they are prepared during loading.
-- **Every player needs 1.0.40.** A game of another version cannot join.
-
-Have 1.0.36, 1.0.37, 1.0.38 or 1.0.39 with the working launcher? Press **UPDATE** in the launcher: it downloads only the files that changed.
 
 ## What's new in 1.0.39
 
@@ -594,7 +648,7 @@ Have 1.0.36, 1.0.37, 1.0.38 or 1.0.39 with the working launcher? Press **UPDATE*
 - **Repair Bay:** a click on a Repair Bay with a group selected sends only the damaged vehicles and beasts. The other units stay where they are.
 - **Unit editor:** a big beast or vehicle (for example the Mega Beetle) placed beside other units stays on its spot inside its selection frame, and there is no heat guard message over the field.
 - **Frame rate with many units:** when the game rules need more time than a frame has (a move order for a big army, big battles, SPEED X2), the game now runs a little slower for that moment instead of dropping to a few pictures a second. Matches against the computer; network matches as before.
-- **Every player needs 1.0.40.** A game of another version cannot join.
+- **Every player needs 1.0.41.** A game of another version cannot join.
 
 ## What's new in 1.0.36
 
@@ -638,7 +692,7 @@ Everything that came since 1.0.25, the last version released here. Every line of
 
 - The game now computes every match the same way on every computer, so a match between different computers stays in step. The room checks this before a match starts.
 - When a player's game stands still or the connection stops, the others wait up to 60 seconds with a countdown. A player whose side was given to a computer player keeps watching the rest of the match.
-- **Every player needs 1.0.40.** A game of another version cannot join.
+- **Every player needs 1.0.41.** A game of another version cannot join.
 
 ### Options, speed and comfort
 
@@ -738,7 +792,7 @@ paid extras of any kind.
 No. OpenKKND3D is an unofficial fan tribute. It is not affiliated with or endorsed by Ziggurat Interactive.
 
 **Is there a Mac or Linux version?**
-Linux: yes, as an experiment since 1.0.36 (see [Linux](#linux-experimental-new-in-1036) above; it has not been played on a real Linux machine yet). Mac: yes, as an experiment since 1.0.37 (see macOS above; it has not been started on a real Mac yet). The tested version is the one for Windows 10 and 11 (64-bit).
+Linux: yes, as an experiment since 1.0.36 (see [Linux](#linux-experimental-new-in-1036) above; it has not been played on a real Linux machine yet). Mac: yes, as an experiment since 1.0.37 (see macOS above; it has not been started on a real Mac yet). Both are still version 1.0.40 (on the 1.0.40 release page) and cannot join a 1.0.41 match. The tested version is the one for Windows 10 and 11 (64-bit).
 
 **What is OpenZ?**
 OpenZ is the 3D fan remake of Z (The Bitmap Brothers, 1996). OpenKKND3D is built on its engine: camera, rendering, weather,
