@@ -6,9 +6,9 @@ OpenKKND3D is a free fan remake of KKnD (Krush Kill 'n Destroy, 1997) in full 3D
 game's 30th anniversary. Newest version first. In an online match **every player needs the same version**: a game of
 another version is turned away at the door with DIFFERENT GAME VERSION.
 
-## OpenKKND3D 1.0.41 (8 Dec 2026)
+## OpenKKND3D 1.0.41 (9 Dec 2026)
 
-For Windows; the Linux and the macOS versions are still 1.0.40.
+For Windows and macOS; the Linux version is still 1.0.40.
 
 - WIDOWMAKER PARASITES (new): soldiers caught in a Widowmaker's net die when the net ends, or earlier if something kills them in the net, and 2 baby spiders burst out of them. Vehicles caught in the net become parasitized: 30 % slower, 30 % longer reload, they lose 10 % of their health every minute, their body turns dark, many spider legs, short tentacles and spines grow out of them and move, and goo drips from the hull with wet dripping sounds and leaves a green trail on the ground while it drives. When a parasitized vehicle dies, however it is killed, it bursts in goo, its legs and horns fly off and 4 baby spiders come out. A full repair at a Repair Bay or by a Technician or Mekanik cures it.
 - **ANNOUNCER:** when one of your parasitized vehicles comes out of a fight alive, the announcer warns "Our unit is parasitized. Urgent repairs needed." (at most once every 5 minutes).
@@ -55,7 +55,7 @@ For Windows; the Linux and the macOS versions are still 1.0.40.
 - **UNIT LIMIT:** a soldier now takes only one third of a unit slot, so three soldiers count as one vehicle.
 - **KEYS:** F1 to F8 open the menus of the right panel (first menu on F1, second on F2 and so on); the help screen moved to F12. The keys can be changed in the controls list.
 - **MOUSE OVER:** the frame around a unit or building under the mouse has a new look with corner brackets.
-- **Every player needs 1.0.41.** A game of another version cannot join. The Linux and the macOS versions are still 1.0.40 for now.
+- **Every player needs 1.0.41.** A game of another version cannot join. The Linux version is still 1.0.40 for now.
 
 ## OpenKKND3D 1.0.40 (6 Dec 2026)
 
