@@ -4,6 +4,114 @@
 
 All screenshots are straight from the game, version 1.0 series. Click one to open it full size.
 
+## Nuclear Winter (35)
+
+[Arctic](#arctic) · [City](#city) · [Survival](#survival) · [Dunes](#dunes) · [Islands](#islands) · [Evolved strongholds](#evolved-strongholds) · [Earlier battles](#battles-bases-and-beasts-29) · [Features](#feature-pictures-7)
+
+<a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw27_nuclear-winter.jpg"><img src="../media/screenshots/full/openkknd3d_nw27_nuclear-winter.jpg" width="100%" alt="A mushroom cloud rises above a ring of fire in Nuke’em."></a>
+
+*A mushroom cloud rises above a ring of fire in Nuke’em.*
+
+### Arctic
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw02_arctic-aurora.jpg"><img src="../media/screenshots/web/openkknd3d_nw02_arctic-aurora-web.jpg" width="100%" alt="War mastodons cross the snow under the northern lights."></a><br>War mastodons cross the snow under the northern lights.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw28_arctic-gunner.png"><img src="../media/screenshots/web/openkknd3d_nw28_arctic-gunner-web.jpg" width="100%" alt="A gunner watches the bridge beneath the aurora."></a><br>A gunner watches the bridge beneath the aurora.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw03_arctic-column.jpg"><img src="../media/screenshots/web/openkknd3d_nw03_arctic-column-web.jpg" width="100%" alt="Survivors armour pushes through a whiteout."></a><br>Survivors armour pushes through a whiteout.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/biomes/arctic-gate.jpg"><img src="../media/screenshots/web/openkknd3d_nw04_arctic-skull-gate-web.jpg" width="100%" alt="The lead vehicle takes a hit beneath the skull gate."></a><br>The lead vehicle takes a hit beneath the skull gate.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw05_arctic-night-fire.jpg"><img src="../media/screenshots/web/openkknd3d_nw05_arctic-night-fire-web.jpg" width="100%" alt="Acid splashes across a tank as the column turns on the ice."></a><br>Acid splashes across a tank as the column turns on the ice.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/biomes/arctic-flight.jpg"><img src="../media/biomes/arctic-flight.jpg" width="100%" alt="The pilot banks over a snowy valley with an interceptor in pursuit."></a><br>The pilot banks over a snowy valley with an interceptor in pursuit.</td>
+  </tr>
+</table>
+
+### City
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw07_city-convoy.jpg"><img src="../media/screenshots/web/openkknd3d_nw07_city-convoy-web.jpg" width="100%" alt="A convoy races past a crumbling facade as a mushroom cloud rises beyond the rooftops."></a><br>A convoy races past a crumbling facade as a mushroom cloud rises beyond the rooftops.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw13_city-watchtower.jpg"><img src="../media/screenshots/web/openkknd3d_nw13_city-watchtower-web.jpg" width="100%" alt="A flash lights the skyline behind a deserted guard tower."></a><br>A flash lights the skyline behind a deserted guard tower.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw08_city-lookout.jpg"><img src="../media/screenshots/web/openkknd3d_nw08_city-lookout-web.jpg" width="100%" alt="Two garrisoned soldiers watch the street above an abandoned swing."></a><br>Two garrisoned soldiers watch the street above an abandoned swing.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw09_city-crossfire.jpg"><img src="../media/screenshots/web/openkknd3d_nw09_city-crossfire-web.jpg" width="100%" alt="A tank comes under fire in the middle of an intersection."></a><br>A tank comes under fire in the middle of an intersection.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw10_city-mastodon.jpg"><img src="../media/screenshots/web/openkknd3d_nw10_city-mastodon-web.jpg" width="100%" alt="A war mastodon advances past a burning barricade."></a><br>A war mastodon advances past a burning barricade.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/biomes/city-night.jpg"><img src="../media/screenshots/web/openkknd3d_nw29_city-defence-web.jpg" width="100%" alt="Floodlights illuminate a Survivors base between waves."></a><br>Floodlights illuminate a Survivors base between waves.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw11_city-crabs.jpg"><img src="../media/screenshots/web/openkknd3d_nw11_city-crabs-web.jpg" width="100%" alt="Two missile crabs cross a canal bridge at dusk."></a><br>Two missile crabs cross a canal bridge at dusk.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw12_city-shipyard.jpg"><img src="../media/screenshots/web/openkknd3d_nw12_city-shipyard-web.jpg" width="100%" alt="The last light catches the cranes and a wreck in the canal."></a><br>The last light catches the cranes and a wreck in the canal.</td>
+  </tr>
+</table>
+
+### Survival
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/biomes/city-horde.jpg"><img src="../media/biomes/city-horde.jpg" width="100%" alt="A horde pours across the bridge towards an allied base."></a><br>A horde pours across the bridge towards an allied base.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw35_survival-garrison.jpg"><img src="../media/screenshots/web/openkknd3d_nw35_survival-garrison-web.jpg" width="100%" alt="Walkers climb through the ruins and spill into the street."></a><br>Walkers climb through the ruins and spill into the street.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw33_survival-firebreak.jpg"><img src="../media/screenshots/web/openkknd3d_nw33_survival-firebreak-web.jpg" width="100%" alt="Flamethrowers sweep the street in front of the towers."></a><br>Flamethrowers sweep the street in front of the towers.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw34_survival-flank.jpg"><img src="../media/screenshots/web/openkknd3d_nw34_survival-flank-web.jpg" width="100%" alt="A second group of walkers closes in from the right."></a><br>A second group of walkers closes in from the right.</td>
+  </tr>
+</table>
+
+### Dunes
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw14_dunes-convoy.jpg"><img src="../media/screenshots/web/openkknd3d_nw14_dunes-convoy-web.jpg" width="100%" alt="A convoy leaves a winding trail between the sandstone arches."></a><br>A convoy leaves a winding trail between the sandstone arches.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/biomes/dunes-worm.jpg"><img src="../media/screenshots/web/openkknd3d_nw15_dunes-breach-web.jpg" width="100%" alt="A sandworm erupts beside the convoy."></a><br>A sandworm erupts beside the convoy.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw16_dunes-stormfront.jpg"><img src="../media/screenshots/web/openkknd3d_nw16_dunes-stormfront-web.jpg" width="100%" alt="An Evolved squad faces the wind as a tornado crosses the dunes."></a><br>An Evolved squad faces the wind as a tornado crosses the dunes.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/biomes/dunes-tornado.jpg"><img src="../media/screenshots/web/openkknd3d_nw17_dunes-crossfire-web.jpg" width="100%" alt="A shell bursts between the two lines under a darkening sky."></a><br>A shell bursts between the two lines under a darkening sky.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw18_dunes-ridge.jpg"><img src="../media/screenshots/web/openkknd3d_nw18_dunes-ridge-web.jpg" width="100%" alt="Infantry take aim across a hollow in the sand."></a><br>Infantry take aim across a hollow in the sand.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw19_dunes-charge.jpg"><img src="../media/screenshots/web/openkknd3d_nw19_dunes-charge-web.jpg" width="100%" alt="War mastodons and missile crabs charge into a tank column."></a><br>War mastodons and missile crabs charge into a tank column.</td>
+  </tr>
+</table>
+
+### Islands
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw06_islands-low-tide.jpg"><img src="../media/screenshots/full/openkknd3d_nw06_islands-low-tide.jpg" width="100%" alt="The sun comes up beneath the steelwork of a bridge."></a><br>The sun comes up beneath the steelwork of a bridge.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw30_islands-suspension.png"><img src="../media/screenshots/web/openkknd3d_nw30_islands-suspension-web.jpg" width="100%" alt="Two towers and a tangle of cables are all that remain of the crossing."></a><br>Two towers and a tangle of cables are all that remain of the crossing.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw21_islands-ford.jpg"><img src="../media/screenshots/web/openkknd3d_nw21_islands-ford-web.jpg" width="100%" alt="The lead vehicle fires across the shallows."></a><br>The lead vehicle fires across the shallows.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw24_islands-channel.png"><img src="../media/screenshots/web/openkknd3d_nw24_islands-channel-web.jpg" width="100%" alt="A shot crosses the channel in the last light of day."></a><br>A shot crosses the channel in the last light of day.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw23_islands-bridge-fight.jpg"><img src="../media/screenshots/web/openkknd3d_nw23_islands-bridge-fight-web.jpg" width="100%" alt="Acid coats the bridge deck as a blast sends debris over the rail."></a><br>Acid coats the bridge deck as a blast sends debris over the rail.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/biomes/islands-bridge.jpg"><img src="../media/screenshots/web/openkknd3d_nw25_islands-broken-bridge-web.jpg" width="100%" alt="Survivors take the beach under a shattered suspension bridge."></a><br>Survivors take the beach under a shattered suspension bridge.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw26_islands-lighthouse.jpg"><img src="../media/screenshots/web/openkknd3d_nw26_islands-lighthouse-web.jpg" width="100%" alt="Armour wades ashore below the lighthouse."></a><br>Armour wades ashore below the lighthouse.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/biomes/islands-sunset.jpg"><img src="../media/screenshots/web/openkknd3d_nw22_islands-arch-web.jpg" width="100%" alt="The sun dips below a stone arch as the convoy approaches the shore."></a><br>The sun dips below a stone arch as the convoy approaches the shore.</td>
+  </tr>
+</table>
+
+### Evolved strongholds
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw01_islands-at-the-gates.jpg"><img src="../media/screenshots/full/openkknd3d_nw01_islands-at-the-gates.jpg" width="100%" alt="A foot soldier approaches an Evolved base beside an oil tanker."></a><br>A foot soldier approaches an Evolved base beside an oil tanker.</td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw20_evolved-gate.png"><img src="../media/screenshots/web/openkknd3d_nw20_evolved-gate-web.jpg" width="100%" alt="An Evolved column files out through a fortified skull gate."></a><br>An Evolved column files out through a fortified skull gate.</td>
+  </tr>
+</table>
+
+---
+
 ## Battles, bases and beasts (29)
 
 <table>

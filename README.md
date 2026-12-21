@@ -177,7 +177,12 @@ For a different fight, choose **Robots** or **KKnD** armies. Choose **Everyone**
 
 Each team starts with **500 tickets**. Every three seconds, each team loses one ticket for every sector it trails the leader by. Hold two flags to your opponent's one and the clock is on your side. The bots fight for the flags first, then turn to the enemy HQ when their team holds all three.
 
-![Survivors close in on Charlie as the Evolved capture the flag on a city street](media/modes/domination.jpg)
+<table>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/modes/domination.jpg"><img src="media/modes/domination.jpg" width="100%" alt="Survivors close in on Charlie as the Evolved capture the flag on a city street"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw02_arctic-aurora.jpg"><img src="media/screenshots/web/openkknd3d_nw02_arctic-aurora-web.jpg" width="100%" alt="War mastodons cross the snow under the northern lights."></a></td>
+  </tr>
+</table>
 
 ### Nuke'em
 
@@ -185,7 +190,12 @@ Each team starts with **500 tickets**. Every three seconds, each team loses one 
 
 Pilot the missile with **W/S** to pitch, **A/D** to turn and **Space** to boost. Watch your fuel and start your dive early. Each alliance can build **one interceptor**. It fires automatically, but even a lock can miss.
 
-![Piloting a missile over an Arctic battlefield with the flight controls visible](media/modes/nuke-em.jpg)
+<table>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/modes/nuke-em.jpg"><img src="media/modes/nuke-em.jpg" width="100%" alt="Piloting a missile over an Arctic battlefield with the flight controls visible"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/screenshots/full/openkknd3d_nw27_nuclear-winter.jpg"><img src="media/screenshots/full/openkknd3d_nw27_nuclear-winter.jpg" width="100%" alt="A mushroom cloud rises above a ring of fire in Nuke’em."></a></td>
+  </tr>
+</table>
 
 In both Domination and Nuke'em, destroying every enemy HQ also wins the match.
 
@@ -530,7 +540,7 @@ All screenshots are straight from the game. Click one to open it full size.
   </tr>
 </table>
 
-<p align="center"><b><a href="docs/SCREENSHOTS.md">More screenshots (all 29, plus the feature pictures)</a></b></p>
+<p align="center"><b><a href="docs/SCREENSHOTS.md">View all 64 screenshots and 7 feature pictures</a></b></p>
 
 ## Unit editor
 
