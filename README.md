@@ -13,21 +13,23 @@
 <p align="center">
   <a href="https://github.com/playopenz/OpenKKND3D/releases/latest"><img src="https://img.shields.io/github/v/release/playopenz/OpenKKND3D?label=version&color=d9721c&style=for-the-badge&cacheSeconds=900" alt="Latest version"></a>
   <a href="https://github.com/playopenz/OpenKKND3D/releases"><img src="https://img.shields.io/github/downloads/playopenz/OpenKKND3D/total?label=downloads&color=6b7a3a&style=for-the-badge&cacheSeconds=1200" alt="Downloads"></a>
-  <a href="#how-to-install"><img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-2b5797?style=for-the-badge" alt="Windows 10 / 11"></a>
+  <a href="#how-to-install"><img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-2b5797?style=for-the-badge" alt="Windows, Linux and macOS"></a>
   <a href="#2-vs-2-with-your-friends"><img src="https://img.shields.io/badge/online-2%20vs%202-b8312f?style=for-the-badge" alt="2 vs 2 online"></a>
   <a href="#kknd-turns-30-this-is-our-gift-to-every-kknd-owner"><img src="https://img.shields.io/badge/price-free-d9a441?style=for-the-badge" alt="Free"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/code-GPL--3.0-444444?style=for-the-badge" alt="GPL-3.0"></a>
   <a href="https://www.youtube.com/@OpenKKND3d"><img src="https://img.shields.io/badge/YouTube-Open%20KKND%203D-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
-<h2 align="center">OpenKKND3D 1.0.41 for Windows (free, 30th Anniversary Edition)</h2>
+<h2 align="center">OpenKKND3D · Nuclear Winter preview</h2>
 
 <p align="center">
-  <b><a href="https://github.com/playopenz/OpenKKND3D/releases/latest">Download OpenKKND3D 1.0.41 for Windows (3 parts, about 5.2 GB)</a></b><br>
-  <b>Start in 3 steps:</b> 1. Download <code>OpenKKND3D_1.0.41_win64.zip.001</code>, <code>.002</code> and <code>.003</code> into one folder.
-  2. Double-click <code>UNPACK_OpenKKND3D_1.0.41_windows.bat</code> from the same release, or open the <code>.001</code> part with <a href="https://7-zip.org">7-Zip</a> and extract (no 7-Zip? join the parts with <code>copy /b</code>, see <a href="#how-to-install">How to install</a>).
-  3. Double-click <code>OpenKKND3D Launcher.exe</code> and press PLAY.<br>
-  Made for KKnD owners: it needs KKnD Xtreme or KKnD 2: Krossfire (Steam or GOG) installed on the same PC. No account, nothing to buy.<br>
+  <b><a href="https://github.com/playopenz/OpenKKND3D/releases/latest">Current download · 1.0.41</a></b><br>
+  The 1.0.55 downloads are in preparation. Watch the new trailers below.<br>
+  Free for owners of KKnD Xtreme or KKnD 2: Krossfire on Steam or GOG.<br>
+  <b><a href="#whats-new-in-1055">What's new</a></b> · <a href="#new-game-modes">Game modes</a> · <a href="#four-new-biomes">Biomes</a> · <a href="#how-to-install">Current release</a>
+</p>
+
+<p align="center">
   <a href="#trailer">Trailer</a> |
   <a href="#2-vs-2-with-your-friends">2 vs 2 online</a> |
   <a href="#how-to-install">How to install</a> |
@@ -58,6 +60,20 @@ https://github.com/user-attachments/assets/49c7af31-6cee-4645-8ca1-94c2296adcff
     <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/clips/openkknd3d_G20_bridge_fight.gif"><img src="media/clips/openkknd3d_G20_bridge_fight.gif" alt="An online match: rockets, a green acid pool and blasts at a river bridge" width="100%"></a><br><b>Online match:</b> rockets, a green acid pool and blasts at a river bridge.</td>
   </tr>
 </table>
+
+## What's new in 1.0.55
+
+**Nuclear Winter** is coming to Windows, Linux and macOS. The new modes and maps below are a preview of the next release. This build cuts repeated work in large battles and smooths out close encounters in **Alt+F**. Take control of a unit, fire at open ground and feel the weapon kick back.
+
+## 1.0.54 — Nuclear Winter
+
+Hold a bridge against a thousand walkers, steal a missile seconds before launch or take the last flag with a single squad. Nuclear Winter adds [three game modes](#new-game-modes) and [four biomes](#four-new-biomes) alongside classic Deathmatch and the Desert Wasteland.
+
+https://github.com/user-attachments/assets/cab81ccd-759a-4a43-a627-034a0078ebb9
+
+[Nuclear Winter · 0:24 · Watch the MP4](https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/trailers/openkknd3d_nuclear_winter.mp4)
+
+**New field defences** give the two armies different ways to hold ground. The Survivors can dig a trench for three infantry and extend their range by 30%. The Evolved can lay spike traps along the approaches. Bring up a **Sentinel** or **Worm Cannon** and press **J** to deploy or pack up. A red cursor means the gun needs a clearer spot.
 
 ## Welcome back to the wasteland
 
@@ -135,12 +151,47 @@ teams race for it.
 **[Read the full multiplayer guide](docs/MULTIPLAYER.md)**: hosting and joining step by step, every team mode, tips for a
 2 vs 2 night, and what to do if something goes wrong.
 
+## New game modes
+
+Pick a **Medium** or **Large** map in Quick Game, Skirmish or Multiplayer. Press **M** in Quick Game to cycle through modes. Deathmatch is still the default. Everyone in an online match needs **1.0.55**.
+
+[Survival](#survival) · [Domination](#domination) · [Nuke'em](#nukeem)
+
+### Survival
+
+**Solo or two allies.** Start with **Zombies**. The first walkers scramble over your wall. A few waves later the street is full, and the big ones are throwing grenades over it. Put flamethrowers at the choke point and keep a reserve behind the line. A single bite kills a soldier.
+
+https://github.com/user-attachments/assets/6b985ce7-7b34-4425-b592-cd54e1293c77
+
+[Zombie Horde · 0:21 · Watch the MP4](https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/trailers/openkknd3d_zombie_horde.mp4)
+
+Watch the minimap for the direction of the next wave. A CPU ally can reinforce that side, or a friend can hold the second approach. **Every tenth wave comes from all sides.** If your HQ falls, you can spectate your ally until the last HQ goes down. Your score is the number of waves cleared.
+
+For a different fight, choose **Robots** or **KKnD** armies. Choose **Everyone** to mix the factions. Zombie waves work on every biome.
+
+![Two allied bases defending a city bridge against a wave of zombies](media/modes/survival.jpg)
+
+### Domination
+
+**2–4 players.** Capture **Alpha, Bravo and Charlie** with infantry or armed vehicles. An enemy inside the circle stops your progress. Leave a squad in cover to contest the flag while your main force moves on.
+
+Each team starts with **500 tickets**. Every three seconds, each team loses one ticket for every sector it trails the leader by. Hold two flags to your opponent's one and the clock is on your side. The bots fight for the flags first, then turn to the enemy HQ when their team holds all three.
+
+![Survivors close in on Charlie as the Evolved capture the flag on a city street](media/modes/domination.jpg)
+
+### Nuke'em
+
+**2–4 players.** The central silo opens ten minutes into the match. Capture it to start a **ten-minute charge**. The clock carries over when the silo changes hands. Steal it with five seconds left and the launch is yours.
+
+Pilot the missile with **W/S** to pitch, **A/D** to turn and **Space** to boost. Watch your fuel and start your dive early. Each alliance can build **one interceptor**. It fires automatically, but even a lock can miss.
+
+![Piloting a missile over an Arctic battlefield with the flight controls visible](media/modes/nuke-em.jpg)
+
+In both Domination and Nuke'em, destroying every enemy HQ also wins the match.
+
 ## A new battlefield every match
 
-**No two matches look the same.** Every match is fought on a **procedural map**, built from a **map seed**: a fresh stretch of
-desert with its own rivers, cliffs, ruins and oil. You never know what waits behind the next mesa until your scouts get
-there. And it is **fair by design**: the map is an exact mirror, side against side, so both starts get the same ground, the same
-roads and the same oil.
+Choose **Desert Wasteland, Arctic, Islands, City** or **Dunes**. Every map starts from a seed. Use a random seed for new ground or share a seed with friends to revisit the same map with the same setup. Islands requires a Medium or Large map.
 
 - **Three sizes:** **SMALL** (112 x 112 tiles, about 224 m across), **MEDIUM** (168 x 168, about 336 m) and **LARGE**
   (224 x 224, about 448 m) for the big four-player wars.
@@ -165,6 +216,52 @@ roads and the same oil.
   <tr>
     <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/clips/openkknd3d_G12_fire_across_the_bridge.gif"><img src="media/clips/openkknd3d_G12_fire_across_the_bridge.gif" alt="Tanks fire across a river bridge and a rocket answers with a long smoke trail" width="100%"></a><br><b>Fire across the bridge:</b> a tank fires, a rocket answers with a long smoke trail.</td>
     <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/features/full/openkknd3d_F05_bridge_battles.jpg"><img src="media/features/web/openkknd3d_F05_bridge_battles.jpg" alt="Bridge battles: a fireball at a river bridge as two armies clash"></a><br><b>Bridge battles.</b> A fireball at the river as two armies clash.</td>
+  </tr>
+</table>
+
+## Four new biomes
+
+### Arctic
+
+**The shortest route can crack under your tanks.** Infantry can cross the ice without breaking it, but a heavy vehicle can bring the crossing down. Check the road before committing a convoy. Get your infantry out of the freezing water before the thermometer runs out.
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/biomes/arctic-flight.jpg"><img src="media/biomes/arctic-flight.jpg" alt="A missile flies low over the snow in the Arctic" width="100%"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/biomes/arctic-gate.jpg"><img src="media/biomes/arctic-gate.jpg" alt="Armoured units battle below a skull gate in the snow" width="100%"></a></td>
+  </tr>
+</table>
+
+### City
+
+**The streets belong to the dead.** Walkers lurk around ruins, abandoned car parks and fires. A rifle squad on the roof can watch the next junction while your armour clears the road. Keep a second line ready. Walkers can climb the walls and reach soldiers inside buildings.
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/biomes/city-horde.jpg"><img src="media/biomes/city-horde.jpg" alt="A zombie horde rushes a city bridge under fire" width="100%"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/biomes/city-night.jpg"><img src="media/biomes/city-night.jpg" alt="Searchlights and red warning beacons light a street defence at night" width="100%"></a></td>
+  </tr>
+</table>
+
+### Dunes
+
+**Engines wake the sandworm.** Long drives across open sand draw it in, especially on the orange dunes. Stick to rock and roads where the worm cannot strike. A tornado can still scatter a column, so give the funnel room and leave your infantry a way out.
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/biomes/dunes-worm.jpg"><img src="media/biomes/dunes-worm.jpg" alt="A giant sandworm rises out of the dunes at sunset" width="100%"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/biomes/dunes-tornado.jpg"><img src="media/biomes/dunes-tornado.jpg" alt="A tornado approaches a firefight as a vehicle explodes in the dunes" width="100%"></a></td>
+  </tr>
+</table>
+
+### Islands
+
+**A single bridge can decide the match.** Scout the shallows before sending armour over a strait. A demolished bridge stays down, and a column packed into a narrow ford makes an easy target. Send a patrol across a second route while the enemy watches the main crossing. Choose a **Medium** or **Large** map.
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/biomes/islands-bridge.jpg"><img src="media/biomes/islands-bridge.jpg" alt="Tanks use the shallows near a wrecked suspension bridge" width="100%"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/biomes/islands-sunset.jpg"><img src="media/biomes/islands-sunset.jpg" alt="Infantry and vehicles pass under a coastal arch at sunset" width="100%"></a></td>
   </tr>
 </table>
 
@@ -246,7 +343,8 @@ drill, build, research, attack.
 | **Infantry** | Rifleman, SWAT, Technician (repairs), Flamer, RPG Launcher | Berserker, Shotgunner, Mekanik (repairs), Pyromaniac, Bazooka |
 | **Fast raiders** | Dirt Bike, 4x4 Pickup, ATV Flamethrower | Marauder (with its sidecar gunner), Monster Truck, Dire Wolf |
 | **Heavy hitters** | Anaconda Tank, Barrage Craft (long-range rockets), **Juggernaut**, twin-gun **Mammoth Tank** | Giant Scorpion (sticky venom), War Mastodon, Missile Crab, **Mega Beetle** (acid that spreads and bubbles) |
-| **Defences** | Guard Tower, Missile Battery, Wall, Gate | Machine Gun Nest, Grapeshot Cannon, spiked Fence, skull Gate |
+| **Deployable guns** | Sentinel | Worm Cannon |
+| **Defences** | Guard Tower, Missile Battery, Wall, Gate, Trench, Interceptor | Machine Gun Nest, Grapeshot Cannon, spiked Fence, skull Gate, Spike Trap, Interceptor |
 | **Oil and money** | Drill Rig, Power Station, Tanker, Solar Collector (pays by day, sleeps at night) | Drill Rig, Power Station, Tanker, Pig Farm (pays day and night) |
 | **Base** | Outpost, Machine Shop, Research Lab, Radar | Clan Hall, Blacksmith, Beast Enclosure, Alchemy Hall, Scrap Radar |
 
@@ -466,81 +564,16 @@ experiments to try and tips for balance testing.
 
 ## How to install
 
-The game comes in **3 parts** because one file is too big for a single download:
-`OpenKKND3D_1.0.41_win64.zip.001`, `OpenKKND3D_1.0.41_win64.zip.002` and `OpenKKND3D_1.0.41_win64.zip.003`
-([latest release](https://github.com/playopenz/OpenKKND3D/releases/latest), about 5.2 GB in all).
+[Current public release · 1.0.41](https://github.com/playopenz/OpenKKND3D/releases/latest)
 
-**Easiest:** download all 3 parts and `UNPACK_OpenKKND3D_1.0.41_windows.bat` from the release into one folder and double-click the `.bat`: it checks every part, joins them and unpacks the game (one part alone does not open). Then go to step 3. By hand:
+**Windows** · Open the extracted game folder and start **OpenKKND3D.exe** directly. The separate launcher is optional. If Windows Security blocks a file, leave it quarantined.
 
-1. **Download all 3 parts into one folder.**
-2. **Unpack, one of two ways:**
-   - **With 7-Zip** (free, [7-zip.org](https://7-zip.org)): right-click `OpenKKND3D_1.0.41_win64.zip.001`, open it with
-     7-Zip, then *Extract*. 7-Zip joins the parts by itself.
-   - **Without 7-Zip:** open PowerShell in that folder (Shift + right-click in the folder, *Open PowerShell window here*,
-     or type `powershell` in the folder's address bar) and run this one line:
+Version **1.0.55** is in preparation. Its downloads and platform instructions will appear here when the builds are ready.
 
-     ```
-     cmd /c copy /b OpenKKND3D_1.0.41_win64.zip.001+OpenKKND3D_1.0.41_win64.zip.002+OpenKKND3D_1.0.41_win64.zip.003 OpenKKND3D_1.0.41_win64.zip
-     ```
+## Earlier releases
 
-     Then right-click `OpenKKND3D_1.0.41_win64.zip` and choose *Extract All*.
-
-   You get the folder `OpenKKND3D_1.0.41`. Keep every file in it together: the game needs `OpenKKND3D_Data` and
-   `UnityPlayer.dll` beside it.
-3. **Start the game:** double-click `OpenKKND3D Launcher.exe` in that folder and press **PLAY**, or start
-   `OpenKKND3D.exe` directly. The launcher can also repair the game files (the three dots at its top right).
-
-**Later versions come by themselves:** when a new version is out, the launcher shows it and its **UPDATE** button
-downloads only the files that changed. No more downloading the parts again.
-
-**Have an older download** (1.0.25, or 1.0.36 from before the evening of 4 Dec 2026)? Its launcher cannot find updates. Download `OpenKKND3D_launcher_update_fix.zip` from the release, copy its two files into your game folder (let Windows replace the old ones), start the launcher and press **UPDATE**. You do this once; your saves and settings stay.
-
-**Check your download (optional):** `RELEASE_SHA256.txt` on the release lists the SHA-256 of every part and of the joined
-zip. In PowerShell: `Get-FileHash OpenKKND3D_1.0.41_win64.zip.001` (and so on for each file). The release also has
-`HOW_TO_INSTALL.txt` with these steps.
-
-**Online matches:** every player needs 1.0.41. A game of another version cannot join.
-
-### Linux (experimental, new in 1.0.36)
-
-It is an experiment: it was made on a Windows PC and has not been played on a real Linux machine yet, so it may not start or may not look right. The Windows version is the tested one.
-
-Download `OpenKKND3D_1.0.41_linux_EXPERIMENTAL.tar.xz.001` and `OpenKKND3D_1.0.41_linux_EXPERIMENTAL.tar.xz.002` (about 3.8 GB together) into one folder, open a terminal there and run
-
-```
-cat OpenKKND3D_1.0.41_linux_EXPERIMENTAL.tar.xz.0* | tar -xJf -
-```
-
-then start `OpenKKND3D.x86_64` in the new folder. It needs a 64-bit Linux (x86-64) with a Vulkan graphics driver; no Wine, no Proton. `HOW_TO_START_ON_LINUX.txt` in the folder has every step (Steam Deck too). There is no launcher in the Linux version: a new version is a new download. If you try it, please tell us how it went.
-
-### macOS (experimental, new in 1.0.37)
-
-It is an experiment: it was made on a Windows PC and has **never been started on a real Mac**, so it may not start or may not look right. It is not signed with an Apple developer certificate, so macOS warns about it the first time. The Windows version is the tested one.
-
-Download the 3 files `OpenKKND3D_1.0.41_mac_EXPERIMENTAL.tar.xz.001` to `OpenKKND3D_1.0.41_mac_EXPERIMENTAL.tar.xz.003` (about 4.6 GB together) into one folder, open the Terminal app there and run
-
-```
-cat OpenKKND3D_1.0.41_mac_EXPERIMENTAL.tar.xz.0* | tar -xJf -
-```
-
-then move the app `OpenKKND3D` from the new folder into Applications. The first time do not double-click it: right-click it and choose **Open** (on macOS 15 and newer: System Settings, Privacy & Security, **Open Anyway**). It needs macOS 12 or newer. It is an Intel app: a Mac with an Apple chip (M1 and newer) runs it through Rosetta 2. `HOW_TO_START_ON_A_MAC.txt` in the folder has every step and what to do if it does not start. There is no launcher in the Mac version: a new version is a new download. If you try it, please tell us how it went.
-
-**For KKnD owners.** OpenKKND3D is a gift for the owners of KKnD. It looks for **KKnD Xtreme** or **KKnD 2: Krossfire**
-from Ziggurat Interactive (Steam or GOG) **installed on the same PC**: owning it is not enough, it must be installed. The
-check reads only your own PC: no network, no account. Don't have it yet? Find KKnD on
-[Steam](https://store.steampowered.com/search/?term=KKnD) or [GOG](https://www.gog.com/en/games?query=kknd).
-
-> **Windows says "Windows protected your PC"?** Click **More info**, then **Run anyway** (for `OpenKKND3D Launcher.exe`
-> too). It only appears because the game is not signed by a company.
-
-> **Windows Firewall asks the first time you HOST an online game?** Allow it: the game uses the network for the players
-> in your room. Windows asks once for each new game folder. Players who only join are not asked.
-
-**You need:** Windows 10 or 11 (64-bit), a DirectX 11 or 12 graphics card, about 9 GB of free disk space for the game,
-plus about 11 GB more while you unpack (the parts and the zip), and KKnD Xtreme or KKnD 2: Krossfire installed.
-
-**New to KKnD, or back after 30 years?** Read [how to play and all the controls](docs/CONTROLS.md): your first match step
-by step.
+<details>
+<summary>Changes from 1.0.36 through 1.0.41</summary>
 
 ## What's new in 1.0.41
 
@@ -589,9 +622,7 @@ by step.
 - **UNIT LIMIT:** a soldier now takes only one third of a unit slot, so three soldiers count as one vehicle.
 - **KEYS:** F1 to F8 open the menus of the right panel (first menu on F1, second on F2 and so on); the help screen moved to F12. The keys can be changed in the controls list.
 - **MOUSE OVER:** the frame around a unit or building under the mouse has a new look with corner brackets.
-- **Every player needs 1.0.41.** A game of another version cannot join.
-
-Have 1.0.36, 1.0.37, 1.0.38, 1.0.39 or 1.0.40 with the working launcher? Press **UPDATE** in the launcher: it downloads only the files that changed.
+- All players in a match need the same version.
 
 ## What's new in 1.0.40
 
@@ -644,7 +675,7 @@ Have 1.0.36, 1.0.37, 1.0.38, 1.0.39 or 1.0.40 with the working launcher? Press *
 - **Repair Bay:** a click on a Repair Bay with a group selected sends only the damaged vehicles and beasts. The other units stay where they are.
 - **Unit editor:** a big beast or vehicle (for example the Mega Beetle) placed beside other units stays on its spot inside its selection frame, and there is no heat guard message over the field.
 - **Frame rate with many units:** when the game rules need more time than a frame has (a move order for a big army, big battles, SPEED X2), the game now runs a little slower for that moment instead of dropping to a few pictures a second. Matches against the computer; network matches as before.
-- **Every player needs 1.0.41.** A game of another version cannot join.
+- All players in a match need the same version.
 
 ## What's new in 1.0.36
 
@@ -688,7 +719,7 @@ Everything that came since 1.0.25, the last version released here. Every line of
 
 - The game now computes every match the same way on every computer, so a match between different computers stays in step. The room checks this before a match starts.
 - When a player's game stands still or the connection stops, the others wait up to 60 seconds with a countdown. A player whose side was given to a computer player keeps watching the rest of the match.
-- **Every player needs 1.0.41.** A game of another version cannot join.
+- All players in a match need the same version.
 
 ### Options, speed and comfort
 
@@ -704,6 +735,8 @@ Everything that came since 1.0.25, the last version released here. Every line of
 (1.0.24), beaten players who watch the online match to the end, CLASSIC mouse controls and stronger walls and towers
 (1.0.23), the Mammoth Tank joins the Survivors (1.0.22), buildings you can turn while you place them (1.0.21), bridges that
 can be blown down and unit limits as in KKnD (1.0.14), and much more. Full list: [change log](docs/CHANGELOG.md).
+
+</details>
 
 ## Your feedback
 
@@ -722,8 +755,7 @@ know!
 
 ## Source code
 
-The game code (C# and shaders) and the complete Unity 6 project are not on this page yet. They will be published here,
-under the licences below; this section will link them.
+This repository hosts the public guide and media. The game downloads contain compiled players. The Unity project and game source are not included.
 
 ## License
 
@@ -752,8 +784,7 @@ and type it. No account, no server list, no port forwarding. Every player needs 
 KKnD installed. See [2 vs 2 with your friends](#2-vs-2-with-your-friends) and the [multiplayer guide](docs/MULTIPLAYER.md).
 
 **How many players?**
-Up to four in one room: 1 vs 1, 2 vs 2, 2-1-1 or a free-for-all. Any empty seat can take a bot (EASY to XTREME), so two
-friends can team up against two bots.
+Up to four in Deathmatch, Domination and Nuke'em. Survival is solo or co-op with one human or CPU ally.
 
 **Do the maps repeat?**
 Only if you want them to. Every match is a new procedural map built from a map seed. Type a number for a fixed map, or
@@ -788,7 +819,7 @@ paid extras of any kind.
 No. OpenKKND3D is an unofficial fan tribute. It is not affiliated with or endorsed by Ziggurat Interactive.
 
 **Is there a Mac or Linux version?**
-Linux: yes, as an experiment since 1.0.36 (see [Linux](#linux-experimental-new-in-1036) above; it has not been played on a real Linux machine yet). Mac: yes, as an experiment since 1.0.37 (see macOS above; it has not been started on a real Mac yet). The tested version is the one for Windows 10 and 11 (64-bit).
+Yes. Both are experimental. See [downloads and compatibility](#how-to-install).
 
 **What is OpenZ?**
 OpenZ is the 3D fan remake of Z (The Bitmap Brothers, 1996). OpenKKND3D is built on its engine: camera, rendering, weather,
