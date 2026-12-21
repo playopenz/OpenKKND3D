@@ -6,6 +6,25 @@ OpenKKND3D is a free fan remake of KKnD (Krush Kill 'n Destroy, 1997) in full 3D
 game's 30th anniversary. Newest version first. In an online match **every player needs the same version**: a game of
 another version is turned away at the door with DIFFERENT GAME VERSION.
 
+## OpenKKND3D 1.0.55 (21 Dec 2026)
+
+- **First-person combat.** Press **Alt+F** to take control. Aim at open ground and fire with a left click. A short kick or reticle pulse confirms the shot. Nearby units fade smoothly as they pass the camera.
+- **Large battles.** The game spends less time on repeated unit checks and rendering work.
+- **Downloads.** Windows and Linux use IL2CPP. The experimental Intel Mac version uses Mono. On Windows, start the game directly with **OpenKKND3D.exe**.
+- **Multiplayer.** Everyone in a match needs 1.0.55.
+
+## OpenKKND3D 1.0.54 — Nuclear Winter (20 Dec 2026)
+
+- **Survival** supports one defender or two allies. Pick a horde type, reinforce the side under attack and survive as many waves as you can.
+- **Domination** gives each team 500 tickets. Control Alpha, Bravo and Charlie to drain the other teams' tickets.
+- **Nuke'em** puts a single silo in the centre of the map. Take it, guard the charge, pilot the missile and protect your own base with an interceptor.
+- **Quick Game** keeps Deathmatch as the default. Press **M** to switch modes. The new objectives use Medium or Large maps.
+- **Battlefields** now include Arctic, Islands, City and Dunes alongside Desert Wasteland. Look for garrison positions and abandoned vehicles, and watch for sandworms.
+- **Defences** include deployable Sentinel and Worm Cannon units, trenches for the Survivors and spike traps for the Evolved. Bots adapt to each objective.
+
+
+[Mode guide and screenshots](../README.md#whats-new-in-1055) · [Downloads](../README.md#how-to-install)
+
 ## OpenKKND3D 1.0.41 (9 Dec 2026)
 
 For Windows, Linux and macOS.

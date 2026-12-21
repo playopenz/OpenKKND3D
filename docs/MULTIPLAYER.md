@@ -67,6 +67,21 @@ A room lives for 2 hours. If a code no longer works, ask your friend to host aga
 Teams do not need to share a side: a Survivors player and an Evolved player can fight on the same team, steel and beasts
 together.
 
+## Choose a game mode
+
+The host selects the mode before everyone readies up. Use **Medium** or **Large** for the three new objectives. All players need **1.0.55**.
+
+| Mode | Players | Objective |
+| --- | --- | --- |
+| Deathmatch | 2–4 | Destroy every enemy headquarters. Teams or free-for-all. |
+| Domination | 2–4 | Hold more of Alpha, Bravo and Charlie than your opponents. Teams start with 500 tickets. |
+| Nuke'em | 2–4 | Contest the silo. A new owner keeps the time already charged. Defend your HQ with an interceptor. |
+| Survival | 1–2 | Defend alone or with one allied human or bot. Every tenth wave attacks from all sides. |
+
+Destroying every opposing HQ also wins Domination or Nuke'em. In Survival, a player who loses their own HQ can watch a surviving ally finish the run.
+
+[Read the mode guide](../README.md#whats-new-in-1055)
+
 ## Tips for a 2 vs 2 night
 
 - **Mix your armies.** One of you plays Survivors, the other Evolved: tanks and towers on one flank, war beasts on the other.

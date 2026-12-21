@@ -20,13 +20,13 @@
   <a href="https://www.youtube.com/@OpenKKND3d"><img src="https://img.shields.io/badge/YouTube-Open%20KKND%203D-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
-<h2 align="center">OpenKKND3D · Nuclear Winter preview</h2>
+<h2 align="center">OpenKKND3D 1.0.55 · Nuclear Winter Update</h2>
 
 <p align="center">
-  <b><a href="https://github.com/playopenz/OpenKKND3D/releases/latest">Current download · 1.0.41</a></b><br>
-  The 1.0.55 downloads are in preparation. Watch the new trailers below.<br>
+  <b><a href="https://github.com/playopenz/OpenKKND3D/releases/tag/v1.0.55">Download OpenKKND3D 1.0.55</a></b><br>
+  Windows x64 · Linux and macOS experimental<br>
   Free for owners of KKnD Xtreme or KKnD 2: Krossfire on Steam or GOG.<br>
-  <b><a href="#whats-new-in-1055">What's new</a></b> · <a href="#new-game-modes">Game modes</a> · <a href="#four-new-biomes">Biomes</a> · <a href="#how-to-install">Current release</a>
+  <b><a href="#whats-new-in-1055">What's new</a></b> · <a href="#new-game-modes">Game modes</a> · <a href="#four-new-biomes">Biomes</a> · <a href="#how-to-install">Downloads by platform</a>
 </p>
 
 <p align="center">
@@ -63,7 +63,7 @@ https://github.com/user-attachments/assets/49c7af31-6cee-4645-8ca1-94c2296adcff
 
 ## What's new in 1.0.55
 
-**Nuclear Winter** is coming to Windows, Linux and macOS. The new modes and maps below are a preview of the next release. This build cuts repeated work in large battles and smooths out close encounters in **Alt+F**. Take control of a unit, fire at open ground and feel the weapon kick back.
+**Nuclear Winter** is here on Windows, Linux and macOS. This build cuts repeated work in large battles and smooths out close encounters in **Alt+F**. Take control of a unit, fire at open ground and feel the weapon kick back.
 
 ## 1.0.54 — Nuclear Winter
 
@@ -574,11 +574,51 @@ experiments to try and tips for balance testing.
 
 ## How to install
 
-[Current public release · 1.0.41](https://github.com/playopenz/OpenKKND3D/releases/latest)
+You need your own installed copy of **KKnD Xtreme** or **KKnD 2: Krossfire** from [Steam](https://store.steampowered.com/search/?term=KKnD) or [GOG](https://www.gog.com/en/games?query=kknd). The game checks locally. If it misses your installation, choose **Select Game Folder** and point to the original game folder with its game data.
 
-**Windows** · Open the extracted game folder and start **OpenKKND3D.exe** directly. The separate launcher is optional. If Windows Security blocks a file, leave it quarantined.
+**Pick one operating system and download all its parts.** Allow 25 GB for the downloads and extracted game together. The automatic GitHub source archives contain the public project page and documentation. Use the numbered downloads for the game.
 
-Version **1.0.55** is in preparation. Its downloads and platform instructions will appear here when the builds are ready.
+| Platform | Download | Get every part in this row |
+| --- | ---: | --- |
+| **Windows 10/11 · x64** | 7.51 GB | [Part 1](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_win64.zip.001) · [Part 2](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_win64.zip.002) · [Part 3](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_win64.zip.003) · [Part 4](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_win64.zip.004) |
+| **Linux · x86-64 · experimental** | 5.56 GB | [Part 1](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_linux_EXPERIMENTAL.tar.xz.001) · [Part 2](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_linux_EXPERIMENTAL.tar.xz.002) · [Part 3](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_linux_EXPERIMENTAL.tar.xz.003) |
+| **macOS · Intel x64 · experimental** | 6.68 GB | [Part 1](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_mac_EXPERIMENTAL.tar.xz.001) · [Part 2](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_mac_EXPERIMENTAL.tar.xz.002) · [Part 3](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_mac_EXPERIMENTAL.tar.xz.003) · [Part 4](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_mac_EXPERIMENTAL.tar.xz.004) |
+
+[Installation guide](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/HOW_TO_INSTALL.txt) · [SHA-256 checksums](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/RELEASE_SHA256.txt) · [Release page](https://github.com/playopenz/OpenKKND3D/releases/tag/v1.0.55)
+
+### Windows
+
+1. Download every **win64.zip** part into a new folder. Keep the numbered filenames unchanged.
+2. Open **OpenKKND3D_1.0.55_win64.zip.001** with [7-Zip](https://7-zip.org/) and choose **Extract**. The other parts are read automatically.
+3. Open the extracted **OpenKKND3D_1.0.55** folder and double-click **OpenKKND3D.exe**. Keep the data folder and libraries together.
+
+**Updating from an older version?** This package starts directly. You can install it in a fresh folder without the old launcher. If security software quarantines an older launcher, leave it quarantined. [Check for the latest release](https://github.com/playopenz/OpenKKND3D/releases/latest).
+
+### Linux (experimental)
+
+Put only the Linux parts in a new folder. Open a terminal there and join and extract them in one step.
+
+```sh
+cat OpenKKND3D_1.0.55_linux_EXPERIMENTAL.tar.xz.0* | tar -xJf -
+```
+
+Run `./OpenKKND3D.x86_64` from the extracted folder. Vulkan is the default. For display problems, try `./OpenKKND3D.x86_64 -force-glcore`.
+
+### macOS (experimental)
+
+Put only the macOS parts in a new folder. Open a terminal there and join and extract them in one step.
+
+```sh
+cat OpenKKND3D_1.0.55_mac_EXPERIMENTAL.tar.xz.0* | tar -xJf -
+```
+
+Open **OpenKKND3D.app** from the extracted folder. This Intel build uses Metal and requires macOS 12 or later. Apple silicon requires Rosetta 2. The app has an ad hoc signature and lacks Apple notarization.
+
+### Compatibility
+
+Windows x64 is the tested platform. We checked the Linux and Mac binaries and archive permissions on Windows. Gameplay on those systems and cross-platform multiplayer still need native testing. Everyone in the same online room needs **1.0.55**.
+
+**New to the game?** See the [first match guide and controls](docs/CONTROLS.md).
 
 ## Earlier releases
 

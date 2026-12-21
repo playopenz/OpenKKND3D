@@ -2,10 +2,9 @@
 
 # How to play OpenKKND3D
 
-KKnD is a war for **oil**. Deploy your base, put a drill rig on an oil patch, let the tankers bring the oil home, and spend
-it on an army. **Winning:** destroy the enemy headquarters, the **Outpost** of the Survivors or the **Clan Hall** of the
-Evolved (or its mobile base before it deploys). When the headquarters falls, everything that side still has goes with it.
-Guard yours.
+Deploy your mobile base, set up a drill rig and keep your tankers running. In **Deathmatch**, destroy every opposing headquarters while protecting your own Outpost or Clan Hall.
+
+The three new modes use Medium or Large maps. Fight for flags in **Domination**, capture a silo in **Nuke'em**, or defend against waves in **Survival**. [Read the mode guide](../README.md#whats-new-in-1055).
 
 ## Your first match, step by step
 
@@ -41,7 +40,8 @@ on MEDIUM and LARGE maps an empty **relic** from another war hidden beside a rui
 | START or Enter | Start the match |
 | D | Step through the CPU levels (DIFFICULTY) |
 | T | Skirmish setup (four seats, teams and bots) |
-| Space | Skip the intro film |
+| M / Shift+M in Quick Game | Cycle through game modes in either direction |
+| Space | Skip the intro film after the first second |
 | Alt+Enter | Full screen or a window |
 | QUIT, or Alt+F4 | Leave the game |
 
@@ -57,9 +57,19 @@ In the seat tables (SKIRMISH and the online room) a click on a cell steps it for
 | Mouse wheel | Zoom in and out |
 | Middle mouse drag | Turn and tilt the view: watch the battle in full 3D from any angle |
 | Minimap, left click | Jump the view there |
-| Eye button in the right column | First-person view of the one selected unit (Esc leaves it) |
+| Alt+F or eye button | Enter first-person view with a suitable unit selected. Esc leaves it. |
 
-**W A S D** always scroll the camera, whatever is selected. Deploying is done with the **DEPLOY** slot or a click (since 1.0.40 the D key no longer deploys).
+In overhead view **W A S D** scroll the map. In first person, left-click to fire, even at open ground. Allow time for the weapon to aim and reload.
+
+## Special controls
+
+| Input | Action |
+| --- | --- |
+| J or DEPLOY | Deploy or pack the selected Sentinel or Worm Cannon. Move to open ground if the cursor is red. |
+| R while placing a trench | Rotate the trench. Up to three infantry can use it. |
+| Nuke'em launch button | Launch when your team controls a charged silo. Finish placing any building first. |
+| W/S · A/D · Space during flight | Raise or lower the nose, turn, or boost. Use the mouse to look around. |
+| F1 or REC | Start a recording where supported. Confirm the location when prompted. Press F1 again to stop. |
 
 ## Selecting
 
