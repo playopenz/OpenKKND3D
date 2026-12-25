@@ -6,6 +6,15 @@ OpenKKND3D is a free fan remake of KKnD (Krush Kill 'n Destroy, 1997) in full 3D
 game's 30th anniversary. Newest version first. In an online match **every player needs the same version**: a game of
 another version is turned away at the door with DIFFERENT GAME VERSION.
 
+## OpenKKND3D 1.0.56 (25 Dec 2026)
+
+Version 1.0.56 brings optimisations and bug fixes. Many battles run faster.
+
+- **Windows:** the launcher looks for the new version by itself. Press **UPDATE**.
+- **No launcher in your Windows folder?** Version 1.0.55 came without one, and an antivirus program may have removed the one of an older version. Download [OpenKKND3D_launcher_update_fix.zip](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/OpenKKND3D_launcher_update_fix.zip), copy its files into your game folder and start the launcher. Or download the full game once.
+- **Linux and macOS** are experimental and not tested on real machines. Earlier versions had no launcher, so download the full game or the small launcher package once.
+- **Multiplayer:** everyone in a match needs 1.0.56.
+
 ## OpenKKND3D 1.0.55 (21 Dec 2026)
 
 - **First-person combat.** Press **Alt+F** to take control. Aim at open ground and fire with a left click. A short kick or reticle pulse confirms the shot. Nearby units fade smoothly as they pass the camera.
@@ -13,7 +22,7 @@ another version is turned away at the door with DIFFERENT GAME VERSION.
 - **Downloads.** Windows and Linux use IL2CPP. The experimental Intel Mac version uses Mono. On Windows, start the game directly with **OpenKKND3D.exe**.
 - **Multiplayer.** Everyone in a match needs 1.0.55.
 
-## OpenKKND3D 1.0.54 — Nuclear Winter (20 Dec 2026)
+## OpenKKND3D 1.0.54: Nuclear Winter (20 Dec 2026)
 
 - **Survival** supports one defender or two allies. Pick a horde type, reinforce the side under attack and survive as many waves as you can.
 - **Domination** gives each team 500 tickets. Control Alpha, Bravo and Charlie to drain the other teams' tickets.
@@ -23,7 +32,7 @@ another version is turned away at the door with DIFFERENT GAME VERSION.
 - **Defences** include deployable Sentinel and Worm Cannon units, trenches for the Survivors and spike traps for the Evolved. Bots adapt to each objective.
 
 
-[Mode guide and screenshots](../README.md#whats-new-in-1055) · [Downloads](../README.md#how-to-install)
+[Mode guide and screenshots](../README.md#new-game-modes) · [Downloads](../README.md#how-to-install)
 
 ## OpenKKND3D 1.0.41 (9 Dec 2026)
 

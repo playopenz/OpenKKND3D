@@ -4,7 +4,7 @@
 
 Deploy your mobile base, set up a drill rig and keep your tankers running. In **Deathmatch**, destroy every opposing headquarters while protecting your own Outpost or Clan Hall.
 
-The three new modes use Medium or Large maps. Fight for flags in **Domination**, capture a silo in **Nuke'em**, or defend against waves in **Survival**. [Read the mode guide](../README.md#whats-new-in-1055).
+The three new modes use Medium or Large maps. Fight for flags in **Domination**, capture a silo in **Nuke'em**, or defend against waves in **Survival**. [Read the mode guide](../README.md#new-game-modes).
 
 ## Your first match, step by step
 
@@ -26,11 +26,13 @@ The three new modes use Medium or Large maps. Fight for flags in **Domination**,
 5. **Grow.** The Research Lab (Survivors) or the Alchemy Hall (Evolved) raises your buildings one level at a time, up to level
    5, and every level opens bigger units, towers and walls.
 6. **Fight.** The CPU builds an army and attacks your base in growing groups. It falls back when it is beaten, and it comes
-   again. **EASY** attacks first after about 8 minutes, **MEDIUM**, **HARD** and **XTREME** after 4 to 5, and
-   **XTREME** has factories that build faster.
+   again. Counted from the moment its base stands, **EASY** sends its first attack after about eight and a half minutes,
+   **MEDIUM** after about four and a half, **HARD** after about three and a half and **XTREME** after about three. It can
+   come a little later when the CPU has too few units. **XTREME** also has factories that build faster.
 
 **Look out for:** the secret **tech bunker** that opens after 10 minutes (the first unit to reach it wins a SERIES9 BOT), and
 on MEDIUM and LARGE maps an empty **relic** from another war hidden beside a ruin: send any infantry unit in to capture it.
+Idle soldiers close by run to it on their own. A soldier with an order keeps it.
 
 ## Start screen
 
@@ -52,21 +54,44 @@ In the seat tables (SKIRMISH and the online room) a click on a cell steps it for
 | Input | Action |
 |---|---|
 | W A S D, arrow keys | Scroll the map |
-| Mouse at the screen edge | Edge scroll (EDGE SCROLL and SCROLL SPEED in OPTIONS > GAME) |
-| Hold **Shift** while scrolling | Scroll twice as fast; keep a scroll key held and it speeds up further (SCROLL SPEED up to 300 % in OPTIONS > GAME) |
+| Mouse at the screen edge | Edge scroll (EDGE SCROLL and SCROLL SPEED in OPTIONS > CONTROLS) |
+| Hold **Shift** while scrolling | Scroll twice as fast; keep a scroll key held and it speeds up further (SCROLL SPEED up to 300 % in OPTIONS > CONTROLS) |
 | Mouse wheel | Zoom in and out |
 | Middle mouse drag | Turn and tilt the view: watch the battle in full 3D from any angle |
 | Minimap, left click | Jump the view there |
 | Alt+F or eye button | Enter first-person view with a suitable unit selected. Esc leaves it. |
 
-In overhead view **W A S D** scroll the map. In first person, left-click to fire, even at open ground. Allow time for the weapon to aim and reload.
+In overhead view **W A S D** scroll the map. In first person, left-click to fire, even at open ground. Soldiers, vehicles, beasts and gun towers fire on the click. If the weapon is still reloading you hear a soft click instead. Every weapon reaches 30% farther in this view.
+
+## First person on foot (Alt+F)
+
+Select one soldier and press **Alt+F**. He answers at once, moves faster, reloads most weapons sooner than on his own and
+takes 30% less damage.
+
+| Input | Action |
+|---|---|
+| Mouse | Look around and aim |
+| W A S D | Walk |
+| Hold **Shift** with W | Sprint. Aiming or firing slows him to a walk. |
+| Space | Jump. Press it again in the air for a second jump. A jump does not dodge shots. |
+| Hold the right mouse button | Aim down the sights |
+| C, or hold left Ctrl | Crouch |
+| C or left Ctrl in a sprint | Slide |
+| Left click, or hold | Fire, also while walking |
+| Esc, Alt+F or middle click | Leave the first-person view |
+
+A **white X** on the crosshair marks a hit, a **red X** a kill. **Red arcs** show where shots come from. The Technician and the
+Mekanik carry no weapon. Vehicles, towers and soldiers inside a building or a trench have no sprint, jump, crouch or slide.
+
+**FPS MOUSE SPEED**, **FPS AIM SPEED** and **FPS INVERT MOUSE** are in OPTIONS > CONTROLS.
 
 ## Special controls
 
 | Input | Action |
 | --- | --- |
 | J or DEPLOY | Deploy or pack the selected Sentinel or Worm Cannon. Move to open ground if the cursor is red. |
-| R while placing a trench | Rotate the trench. Up to three infantry can use it. |
+| R while placing a trench or a spike trap | Rotate it. Both are about as long as the opening of a gate. |
+| Soldiers and a trench | Up to four infantry can use one trench. They walk in, run when an enemy is near, and turn to face him. |
 | Nuke'em launch button | Launch when your team controls a charged silo. Finish placing any building first. |
 | W/S · A/D · Space during flight | Raise or lower the nose, turn, or boost. Use the mouse to look around. |
 | F1 or REC | Start a recording where supported. Confirm the location when prompted. Press F1 again to stop. |
@@ -98,7 +123,7 @@ The default mouse scheme is **MODERN**: the left button selects, the right butto
 | RECYCLE | Sell a building back for part of its price |
 | M, then click the map or the minimap | Ping a spot for your team mate (a ring, an arrow and a minimap dot) |
 
-**CLASSIC mouse** (OPTIONS > GAME > MOUSE CONTROLS): with your units selected, a **left** click on the ground moves them and a
+**CLASSIC mouse** (OPTIONS > CONTROLS > MOUSE CONTROLS): with your units selected, a **left** click on the ground moves them and a
 left click on an enemy attacks it, while a **right** click deselects. Placing buildings, the right column and the minimap work
 the same in both schemes.
 
@@ -128,14 +153,16 @@ In an online match the pause menu does not stop the battle: MENU - THE MATCH RUN
 
 OPTIONS opens from the start screen and the pause menu, on four tabs:
 
-- **MAIN:** DIFFICULTY, MASTER VOLUME, MUSIC, EFFECTS, VOICES, FULLSCREEN, RESOLUTION.
-- **GAME:** EDGE SCROLL, SCROLL SPEED, TACTICAL PAUSE, GROUP SELECTION FRAME, UI SIZE, MOUSE CONTROLS (MODERN or CLASSIC).
-- **GRAPHICS:** NIGHT AND RAIN, MIST AND CLOUDS, WEATHER, ANTI-ALIASING, MIST DETAIL, WATER MIRROR, LAMP SHADOWS, RENDER
-  SCALE.
-- **ADVANCED:** the remaining picture rows.
+- **MAIN:** DIFFICULTY, MASTER VOLUME, MUSIC, EFFECTS, VOICES, FULLSCREEN, RESOLUTION, UPDATE NOTICE.
+- **GAME:** GAME SPEED, TACTICAL PAUSE, GROUP SELECTION FRAME, HUD SIZE, MENU SIZE, SHOW FPS AND PING, STRONG TEAM COLOURS,
+  MINIMAP FROM START, FOG OF WAR.
+- **CONTROLS:** EDGE SCROLL, SCROLL SPEED, MOUSE CONTROLS (MODERN or CLASSIC), RIGHT-DRAG SCROLL, MIDDLE MOUSE, DRAG SPEED,
+  FPS MOUSE SPEED, FPS AIM SPEED, FPS INVERT MOUSE.
+- **GRAPHICS:** NIGHT AND RAIN, MIST AND CLOUDS, WEATHER, DEPTH BLUR, GRAPHICS QUALITY, ANTI-ALIASING, MIST DETAIL, WATER
+  MIRROR, LAMP SHADOWS, RENDER SCALE, TILT SHIFT, SCREEN SYNC.
 
 On a slower PC, try RENDER SCALE 85 % or 70 % first (the interface stays sharp), then MIST DETAIL LIGHT, WATER MIRROR SIMPLE
-and WEATHER LOW.
+and WEATHER LOW. With many hundreds of units on the map the processor sets the limit, and these settings help less.
 
 ## The Unit editor
 

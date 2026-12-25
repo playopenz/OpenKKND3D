@@ -20,13 +20,13 @@
   <a href="https://www.youtube.com/@OpenKKND3d"><img src="https://img.shields.io/badge/YouTube-Open%20KKND%203D-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
-<h2 align="center">OpenKKND3D 1.0.55 · Nuclear Winter Update</h2>
+<h2 align="center">OpenKKND3D 1.0.56 · Nuclear Winter Update</h2>
 
 <p align="center">
-  <b><a href="https://github.com/playopenz/OpenKKND3D/releases/tag/v1.0.55">Download OpenKKND3D 1.0.55</a></b><br>
+  <b><a href="https://github.com/playopenz/OpenKKND3D/releases/tag/v1.0.56">Download OpenKKND3D 1.0.56</a></b><br>
   Windows x64 · Linux and macOS experimental<br>
-  Free for owners of KKnD Xtreme or KKnD 2: Krossfire on Steam or GOG.<br>
-  <b><a href="#whats-new-in-1055">What's new</a></b> · <a href="#new-game-modes">Game modes</a> · <a href="#four-new-biomes">Biomes</a> · <a href="#how-to-install">Downloads by platform</a>
+  Free for owners of KKnD Xtreme or KKnD 2: Krossfire on Steam or GOG, or of the KKnD Xtreme CD from 1997.<br>
+  <b><a href="#how-to-install">Downloads by platform</a></b> · <a href="#new-game-modes">Game modes</a> · <a href="#four-new-biomes">Biomes</a>
 </p>
 
 <p align="center">
@@ -37,7 +37,7 @@
   <a href="docs/MULTIPLAYER.md">Multiplayer guide</a> |
   <a href="docs/UNIT_EDITOR.md">Unit editor</a> |
   <a href="docs/SCREENSHOTS.md">Screenshots</a> |
-  <a href="docs/CHANGELOG.md">What's new</a> |
+  <a href="docs/CHANGELOG.md">Change log</a> |
   <a href="https://github.com/playopenz/OpenKKND3D/issues">Bug list (GitHub Issues)</a> |
   <a href="https://www.youtube.com/@OpenKKND3d">YouTube</a>
 </p>
@@ -61,11 +61,20 @@ https://github.com/user-attachments/assets/49c7af31-6cee-4645-8ca1-94c2296adcff
   </tr>
 </table>
 
+## OpenKKND3D 1.0.56
+
+Version 1.0.56 brings optimisations and bug fixes. Many battles run faster.
+
+- **Windows:** the launcher looks for the new version by itself. Press **UPDATE**.
+- **No launcher in your Windows folder?** Version 1.0.55 came without one, and an antivirus program may have removed the one of an older version. Download [OpenKKND3D_launcher_update_fix.zip](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/OpenKKND3D_launcher_update_fix.zip), copy its files into your game folder and start the launcher. Or download the full game once.
+- **Linux and macOS** are experimental and not tested on real machines. Earlier versions had no launcher, so download the full game or the small launcher package once.
+- **Multiplayer:** everyone in a match needs 1.0.56.
+
 ## What's new in 1.0.55
 
 **Nuclear Winter** is here on Windows, Linux and macOS. This build cuts repeated work in large battles and smooths out close encounters in **Alt+F**. Take control of a unit, fire at open ground and feel the weapon kick back.
 
-## 1.0.54 — Nuclear Winter
+## 1.0.54: Nuclear Winter
 
 Hold a bridge against a thousand walkers, steal a missile seconds before launch or take the last flag with a single squad. Nuclear Winter adds [three game modes](#new-game-modes) and [four biomes](#four-new-biomes) alongside classic Deathmatch and the Desert Wasteland.
 
@@ -73,7 +82,7 @@ https://github.com/user-attachments/assets/cab81ccd-759a-4a43-a627-034a0078ebb9
 
 [Nuclear Winter · 0:24 · Watch the MP4](https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/trailers/openkknd3d_nuclear_winter.mp4)
 
-**New field defences** give the two armies different ways to hold ground. The Survivors can dig a trench for three infantry and extend their range by 30%. The Evolved can lay spike traps along the approaches. Bring up a **Sentinel** or **Worm Cannon** and press **J** to deploy or pack up. A red cursor means the gun needs a clearer spot.
+**New field defences** give the two armies different ways to hold ground. The Survivors can dig a trench that holds four soldiers and extends their range by 30%. The Evolved can lay spike traps along the approaches. Bring up a **Sentinel** or **Worm Cannon** and press **J** to deploy or pack up. A red cursor means the gun needs a clearer spot.
 
 ## Welcome back to the wasteland
 
@@ -141,7 +150,8 @@ teams race for it.
   checks that it loaded the very same map and rules. If they ever differ, the host simply starts the same match again, by
   itself, before anything stops.
 - **Allies share the view** of the map. A clear ALLY plate marks your mate's units, and they never slip into your selection.
-- **Unit limits as in KKnD:** 70 units per player in a 1 vs 1, 60 with three seats, 50 each in a four-player match.
+- **Unit limits:** 100 units per player in a 1 vs 1, 66 with three seats, 50 each in a four-player match. Three soldiers
+  count as one unit.
 - **Beaten first? You stay.** When your hall falls, the match goes on without you: you watch your ally (or the last ones
   standing) with the fog lifted, right to the end.
 - **A lost connection does not end the night.** A bot takes over the missing player's side and finishes the round, even
@@ -153,7 +163,7 @@ teams race for it.
 
 ## New game modes
 
-Pick a **Medium** or **Large** map in Quick Game, Skirmish or Multiplayer. Press **M** in Quick Game to cycle through modes. Deathmatch is still the default. Everyone in an online match needs **1.0.55**.
+Pick a **Medium** or **Large** map in Quick Game, Skirmish or Multiplayer. Press **M** in Quick Game to cycle through modes. Deathmatch is still the default. Everyone in an online match needs **1.0.56**.
 
 [Survival](#survival) · [Domination](#domination) · [Nuke'em](#nukeem)
 
@@ -168,6 +178,8 @@ https://github.com/user-attachments/assets/6b985ce7-7b34-4425-b592-cd54e1293c77
 Watch the minimap for the direction of the next wave. A CPU ally can reinforce that side, or a friend can hold the second approach. **Every tenth wave comes from all sides.** If your HQ falls, you can spectate your ally until the last HQ goes down. Your score is the number of waves cleared.
 
 For a different fight, choose **Robots** or **KKnD** armies. Choose **Everyone** to mix the factions. Zombie waves work on every biome.
+
+**Watch for the Zombie Launcher.** For every full 1,000 zombies, a wave brings a vehicle that throws 100 of them over your walls. Destroy it before the throw and those 100 die with it.
 
 ![Two allied bases defending a city bridge against a wave of zombies](media/modes/survival.jpg)
 
@@ -255,7 +267,7 @@ Choose **Desert Wasteland, Arctic, Islands, City** or **Dunes**. Every map start
 
 ### Dunes
 
-**Engines wake the sandworm.** Long drives across open sand draw it in, especially on the orange dunes. Stick to rock and roads where the worm cannot strike. A tornado can still scatter a column, so give the funnel room and leave your infantry a way out.
+**Engines wake the sandworm.** Long drives across open sand draw it in, especially on the orange dunes. Drive onto rock or a road to shake it off. It also comes without the noise: every human player is attacked at least once in 10 minutes, with a warning on the screen first, even in a base on rock. It never bites your headquarters. To play without it, set **SANDWORMS** to **OFF** under **MATCH OPTIONS**. A tornado can still scatter a column, so give the funnel room and leave your infantry a way out.
 
 <table>
   <tr>
@@ -293,7 +305,7 @@ Every map hides more than oil. Scout it, and it pays.
       <p>On <b>MEDIUM</b> and <b>LARGE</b> maps, one empty war machine from the old world waits in a hidden spot beside a ruin:
       the <b>MECH</b>, the <b>HEAVY TANK</b>, the <b>MAMMOTH</b> or the <b>BISON</b>. The map seed decides which.</p>
       <p>Send <b>any soldier</b> of either side to climb in, and it joins your army for good, <b>repainted in your colours</b>
-      (new in 1.0.25). Relics are tough as a Juggernaut, and the Mammoth and the Bison <b>ram</b> any KKnD unit in their way.</p>
+      (new in 1.0.25). Idle soldiers close by run to it on their own. Relics are tough as a Juggernaut, and the Mammoth and the Bison <b>ram</b> any KKnD unit in their way.</p>
     </td>
   </tr>
 </table>
@@ -316,7 +328,8 @@ rebuilt from the ground up in **full 3D**, with both armies modelled and texture
 night, storms, fire and destruction.
 
 It is a **gift for every KKnD owner**. If you have **KKnD Xtreme** or **KKnD 2: Krossfire** from Ziggurat Interactive
-installed on your PC (Steam or GOG), OpenKKND3D is yours, free. It will never be sold.
+installed on your PC (Steam or GOG), or the original **KKnD Xtreme CD from 1997**, OpenKKND3D is yours, free. It will never
+be sold.
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/making/openkknd3d_W29_a_gift_for_every_kknd_owner.jpg"><img src="media/making/openkknd3d_W29_a_gift_for_every_kknd_owner.jpg" alt="A gift for every KKnD owner: the KKnD 1997 battle screen beside the OpenKKND3D battle screen" width="100%"></a>
@@ -565,6 +578,8 @@ numbers of a real match.
   best and weakest against, and its range ring on the ground.
 - **The economy and the bases too:** place oil patches, send a Mobile Derrick to unfold into a drill rig, watch the tankers
   run, unfold a Mobile Outpost or Clan Hall, and put down every building of both sides, finished and free.
+- **Zombies for everyone:** drop packs of 12 zombies or a **Zombie Launcher** onto the field. They attack both sides.
+- **Guns that deploy:** the **Sentinel** and the **Worm Cannon** unfold and pack up here as in a match.
 - **Extras for mad science:** holographic obstacles and boxes, ramp platforms, twelve floors, a DAY / NIGHT switch, speed
   X1 to X4, and the **NUKE**.
 - **Save your set-up** and load it again, or send the file to a friend.
@@ -576,47 +591,29 @@ experiments to try and tips for balance testing.
 
 You need your own installed copy of **KKnD Xtreme** or **KKnD 2: Krossfire** from [Steam](https://store.steampowered.com/search/?term=KKnD) or [GOG](https://www.gog.com/en/games?query=kknd). The game checks locally. If it misses your installation, choose **Select Game Folder** and point to the original game folder with its game data.
 
-**Pick one operating system and download all its parts.** Allow 25 GB for the downloads and extracted game together. The automatic GitHub source archives contain the public project page and documentation. Use the numbered downloads for the game.
+The original KKnD Xtreme CD from 1997 is accepted too, in the drive or as a full copy on your disk. For the CD or its copy choose the folder that contains both **GAME** and **LEVELS**.
 
-| Platform | Download | Get every part in this row |
+**Pick one operating system and download every file in its row.** Allow 30 GB for the downloads, the joined file and the game. The automatic GitHub source archives contain the public project page and documentation. Use the files below for the game.
+
+| Platform | Download | Get every file in this row |
 | --- | ---: | --- |
-| **Windows 10/11 · x64** | 7.51 GB | [Part 1](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_win64.zip.001) · [Part 2](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_win64.zip.002) · [Part 3](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_win64.zip.003) · [Part 4](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_win64.zip.004) |
-| **Linux · x86-64 · experimental** | 5.56 GB | [Part 1](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_linux_EXPERIMENTAL.tar.xz.001) · [Part 2](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_linux_EXPERIMENTAL.tar.xz.002) · [Part 3](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_linux_EXPERIMENTAL.tar.xz.003) |
-| **macOS · Intel x64 · experimental** | 6.68 GB | [Part 1](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_mac_EXPERIMENTAL.tar.xz.001) · [Part 2](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_mac_EXPERIMENTAL.tar.xz.002) · [Part 3](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_mac_EXPERIMENTAL.tar.xz.003) · [Part 4](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/OpenKKND3D_1.0.55_mac_EXPERIMENTAL.tar.xz.004) |
+| **Windows 10/11 · x64** | 7.72 GB | [Part 1](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/OpenKKND3D_1.0.56_win64.zip.001) · [Part 2](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/OpenKKND3D_1.0.56_win64.zip.002) · [Part 3](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/OpenKKND3D_1.0.56_win64.zip.003) · [Part 4](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/OpenKKND3D_1.0.56_win64.zip.004) · [Unpack file](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/UNPACK_OpenKKND3D_1.0.56_windows.bat) |
+| **Linux · x86-64 · experimental** | 5.66 GB | [Part 1](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/OpenKKND3D_1.0.56_linux_EXPERIMENTAL.tar.xz.001) · [Part 2](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/OpenKKND3D_1.0.56_linux_EXPERIMENTAL.tar.xz.002) · [Part 3](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/OpenKKND3D_1.0.56_linux_EXPERIMENTAL.tar.xz.003) · [Unpack file](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/unpack_OpenKKND3D_1.0.56_linux.sh) |
+| **macOS · Intel x64 · experimental** | 6.76 GB | [Part 1](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/OpenKKND3D_1.0.56_mac_EXPERIMENTAL.tar.xz.001) · [Part 2](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/OpenKKND3D_1.0.56_mac_EXPERIMENTAL.tar.xz.002) · [Part 3](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/OpenKKND3D_1.0.56_mac_EXPERIMENTAL.tar.xz.003) · [Part 4](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/OpenKKND3D_1.0.56_mac_EXPERIMENTAL.tar.xz.004) · [Unpack file](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/unpack_OpenKKND3D_1.0.56_mac.sh) |
 
-[Installation guide](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/HOW_TO_INSTALL.txt) · [SHA-256 checksums](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.55/RELEASE_SHA256.txt) · [Release page](https://github.com/playopenz/OpenKKND3D/releases/tag/v1.0.55)
+[Installation guide](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/HOW_TO_INSTALL.txt) · [SHA-256 checksums](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/RELEASE_SHA256.txt) · [Release page](https://github.com/playopenz/OpenKKND3D/releases/tag/v1.0.56)
 
-### Windows
+**Windows:** download every part and the unpack file into one new folder and double-click `UNPACK_OpenKKND3D_1.0.56_windows.bat`. It checks, joins and unpacks the parts. Then start **OpenKKND3D Launcher** in the new folder and press **PLAY**. (7-Zip works too: open the `.001` part.)
 
-1. Download every **win64.zip** part into a new folder. Keep the numbered filenames unchanged.
-2. Open **OpenKKND3D_1.0.55_win64.zip.001** with [7-Zip](https://7-zip.org/) and choose **Extract**. The other parts are read automatically.
-3. Open the extracted **OpenKKND3D_1.0.55** folder and double-click **OpenKKND3D.exe**. Keep the data folder and libraries together.
+**Linux and macOS (experimental):** put your parts and the unpack file into one folder, open a terminal there and run `sh unpack_OpenKKND3D_1.0.56_linux.sh` or `sh unpack_OpenKKND3D_1.0.56_mac.sh`. Then start **OpenKKND3D_Launcher.sh** or **OpenKKND3D_Launcher.command**. For display problems on Linux try `./OpenKKND3D.x86_64 -force-glcore`. If macOS blocks the launcher or the app, open **System Settings > Privacy & Security** and choose **Open Anyway**. The Mac app needs macOS 12 or later, uses Rosetta 2 on Apple silicon and is not notarized. We checked both on Windows only.
 
-**Updating from an older version?** This package starts directly. You can install it in a fresh folder without the old launcher. If security software quarantines an older launcher, leave it quarantined. [Check for the latest release](https://github.com/playopenz/OpenKKND3D/releases/latest).
+**Updating:** press **UPDATE** in the launcher, on Linux and macOS press Enter. It downloads only what changed. 1.0.56 changes most of the game: on Windows 10 to 11 GB, with about 22 GB of free space. The full download is packed and smaller.
 
-### Linux (experimental)
-
-Put only the Linux parts in a new folder. Open a terminal there and join and extract them in one step.
-
-```sh
-cat OpenKKND3D_1.0.55_linux_EXPERIMENTAL.tar.xz.0* | tar -xJf -
-```
-
-Run `./OpenKKND3D.x86_64` from the extracted folder. Vulkan is the default. For display problems, try `./OpenKKND3D.x86_64 -force-glcore`.
-
-### macOS (experimental)
-
-Put only the macOS parts in a new folder. Open a terminal there and join and extract them in one step.
-
-```sh
-cat OpenKKND3D_1.0.55_mac_EXPERIMENTAL.tar.xz.0* | tar -xJf -
-```
-
-Open **OpenKKND3D.app** from the extracted folder. This Intel build uses Metal and requires macOS 12 or later. Apple silicon requires Rosetta 2. The app has an ad hoc signature and lacks Apple notarization.
+Windows 1.0.55 and every Linux and Mac version up to 1.0.55 had no launcher. The launcher of Windows 1.0.25 and of the first downloads of 1.0.36 cannot find updates. For such a game folder unpack the launcher alone, copy its files into the folder, start it and update. Or download the full game. The launcher alone: [Windows](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/OpenKKND3D_launcher_update_fix.zip) · [Linux](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/OpenKKND3D_launcher_update_fix_linux.tar.gz) · [macOS](https://github.com/playopenz/OpenKKND3D/releases/download/v1.0.56/OpenKKND3D_launcher_update_fix_mac.tar.gz).
 
 ### Compatibility
 
-Windows x64 is the tested platform. We checked the Linux and Mac binaries and archive permissions on Windows. Gameplay on those systems and cross-platform multiplayer still need native testing. Everyone in the same online room needs **1.0.55**.
+Windows x64 is the tested platform. We checked the Linux and Mac binaries and archive permissions on Windows. Gameplay on those systems and cross-platform multiplayer still need native testing. Everyone in the same online room needs **1.0.56**.
 
 **New to the game?** See the [first match guide and controls](docs/CONTROLS.md).
 
@@ -831,7 +828,7 @@ armies, the war for oil, the bases, the beasts and the attitude, rebuilt in Unit
 **Can I play with friends online?**
 Yes, and it is the best way to play. One friend clicks HOST A GAME and sends the room code, the others click JOIN A GAME
 and type it. No account, no server list, no port forwarding. Every player needs the same version of the game and his own
-KKnD installed. See [2 vs 2 with your friends](#2-vs-2-with-your-friends) and the [multiplayer guide](docs/MULTIPLAYER.md).
+copy of KKnD. See [2 vs 2 with your friends](#2-vs-2-with-your-friends) and the [multiplayer guide](docs/MULTIPLAYER.md).
 
 **How many players?**
 Up to four in Deathmatch, Domination and Nuke'em. Survival is solo or co-op with one human or CPU ally.
@@ -855,7 +852,11 @@ both sides and watch them fight with the game's real numbers. It never changes y
 
 **Do I need the original game?**
 Yes, and that is the point: OpenKKND3D is a gift for KKnD owners. It needs **KKnD Xtreme** or **KKnD 2: Krossfire** from
-Ziggurat Interactive (Steam or GOG) installed on the same PC. The check reads only your own PC: no network, no account.
+Ziggurat Interactive (Steam or GOG) installed on the same PC. The original **KKnD Xtreme CD from 1997** counts too, in the
+drive or as a full copy on your disk. If the game does not find the CD or its copy, click **SELECT GAME FOLDER** and choose
+the folder that contains both **GAME** and **LEVELS**. The Windows launcher does not look for the CD and says "KKnD not
+found". Press **PLAY** all the same, the game looks for the CD itself. We have not tested a real CD drive yet. The check
+reads only your own PC: no network, no account.
 
 **Are any original models or resources used?**
 No. Everything in the game was made new: every model, texture, animation, sound, voice line, music track and interface

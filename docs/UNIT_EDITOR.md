@@ -2,7 +2,7 @@
 
 # The Unit editor
 
-> **The sandbox of OpenKKND3D (version 1.0.25).** Every unit, beast, tower and building of both armies, free and without
+> **The sandbox of OpenKKND3D (version 1.0.56).** Every unit, beast, tower and building of both armies, free and without
 > limits, on one open field. You set up the war, you give the orders, you watch what happens.
 
 <p align="center">
@@ -32,7 +32,7 @@ against OpenZ**, the crossover nobody asked for and everybody wants to see. Then
 [Placing](#placing-units) | [Both armies](#setting-up-both-armies) | [Reading a unit](#reading-a-unit-hover-card-stats-page-and-unit-card) |
 [Orders](#orders-for-both-sides) | [The fight](#the-fight-play-pause-and-speed) | [Oil](#oil-derricks-and-tankers) |
 [Bases](#bases-and-buildings) | [KKnD against OpenZ](#kknd-against-openz) | [Extras and the nuke](#the-extras-oil-boxes-platforms-and-the-nuke) |
-[Day and night](#backgrounds-day-and-night) | [Stats box](#the-stats-box-stats-balance-and-table) | [Save and load](#save-load-share-and-reset-stats) |
+[Zombies](#zombies-and-the-zombie-launcher) | [Day and night](#backgrounds-day-and-night) | [Stats box](#the-stats-box-stats-balance-and-table) | [Save and load](#save-load-share-and-reset-stats) |
 [Camera](#camera) | [Keys](#keys-and-mouse) | [Ten experiments](#ten-fun-experiments) | [Balance tips](#balance-testing-tips) | [FAQ](#faq)
 
 ## Opening it
@@ -56,11 +56,11 @@ While the question shows, the field stands still; STAY lets it run on exactly as
 | Part | Where | What it holds |
 |---|---|---|
 | **Top bar** | Top | MAIN MENU / UNIT EDITOR / PLAYGROUND (where you are), then **RESET STATS**, **SAVE**, **LOAD**, **SHARE**, **?** (every key and mouse button), **MAIN MENU** and the **eye** (hide the panels) |
-| **Counts and the gear** | Top left | **SURVIVORS** and **EVOLVED**: how many units each side has on the field right now. The gear opens VIEW (zoom) and BACKGROUND (floors, DAY / NIGHT) |
+| **Counts and the gear** | Top left | **SURVIVORS** and **EVOLVED**: how many units each side has on the field right now. While there are zombies on the field, their number stands beside them. The gear opens VIEW (zoom) and BACKGROUND (floors, DAY / NIGHT) |
 | **Field** | Middle | The battlefield itself |
 | **Stats box** | Right | Tabs **STATS** and **BALANCE**, the **TABLE** button, the four stat sets, and the numbers of every unit |
 | **Play bar** | Above the dock | **PLAY / PAUSE** (Space), **X1 X2 X4**, **CLEAR FIELD**, **SAMPLE FIGHT**, **SOUND ON** |
-| **Dock** | Bottom | The **EVOLVED / SURVIVORS** switch, **X1 X3 X5 X10 X20**, the groups, the unit tiles, the **EXTRAS**, **PIN** and **OPENZ** |
+| **Dock** | Bottom | The **EVOLVED / SURVIVORS** switch, **X1 X3 X5 X10 X20**, the groups, the unit tiles, the **EXTRAS**, **SPECIAL**, **PIN** and **OPENZ** |
 
 Every button has a tooltip: point at it and it tells you what it does and its key.
 
@@ -80,6 +80,7 @@ The dock is the row at the bottom of the screen. From left to right:
   [unit card](#the-unit-card).
 - **EXTRAS**: **OIL**, **OBSTACLE**, **BOX**, **GRENADES**, **NUKE**, **PLATFORM** and **TOWER**. See
   [The extras](#the-extras-oil-boxes-platforms-and-the-nuke).
+- **SPECIAL**: **ZOMBIES**, the Zombie **LAUNCHER** and the **ZOMBIEBOSS**. See [Zombies](#zombies-and-the-zombie-launcher).
 - **PIN**: pinned, the dock always stays. Unpinned, it slides away when the mouse leaves it and comes back at the bottom
   edge. **P** hides or shows it.
 - **OPENZ**: swaps the KKnD tiles for OpenZ's own units. See [KKnD against OpenZ](#kknd-against-openz).
@@ -88,19 +89,20 @@ What stands in each group:
 
 | Group | **SURVIVORS** | **EVOLVED** |
 |---|---|---|
-| **SOLDIERS** | Rifleman, SWAT, Technician, Flamer, RPG Launcher | Berserker, Shotgunner, Mekanik, Pyromaniac, Bazooka |
-| **VEHICLES** | Dirt Bike, 4x4 Pickup, ATV Flamethrower, Anaconda Tank, Barrage Craft, Juggernaut, Mammoth Tank, Series9 Bot | Monster Truck, Marauder, Series9 Bot |
-| **BEASTS** | - | Dire Wolf, Giant Scorpion, War Mastodon, Missile Crab, Mega Beetle |
-| **BASE** | Tanker, Mobile Derrick, Mobile Outpost, Guard Tower, Missile Battery | Tanker, Mobile Derrick, Mobile Clan Hall, Machine Gun Nest, Grapeshot Cannon |
-| **BUILDINGS** | Outpost, Power Station, Drill Rig, Machine Shop, Research Lab, Solar Collector, Wall, Gate, Radar | Clan Hall, Power Station, Drill Rig, Blacksmith, Beast Enclosure, Alchemy Hall, Fence, Gate, Scrap Radar, Pig Farm |
+| **SOLDIERS** | Rifleman, SWAT, Technician, Flamer, RPG Launcher, Laser Soldier | Berserker, Shotgunner, Mekanik, Pyromaniac, Bazooka, Crazy Jerry |
+| **VEHICLES** | Dirt Bike, 4x4 Pickup, ATV Flamethrower, Anaconda Tank, Barrage Craft, Sentinel, Juggernaut, Mammoth Tank, Series9 Bot, Tripod | Monster Truck, Marauder, Series9 Bot, Tripod |
+| **BEASTS** | - | Dire Wolf, Giant Scorpion, War Mastodon, Missile Crab, Mega Beetle, Worm Larva (the Worm Cannon on the move), Widowmaker |
+| **BASE** | Tanker, Mobile Derrick, Mobile Outpost, Guard Tower, Missile Battery, Plasma Cannon | Tanker, Mobile Derrick, Mobile Clan Hall, Machine Gun Nest, Grapeshot Cannon, Worm Cannon, Rotary Cannon |
+| **BUILDINGS** | Outpost, Power Station, Drill Rig, Machine Shop, Research Lab, Solar Collector, Wall, Gate, Radar, Repair Bay, Trench, Interceptor | Clan Hall, Power Station, Drill Rig, Blacksmith, Beast Enclosure, Alchemy Hall, Fence, Gate, Scrap Radar, Pig Farm, Repair Bay, Spike Trap, Interceptor |
 
 Everything is **free**: no oil, no research, no build time, no unit limit of a match. The only limit is the editor's own,
-to keep huge fights smooth: **200 units a side and 400 in all** (every soldier counts as one).
+to keep huge fights smooth: **200 units a side and 400 in all** (every soldier counts as one). Zombies are counted on their
+own, up to 4,000.
 
 ## Placing units
 
 <p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_05_placing_three_mammoth_tanks.jpg"><img src="../media/unit_editor/web/ue_05_placing_three_mammoth_tanks.jpg" alt="Placing three Mammoth Tanks with X3: the bar at the top says click the field to place, the range ring of 18.9 m and three footprints lie under the pointer, and the stats box shows the Mammoth Tank's page" width="100%"></a></p>
-<p align="center"><i>Placing with X3: the three footprints, the weapon's range ring (18.9 m for the Mammoth Tank) and the bar at the top.</i></p>
+<p align="center"><i>Placing with X3: the three footprints, the weapon's range ring and the bar at the top. The picture is from an earlier version: the Mammoth Tank's ring is 24.5 m now, not 18.9.</i></p>
 
 There are two ways to put units down:
 
@@ -116,8 +118,9 @@ and the editor says why.
 **Placing on the other side.** Hold **Alt** while you click or drag a tile: those units join the **other** side. That is
 how you set up a mirror match, Survivors against Survivors or Evolved against Evolved.
 
-**Removing.** Pick units and press **Delete**, or click **REMOVE** in the stats box. **CLEAR FIELD** in the play bar takes
-everything away at once: units, buildings, oil patches and extras.
+**Removing.** Pick units and press **Delete**, or click **REMOVE** in the stats box. With nothing picked, **Delete** takes away
+the zombies within 4 m of the mouse. **CLEAR FIELD** in the play bar takes everything away at once: units, zombies,
+buildings, oil patches and extras.
 
 You can place while the field runs or while it is paused. Pause first (Space) to set up both sides calmly, then press PLAY
 so both armies start at the same moment.
@@ -145,7 +148,8 @@ A full set-up takes a minute:
 
 Point at any unit on the field and a small card appears: its picture, name, side and class, its **health right now**, and
 five headline numbers: **BUILD** time, **HP**, **DMG** (damage per hit), **RANGE** and **DPS** (damage per second).
-Here the Mammoth Tank: 5040 HP, 760 damage a shot, 18.875 m of reach, 149 damage a second.
+Here the Mammoth Tank: 5040 HP, 760 damage a shot, 149 damage a second. (The picture is from an earlier version: its reach
+is 24.5 m now, not 18.875.)
 
 ### The stats page of a picked unit
 
@@ -248,7 +252,7 @@ KKnD is a war for oil, and the editor has the real thing:
    (*OIL FIELD 75,000*). Not on water, a cliff, a building or another patch.
 2. Place a **Mobile Derrick** (group BASE) and click it. The hint says **CLICK THE OIL: DEPLOY**.
 3. **Click the oil patch**: the derrick drives there and unfolds into a **Drill Rig**, with the match's own animation and
-   sound. On or beside a patch, **D** does the same.
+   sound. On or beside a patch, a second click on the derrick does the same.
 
 <p align="center"><a href="https://raw.githubusercontent.com/playopenz/OpenKKND3D/main/media/unit_editor/ue_16_drill_rig_tanker_power_station.jpg"><img src="../media/unit_editor/web/ue_16_drill_rig_tanker_power_station.jpg" alt="The derrick has unfolded into a Drill Rig on the patch; a Tanker loads at it, and a Power Station placed from the BUILDINGS group stands beside it with its own tanker" width="100%"></a></p>
 <p align="center"><i>The rig pumps, a Tanker loads, a Power Station waits for the oil.</i></p>
@@ -266,10 +270,13 @@ them off?
   you place it, under the game's own building rules: on open ground, not on water, a cliff, units or another building. A
   Drill Rig goes only onto a free oil patch, and snaps onto it.
 - **Walls, fences and gates** are buildings too: wall in a base of your own and see what gets through.
-- **Towers** (Guard Tower, Missile Battery, Machine Gun Nest, Grapeshot Cannon) stand in the BASE group and shoot on their
+- **Towers** (Guard Tower, Missile Battery, Plasma Cannon, Machine Gun Nest, Grapeshot Cannon, Rotary Cannon) stand in the BASE group and shoot on their
   own, as in a match.
 - **The mobile bases unfold.** Place a **Mobile Outpost** or a **Mobile Clan Hall**, pick it, and click it
   again: it unpacks into its Outpost or Clan Hall, with the real animation and sound.
+- **Two guns deploy and pack up.** Pick a **Sentinel** (Survivors, VEHICLES) or a **Worm Larva** (Evolved, BEASTS) and click it
+  again, or press **J**: the Sentinel sets up, the larva becomes a **Worm Cannon**. The same click or key packs it up, and it
+  can drive on. The hint at the top says **CLICK IT AGAIN: DEPLOY** or **PACK UP**.
 
 Then throw an army at it. Watching a Survivors column grind through a Clan Hall's defences, building by building, is one
 of the best shows the editor has.
@@ -280,13 +287,14 @@ of the best shows the editor has.
 <p align="center"><i>OpenZ's robots and Heavy Tanks fight for the Survivors against War Mastodons and Missile Crabs.</i></p>
 
 OpenKKND3D runs on the engine of **OpenZ**, the 3D fan remake of Z (1996), and its units live inside the game. The
-**OPENZ** button at the right end of the dock swaps the KKnD tiles for OpenZ's own four groups:
+**OPENZ** button at the right end of the dock swaps the KKnD tiles for OpenZ's own five groups:
 
 - **ROBOTS**: grunt, psycho, sniper, tough, pyro, laser and electrobot squads.
 - **VEHICLES**: jeeps, light, medium and heavy tanks, the Mammoth and the Bison, the APC, the missile launcher and the
   crane, each with its driver.
 - **GUNS**: gatling, gun, howitzer and missile cannon.
 - **SPECIAL**: OpenZ's heroes, the shuttle, and six kinds of explosion to drag onto the field.
+- **V3 FX**: more explosions to drag onto the field.
 
 They join the side the EVOLVED / SURVIVORS switch shows, and they fight under the KKnD rules, with health on the KKnD scale
 (the label of a picked OpenZ Heavy Tank reads *3500 / 3500 HP*). Press **3** for **neutral**: OpenZ vehicles and guns then
@@ -296,8 +304,8 @@ climb in. Press OPENZ again for the KKnD units.
 
 ### The four stat sets
 
-The buttons at the top of the stats box pick the numbers the field uses: **OpenZ** (the game's own), **ZodEngine** (the
-open-source Zod Engine), **Z-Wiki** (the fan wiki of the 1996 Z) and **Custom** (your own). They change the **OpenZ units**
+The buttons at the top of the stats box pick the numbers the field uses: **Game** (the game's own), **Engine** (from the
+open-source Zod Engine), **Wiki** (from the fan wiki of the 1996 Z) and **Custom** (your own). They change the **OpenZ units**
 on the field, every one of both sides at once.
 
 **KKnD units always keep the game's own numbers**, the same in every set: their values are shown, not edited, in the
@@ -305,7 +313,7 @@ editor. That keeps every KKnD test honest: what you see here is exactly what fig
 
 **Custom numbers for OpenZ units.** On an OpenZ unit's page, the Custom column holds boxes you can edit: click one, type a
 number and press **Enter** (Esc goes back), or use the mouse wheel or the arrow keys for 1 % steps (with Shift, 10 %). A
-right-click puts one value back, **Reset unit** puts back the whole unit, and **Custom from OpenZ / ZodEngine / Z-Wiki**
+right-click puts one value back, **Reset unit** puts back the whole unit, and **Custom from Game / Engine / Wiki**
 copies a whole set into it. A change reaches every unit of that kind on the field at once, both sides. Custom numbers live
 in the editor only: **KKnD matches always play the game's own rules.**
 
@@ -325,6 +333,18 @@ The EXTRAS at the right of the dock belong to nobody:
 | **NUKE** | A bomber flies in and drops a nuke on the spot you choose. Everything within 30 m is destroyed, everything up to 45 m badly damaged, **both sides alike**. One nuke every 30 seconds: the tile counts down. |
 | **PLATFORM** | A ramp platform, half as high as a tower. Units drive up the ramp, or stand on it if you drop them there. Its ramp faces the camera: turn the view to choose the side. |
 | **TOWER** | The same, twice as high. Put your tanks on the high ground and see who wins. |
+
+## Zombies and the Zombie Launcher
+
+The three **SPECIAL** tiles stand right of the EXTRAS. They belong to nobody and attack **both sides alike**.
+
+| Tile | What it does |
+|---|---|
+| **ZOMBIES** | One click puts down a pack of **12**, X3 to X20 as many packs. They attack whoever is in range. With nobody near they wander about. |
+| **LAUNCHER** | The **Zombie Launcher**. It drives to the nearest walls, towers or buildings of either side, or to the nearest units if there are none. It throws one ball of **100 zombies** over the walls, then rams the defences and blows up. It is as tough as a Barrage Craft. Destroy it before the throw and its zombies die with it. |
+| **ZOMBIEBOSS** | A giant with five times the health of a Juggernaut. He walks to the nearest unit, tower, wall or building of either side and smashes the ground with his club every three seconds. The blow hurts everything around him except zombies. At most 12 on the field. |
+
+To take a launcher or a Zombieboss away, click it and press **Delete**. SAVE and LOAD keep all three too.
 
 ## Backgrounds, day and night
 
@@ -355,7 +375,7 @@ right edge (or I again) brings it back.
   BASE), with **Build**, **HP**, **Damage**, **Range** and **DPS**, and in green **how many of each stand on the field**.
   Click a row for that unit's page. With OPENZ on, it lists OpenZ's units.
 - **BALANCE** (key **B**): one stat at a time for every OpenZ unit, four bars per unit, one for each stat set, so you see at
-  a glance where OpenZ, ZodEngine and Z-Wiki disagree. **[** and **]** step to the previous or next stat.
+  a glance where Game, Engine and Wiki disagree. **[** and **]** step to the previous or next stat.
 - **TABLE** (key **T**): one big sheet with every OpenZ unit and every stat of the set in use. Click a column head to sort.
   **CLOSE**, T or Esc closes it.
 
@@ -369,7 +389,7 @@ To compare KKnD units, use the STATS list and the unit cards: every KKnD number 
 All four are in the top bar.
 
 - **SAVE** writes your Custom stats and **the field** (units, towers and buildings with their health and places, plus the
-  holographic extras) into one small file, `openz_custom_stats.json`, in your **Documents** folder under **OpenKKND3D**,
+  holographic extras, zombies, Zombie Launchers and Zombiebosses) into one small file, `openz_custom_stats.json`, in your **Documents** folder under **OpenKKND3D**,
   then **UnitEditor**. SAVE always writes the same file name, so a new SAVE replaces the last one. To keep a set-up, copy
   or rename the file in that folder.
 - **LOAD** lists the files in that folder, newest first. **LOAD** takes a file's Custom stats (the field switches to the
@@ -377,7 +397,7 @@ All four are in the top bar.
   the folder on your PC, so you can drop in a file a friend sent you.
 - **SHARE** saves the file and shows where it is (**COPY FILE PATH**, **OPEN FOLDER**), so you can send your set-up to a
   friend in any chat. OpenKKND3D sends nothing anywhere by itself.
-- **RESET STATS** asks first (**RESET ALL CUSTOM STATS?**), then puts every Custom value back to OpenZ's own numbers. The
+- **RESET STATS** asks first (**RESET ALL CUSTOM STATS?**), then puts every Custom value back to the game's own numbers. The
   file stays as it is, so LOAD can bring its values back.
 
 ## Camera
@@ -403,11 +423,12 @@ In the editor the right mouse button is only ever an order or a pick: it never m
 | Click / Shift-click / drag a box | Pick units of either side |
 | Right-click | Ground = move, enemy = attack; nothing picked = pick and open its page |
 | Ctrl + right-click | Forced attack |
-| A second click | Deploy a picked Mobile Outpost, Mobile Clan Hall or Mobile Derrick |
+| A second click | Deploy a picked Mobile Outpost, Mobile Clan Hall or Mobile Derrick. Deploy or pack up a Sentinel or Worm Cannon |
+| J | Deploy or pack up the picked Sentinel or Worm Cannon |
 | Click an oil patch | Send the picked Mobile Derrick there to set up |
 | Space | Play / pause |
 | 1 / 2 / 3 | New units join the Survivors / the Evolved / neutral (empty OpenZ vehicles and guns) |
-| Delete | Remove the picked units |
+| Delete | Remove the picked units. With nothing picked: the zombies within 4 m of the mouse |
 | H | Hide / show every panel |
 | I | Show / hide the stats box |
 | P | Show / hide the dock |
@@ -482,7 +503,8 @@ Nobody announces it. The fight runs until one side is gone or you stop it, and t
 result.
 
 **Do units cost anything?**
-No. No oil, no build time, no research, no limit of a match. The editor's only limit is 200 units a side and 400 in all.
+No. No oil, no build time, no research, no limit of a match. The editor's only limit is 200 units a side and 400 in all,
+and up to 4,000 zombies.
 
 **Can I put Survivors against Survivors?**
 Yes: hold Alt while you click or drag a tile, and the units join the other side.
@@ -501,5 +523,9 @@ every stat set.
 **Can I place buildings?**
 Yes, every building of both armies, finished and free, from the BUILDINGS group. The mobile bases unfold into their
 Outpost or Clan Hall, and a Mobile Derrick sent to an oil patch unfolds into a Drill Rig.
+
+**Can I play with zombies here?**
+Yes. ZOMBIES, LAUNCHER and ZOMBIEBOSS stand under SPECIAL in the dock. They attack both sides. In a match against the CPU the test menu
+(**Alt+P**) has them too. A match in which you use it does not count for the high scores.
 
 [Back to the main page](../README.md)

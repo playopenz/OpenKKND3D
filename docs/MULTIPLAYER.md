@@ -13,10 +13,10 @@
 
 ## Before you start
 
-- **Every player needs the same version** of the game (today: 1.0.25). A game of another version is turned away with
+- **Every player needs the same version** of the game (today: 1.0.56). A game of another version is turned away with
   DIFFERENT GAME VERSION, so update together.
-- Every player needs his own KKnD game from Ziggurat Interactive installed on his own PC (see
-  [How to install](../README.md#how-to-install)).
+- Every player needs his own KKnD game on his own PC: KKnD Xtreme or KKnD 2: Krossfire from Ziggurat Interactive, or the
+  original KKnD Xtreme CD from 1997 (see [How to install](../README.md#how-to-install)).
 - **The first time you HOST**, Windows may ask whether the game may use the network (Windows Defender Firewall). The game
   itself says: IF WINDOWS ASKS: ALLOW THE GAME ON THE NETWORK. It asks once for each new game folder. Players who only join
   are not asked.
@@ -69,7 +69,7 @@ together.
 
 ## Choose a game mode
 
-The host selects the mode before everyone readies up. Use **Medium** or **Large** for the three new objectives. All players need **1.0.55**.
+The host selects the mode before everyone readies up. Use **Medium** or **Large** for the three new objectives. All players need **1.0.56**.
 
 | Mode | Players | Objective |
 | --- | --- | --- |
@@ -80,7 +80,7 @@ The host selects the mode before everyone readies up. Use **Medium** or **Large*
 
 Destroying every opposing HQ also wins Domination or Nuke'em. In Survival, a player who loses their own HQ can watch a surviving ally finish the run.
 
-[Read the mode guide](../README.md#whats-new-in-1055)
+[Read the mode guide](../README.md#new-game-modes)
 
 ## Tips for a 2 vs 2 night
 
@@ -92,8 +92,8 @@ Destroying every opposing HQ also wins Domination or Nuke'em. In Survival, a pla
   close by and grab the **SERIES9 BOT** before the other team does.
 - **Steal a relic.** On MEDIUM and LARGE maps, an empty MECH, HEAVY TANK, MAMMOTH or BISON waits beside a ruin. Send one
   soldier early: he climbs in and it fights for your team, painted in your colours.
-- **Mind the limit.** In a four-player match every player has 50 units (at most 20 of one vehicle, 30 of one infantry
-  type). Quality beats a blob.
+- **Mind the limit.** In a four-player match every player has 50 units. Three soldiers count as one unit, a vehicle or a
+  beast as one each. Quality beats a blob.
 - **Keep the great maps.** The end screen shows the MAP SEED. Note the number of a map you loved; next time the host
   types it on the start screen before hosting, and the whole room fights there again.
 
